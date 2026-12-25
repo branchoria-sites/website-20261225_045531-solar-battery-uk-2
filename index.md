@@ -5,7 +5,7 @@ page_heading_title: "Solar Panels and Home Batteries for a Typical UK Home in 20
 heading_title: "Solar Panels and Home Batteries for a Typical UK Home in 2026"
 permalink: /
 home: true
-last_modified_at: "2026-12-25 05:05:54"
+last_modified_at: "2026-12-25 06:48:21"
 structured_data_article: false
 homepage_audience_mode: production
 homepage_copy_policy: polished

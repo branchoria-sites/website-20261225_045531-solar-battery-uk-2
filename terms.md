@@ -3,7 +3,7 @@ layout: default
 title: "Terms"
 permalink: /terms/
 description: "Terms of use for this informational site."
-last_modified_at: "2026-12-25 05:05:52"
+last_modified_at: "2026-12-25 06:48:18"
 structured_data_article: false
 toc_items:
   - level: 2
@@ -24,6 +24,9 @@ toc_items:
   - level: 2
     text: "Changes"
     id: "changes"
+  - level: 2
+    text: "Questions"
+    id: "questions"
 ---
 The information on UK Solar & Battery Guide 2026 is published for general informational and educational purposes. It is provided as-is, without warranties of any kind, and your use of the site is at your own discretion.
 
@@ -50,3 +53,6 @@ To the maximum extent permitted by law, the site's operators are not liable for 
 ## Changes {#changes}
 
 These terms may be updated over time; the version published on this page applies to your visit.
+## Questions {#questions}
+
+If you have questions about this policy, contact the publishers via [the public issue tracker](https://github.com/branchoria-sites/website-20261225_045531-solar-battery-uk-2/issues).

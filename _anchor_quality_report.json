@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "links_scanned": 155,
+  "links_scanned": 174,
   "unreadable_destination_total": 141,
   "links": [
     {
@@ -207,6 +207,41 @@
       "probable_mismatch": false
     },
     {
+      "page": "solar_panels_and_home_batteries_fo_ab6768_battery_lifespan_safety_and_mainte_71930b.md",
+      "anchor": "https://knowledge.bsigroup.com/products/electrical-installations-protection-against-fire-of-battery-energy-storage-systems-for-use-in-dwellings-specification",
+      "target": "https://knowledge.bsigroup.com/products/electrical-installations-protection-against-fire-of-battery-energy-storage-systems-for-use-in-dwellings-specification",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "solar_panels_and_home_batteries_fo_ab6768_battery_lifespan_safety_and_mainte_71930b.md",
+      "anchor": "https://www.bsigroup.com/en-GB/insights-and-media/insights/brochures/pas-63100-protection-against-fire-of-battery-energy-storage-systems/",
+      "target": "https://www.bsigroup.com/en-GB/insights-and-media/insights/brochures/pas-63100-protection-against-fire-of-battery-energy-storage-systems/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "solar_panels_and_home_batteries_fo_ab6768_battery_lifespan_safety_and_mainte_71930b.md",
+      "anchor": "https://electrical.theiet.org/bs-7671-18th-edition-wiring-regulations/",
+      "target": "https://electrical.theiet.org/bs-7671-18th-edition-wiring-regulations/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "solar_panels_and_home_batteries_fo_ab6768_battery_lifespan_safety_and_mainte_71930b.md",
+      "anchor": "https://givenergy.com/wp-content/uploads/2026/03/UK-Datasheet-Giv-Bat-9.5-Gen-3-v2.pdf",
+      "target": "https://givenergy.com/wp-content/uploads/2026/03/UK-Datasheet-Giv-Bat-9.5-Gen-3-v2.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "solar_panels_and_home_batteries_fo_ab6768_battery_lifespan_safety_and_mainte_71930b.md",
+      "anchor": "https://energylibrary.tesla.com/docs/Public/EnergyStorage/Powerwall/3/Datasheet/en-ie/Powerwall-3-Datasheet-IE.pdf",
+      "target": "https://energylibrary.tesla.com/docs/Public/EnergyStorage/Powerwall/3/Datasheet/en-ie/Powerwall-3-Datasheet-IE.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
       "page": "solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4.md",
       "anchor": "https://www.financial-news.co.uk/what-uk-solar-panels-actually-cost-in-2026-and-what-moves-the-number/",
       "target": "https://www.financial-news.co.uk/what-uk-solar-panels-actually-cost-in-2026-and-what-moves-the-number/",
@@ -273,6 +308,27 @@
       "page": "solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4.md",
       "anchor": "https://www.theguardian.com/money/2023/mar/04/solar-panels-home-batteries-save-cut-bill-costs",
       "target": "https://www.theguardian.com/money/2023/mar/04/solar-panels-home-batteries-save-cut-bill-costs",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4.md",
+      "anchor": "https://givenergy.com/wp-content/uploads/2026/03/UK-Datasheet-Giv-Bat-9.5-Gen-3-v2.pdf",
+      "target": "https://givenergy.com/wp-content/uploads/2026/03/UK-Datasheet-Giv-Bat-9.5-Gen-3-v2.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4.md",
+      "anchor": "https://www.jasolar.eu/fileadmin/data/products/4.0/JAM54D41\\_GB.pdf",
+      "target": "https://www.jasolar.eu/fileadmin/data/products/4.0/JAM54D41_GB.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4.md",
+      "anchor": "https://energylibrary.tesla.com/docs/Public/EnergyStorage/Powerwall/3/Datasheet/en-ie/Powerwall-3-Datasheet-IE.pdf",
+      "target": "https://energylibrary.tesla.com/docs/Public/EnergyStorage/Powerwall/3/Datasheet/en-ie/Powerwall-3-Datasheet-IE.pdf",
       "generic": false,
       "probable_mismatch": false
     },
@@ -620,6 +676,13 @@
       "probable_mismatch": false
     },
     {
+      "page": "solar_panels_and_home_batteries_fo_ab6768_grants_vat_and_export_payments_480d3b.md",
+      "anchor": "https://mcscertified.com/standards-tools-library/",
+      "target": "https://mcscertified.com/standards-tools-library/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
       "page": "solar_panels_and_home_batteries_fo_ab6768_how_solar_and_batteries_work_43db30.md",
       "anchor": "https://www.theguardian.com/money/2023/mar/04/solar-panels-home-batteries-save-cut-bill-costs",
       "target": "https://www.theguardian.com/money/2023/mar/04/solar-panels-home-batteries-save-cut-bill-costs",
@@ -711,6 +774,20 @@
       "probable_mismatch": false
     },
     {
+      "page": "solar_panels_and_home_batteries_fo_ab6768_how_solar_and_batteries_work_43db30.md",
+      "anchor": "https://www.jasolar.eu/fileadmin/data/products/4.0/JAM54D41\\_GB.pdf",
+      "target": "https://www.jasolar.eu/fileadmin/data/products/4.0/JAM54D41_GB.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "solar_panels_and_home_batteries_fo_ab6768_how_solar_and_batteries_work_43db30.md",
+      "anchor": "https://givenergy.com/wp-content/uploads/2026/03/UK-Datasheet-Giv-Bat-9.5-Gen-3-v2.pdf",
+      "target": "https://givenergy.com/wp-content/uploads/2026/03/UK-Datasheet-Giv-Bat-9.5-Gen-3-v2.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
       "page": "solar_panels_and_home_batteries_fo_ab6768_installers_mcs_and_scams_a9ca4f.md",
       "anchor": "https://ca.news.yahoo.com/choose-solar-panel-installer-110058511.html",
       "target": "https://ca.news.yahoo.com/choose-solar-panel-installer-110058511.html",
@@ -798,6 +875,27 @@
       "page": "solar_panels_and_home_batteries_fo_ab6768_installers_mcs_and_scams_a9ca4f.md",
       "anchor": "https://www.gov.uk/government/organisations/competition-and-markets-authority",
       "target": "https://www.gov.uk/government/organisations/competition-and-markets-authority",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "solar_panels_and_home_batteries_fo_ab6768_installers_mcs_and_scams_a9ca4f.md",
+      "anchor": "https://mcscertified.com/standards-tools-library/",
+      "target": "https://mcscertified.com/standards-tools-library/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "solar_panels_and_home_batteries_fo_ab6768_installers_mcs_and_scams_a9ca4f.md",
+      "anchor": "https://mcscertified.com/update-on-pas-63100-and-iet-code-of-practice-3rd-edition/",
+      "target": "https://mcscertified.com/update-on-pas-63100-and-iet-code-of-practice-3rd-edition/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "solar_panels_and_home_batteries_fo_ab6768_installers_mcs_and_scams_a9ca4f.md",
+      "anchor": "https://electrical.theiet.org/bs-7671-18th-edition-wiring-regulations/",
+      "target": "https://electrical.theiet.org/bs-7671-18th-edition-wiring-regulations/",
       "generic": false,
       "probable_mismatch": false
     },
@@ -917,6 +1015,41 @@
       "page": "solar_panels_and_home_batteries_fo_ab6768_sources_bce16d.md",
       "anchor": "https://www.niceic.com/",
       "target": "https://www.niceic.com/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "solar_panels_and_home_batteries_fo_ab6768_sources_bce16d.md",
+      "anchor": "https://mcscertified.com/standards-tools-library/",
+      "target": "https://mcscertified.com/standards-tools-library/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "solar_panels_and_home_batteries_fo_ab6768_sources_bce16d.md",
+      "anchor": "https://knowledge.bsigroup.com/products/electrical-installations-protection-against-fire-of-battery-energy-storage-systems-for-use-in-dwellings-specification",
+      "target": "https://knowledge.bsigroup.com/products/electrical-installations-protection-against-fire-of-battery-energy-storage-systems-for-use-in-dwellings-specification",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "solar_panels_and_home_batteries_fo_ab6768_sources_bce16d.md",
+      "anchor": "https://electrical.theiet.org/bs-7671-18th-edition-wiring-regulations/",
+      "target": "https://electrical.theiet.org/bs-7671-18th-edition-wiring-regulations/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "solar_panels_and_home_batteries_fo_ab6768_sources_bce16d.md",
+      "anchor": "https://givenergy.com/wp-content/uploads/2026/03/UK-Datasheet-Giv-Bat-9.5-Gen-3-v2.pdf",
+      "target": "https://givenergy.com/wp-content/uploads/2026/03/UK-Datasheet-Giv-Bat-9.5-Gen-3-v2.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "solar_panels_and_home_batteries_fo_ab6768_sources_bce16d.md",
+      "anchor": "https://energylibrary.tesla.com/docs/Public/EnergyStorage/Powerwall/3/Datasheet/en-ie/Powerwall-3-Datasheet-IE.pdf",
+      "target": "https://energylibrary.tesla.com/docs/Public/EnergyStorage/Powerwall/3/Datasheet/en-ie/Powerwall-3-Datasheet-IE.pdf",
       "generic": false,
       "probable_mismatch": false
     },
@@ -1108,7 +1241,7 @@
     "max_distinct_destinations_per_anchor": 1
   },
   "grants_authority": false,
-  "site_id": "captain-20261225-solar-uk-2026",
+  "site_id": "uk-solar-battery-guide-2026",
   "pages_read": 15,
   "status": "measured"
 }

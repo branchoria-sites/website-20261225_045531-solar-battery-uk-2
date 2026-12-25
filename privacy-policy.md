@@ -3,7 +3,7 @@ layout: default
 title: "Privacy Policy"
 permalink: /privacy-policy/
 description: "How this site handles privacy, analytics, cookies and affiliate links."
-last_modified_at: "2026-12-25 05:05:52"
+last_modified_at: "2026-12-25 06:48:18"
 structured_data_article: false
 toc_items:
   - level: 2
@@ -24,6 +24,9 @@ toc_items:
   - level: 2
     text: "Changes"
     id: "changes"
+  - level: 2
+    text: "Questions"
+    id: "questions"
 ---
 UK Solar & Battery Guide 2026 is a static, informational reference site. It has no accounts, no registration, no comments and no newsletter, and it does not ask visitors for personal information.
 
@@ -50,3 +53,6 @@ We do not sell personal information, we do not run user profiles or newsletters,
 ## Changes {#changes}
 
 This policy may be updated as the site changes. The version in effect is the one published here, generated on 2026-12-25.
+## Questions {#questions}
+
+If you have questions about this policy, contact the publishers via [the public issue tracker](https://github.com/branchoria-sites/website-20261225_045531-solar-battery-uk-2/issues).

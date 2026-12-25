@@ -1,1 +1,48 @@
-[]
+[
+ {
+  "id": "payback",
+  "kind": "payback",
+  "page": "/solar-panel-and-home-battery-costs/",
+  "kicker": "Interactive calculator",
+  "title": "Solar payback: what an annual saving buys you",
+  "description": "Simple payback = net upfront cost divided by annual net benefit, as stated in this article. Move the inputs to see the payback year, the net position at the horizon and the share of capital recovered.",
+  "currency": "£",
+  "defaults": {
+   "upfront": 7600.0,
+   "annual": 760.0,
+   "horizon": 10
+  },
+  "presets": [
+   {
+    "label": "£7,600 upfront, £760 a year",
+    "upfront": 7600.0,
+    "annual": 760.0
+   },
+   {
+    "label": "£1,600 a year",
+    "annual": 1600.0
+   },
+   {
+    "label": "£500 a year",
+    "annual": 500.0
+   },
+   {
+    "label": "£1,000 a year",
+    "annual": 1000.0
+   },
+   {
+    "label": "£1,400 a year",
+    "annual": 1400.0
+   },
+   {
+    "label": "£50 a year",
+    "annual": 50.0
+   },
+   {
+    "label": "£450 a year",
+    "annual": 450.0
+   }
+  ],
+  "note": "Parsed from the article: net upfront cost £7,600; annual net benefit £760; 10-year horizon. Simple payback is undiscounted and ignores degradation, financing and tariff changes."
+ }
+]

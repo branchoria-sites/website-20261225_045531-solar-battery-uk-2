@@ -4,85 +4,85 @@
    "id": "/solar-panels-and-home-batteries/",
    "label": "Solar Panels and Home Batteries for a Typical UK Home in 2026",
    "kind": "page",
-   "words": 2555
+   "words": 1842
   },
   {
    "id": "/home-battery-lifespan-degradation-safety/",
    "label": "Home battery lifespan, degradation, safety and maintenance in 2026",
    "kind": "page",
-   "words": 2440
+   "words": 1838
   },
   {
    "id": "/solar-panel-and-home-battery-costs/",
    "label": "Solar panel and home battery costs, payback and savings in the UK in 2026",
    "kind": "page",
-   "words": 2719
+   "words": 2031
   },
   {
    "id": "/ev-owners-and-smart-tariffs/",
    "label": "EV owners, time of use tariffs and home batteries: is solar worth it in 2026?",
    "kind": "page",
-   "words": 2408
+   "words": 1598
   },
   {
    "id": "/faq-and-myths/",
    "label": "Solar panels and home batteries: common questions and myths",
    "kind": "page",
-   "words": 1546
+   "words": 1293
   },
   {
    "id": "/solar-panels-and-batteries-for-flats/",
    "label": "Solar panels and batteries for flats, renters and leaseholders in the UK",
    "kind": "page",
-   "words": 2303
+   "words": 1629
   },
   {
    "id": "/solar-and-home-battery-glossary-key/",
    "label": "Solar and home battery glossary: key terms, units and standards",
    "kind": "page",
-   "words": 1421
+   "words": 1151
   },
   {
    "id": "/grants-vat-relief-and-export-payments/",
    "label": "Grants, VAT relief and export payments for solar and batteries in the UK in 2026",
    "kind": "page",
-   "words": 2473
+   "words": 1476
   },
   {
    "id": "/how-solar-panels-and-home-batteries-work/",
    "label": "How solar panels and home batteries work in a UK home",
    "kind": "page",
-   "words": 1904
+   "words": 1428
   },
   {
    "id": "/choosing-an-installer/",
    "label": "Choosing a solar installer: MCS certification, warranties and avoiding scams",
    "kind": "page",
-   "words": 2333
+   "words": 1639
   },
   {
    "id": "/solar-only-vs-solar-plus-battery-vs/",
    "label": "Solar only vs solar plus battery vs battery only: which is right for your home?",
    "kind": "page",
-   "words": 2206
+   "words": 1200
   },
   {
    "id": "/sources-and-verification/",
    "label": "Sources, official data and how to verify claims",
    "kind": "page",
-   "words": 1475
+   "words": 1028
   },
   {
    "id": "/the-big-picture-how-solar-panels/",
    "label": "The big picture: how solar panels and home batteries for a typical UK home in 2026 fits together",
    "kind": "page",
-   "words": 1522
+   "words": 1261
   },
   {
    "id": "/which-solar-and-battery-setup-suits/",
    "label": "Which solar and battery setup suits your household? Recommendations by home type and usage",
    "kind": "page",
-   "words": 2723
+   "words": 1290
   }
  ],
  "edges": [
@@ -152,6 +152,166 @@
    "kind": "links_to"
   },
   {
+   "source": "/solar-panels-and-home-batteries/",
+   "target": "https://energysavingtrust.org.uk/advice/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panels-and-home-batteries/",
+   "target": "https://energysavingtrust.org.uk/advice/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panels-and-home-batteries/",
+   "target": "https://www.theguardian.com/environment/2026/aug/21/cut-cost-of-loans-for-solar-panels-on-uk-homes-ministers-urged",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panels-and-home-batteries/",
+   "target": "https://www.moneysavingexpert.com/utilities/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panels-and-home-batteries/",
+   "target": "https://www.carbonbrief.org/analysis-uk-solar-power-hits-record-high-over-summer-2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panels-and-home-batteries/",
+   "target": "https://energysavingtrust.org.uk/advice/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panels-and-home-batteries/",
+   "target": "https://www.moneysavingexpert.com/utilities/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panels-and-home-batteries/",
+   "target": "https://www.theguardian.com/environment/2026/aug/21/cut-cost-of-loans-for-solar-panels-on-uk-homes-ministers-urged",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panels-and-home-batteries/",
+   "target": "https://www.theguardian.com/environment/2025/feb/13/solar-panels-could-cut-energy-bills-by-quarter-fuel-poor-uk-families-study",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panels-and-home-batteries/",
+   "target": "https://en.wikipedia.org/wiki/Solar_panel",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panels-and-home-batteries/",
+   "target": "https://energysavingtrust.org.uk/advice/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panels-and-home-batteries/",
+   "target": "https://www.moneysavingexpert.com/utilities/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panels-and-home-batteries/",
+   "target": "https://energysavingtrust.org.uk/advice/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panels-and-home-batteries/",
+   "target": "https://energysavingtrust.org.uk/advice/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panels-and-home-batteries/",
+   "target": "https://www.theguardian.com/environment/2026/aug/21/cut-cost-of-loans-for-solar-panels-on-uk-homes-ministers-urged",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panels-and-home-batteries/",
+   "target": "https://www.moneysavingexpert.com/utilities/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panels-and-home-batteries/",
+   "target": "https://www.financial-news.co.uk/what-uk-solar-panels-actually-cost-in-2026-and-what-moves-the-number/",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panels-and-home-batteries/",
+   "target": "https://www.carbonbrief.org/analysis-how-plug-in-solar-can-save-uk-homes-1100-on-energy-bills",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panels-and-home-batteries/",
+   "target": "https://en.wikipedia.org/wiki/Balcony_solar_power",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panels-and-home-batteries/",
+   "target": "https://www.mdpi.com/2072-666X/15/8/996",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panels-and-home-batteries/",
+   "target": "https://imapsource.org/article/56001-a-study-on-prevalent-factors-behind-efficiency-deterioration-of-a-typical-low-power-solar-panel",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panels-and-home-batteries/",
+   "target": "https://ijrer.org/index.php/ijrer/article/view/11046",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panels-and-home-batteries/",
+   "target": "https://www.rte.ie/brainstorm/2026/1216/1569962-energy-renewables-ev-solar-panels-considerations-planning/",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panels-and-home-batteries/",
+   "target": "https://www.moneysavingexpert.com/utilities/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panels-and-home-batteries/",
+   "target": "https://www.theguardian.com/environment/2026/aug/21/cut-cost-of-loans-for-solar-panels-on-uk-homes-ministers-urged",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panels-and-home-batteries/",
+   "target": "https://www.theguardian.com/environment/2025/feb/13/solar-panels-could-cut-energy-bills-by-quarter-fuel-poor-uk-families-study",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panels-and-home-batteries/",
+   "target": "https://energysavingtrust.org.uk/advice/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panels-and-home-batteries/",
+   "target": "https://energysavingtrust.org.uk/advice/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panels-and-home-batteries/",
+   "target": "https://energysavingtrust.org.uk/advice/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panels-and-home-batteries/",
+   "target": "https://www.theguardian.com/environment/2026/aug/21/cut-cost-of-loans-for-solar-panels-on-uk-homes-ministers-urged",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panels-and-home-batteries/",
+   "target": "https://www.carbonbrief.org/analysis-how-plug-in-solar-can-save-uk-homes-1100-on-energy-bills",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panels-and-home-batteries/",
+   "target": "https://www.theguardian.com/environment/2025/feb/13/solar-panels-could-cut-energy-bills-by-quarter-fuel-poor-uk-families-study",
+   "kind": "cites"
+  },
+  {
    "source": "/home-battery-lifespan-degradation-safety/",
    "target": "/choosing-an-installer/",
    "kind": "links_to"
@@ -202,6 +362,146 @@
    "kind": "links_to"
   },
   {
+   "source": "/home-battery-lifespan-degradation-safety/",
+   "target": "https://rpsonline.com.sg/proceedings/esrel2026/html/esrel26-p26385.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/home-battery-lifespan-degradation-safety/",
+   "target": "https://www.researchsquare.com/article/rs-7698899/v1",
+   "kind": "cites"
+  },
+  {
+   "source": "/home-battery-lifespan-degradation-safety/",
+   "target": "https://www.nanoge.org/proceedings/MATSUSSpring26/69ae91904bd70046d805adfe",
+   "kind": "cites"
+  },
+  {
+   "source": "/home-battery-lifespan-degradation-safety/",
+   "target": "https://rpsonline.com.sg/proceedings/esrel2026/html/esrel26-p26385.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/home-battery-lifespan-degradation-safety/",
+   "target": "https://www.fleetnews.co.uk/news/largest-used-ev-study-reveals-battery-degradation-rates",
+   "kind": "cites"
+  },
+  {
+   "source": "/home-battery-lifespan-degradation-safety/",
+   "target": "https://www.fleetnews.co.uk/news/largest-used-ev-study-reveals-battery-degradation-rates",
+   "kind": "cites"
+  },
+  {
+   "source": "/home-battery-lifespan-degradation-safety/",
+   "target": "https://www.mdpi.com/2673-9941/6/5/57",
+   "kind": "cites"
+  },
+  {
+   "source": "/home-battery-lifespan-degradation-safety/",
+   "target": "https://en.wikipedia.org/wiki/Electric_vehicle_battery",
+   "kind": "cites"
+  },
+  {
+   "source": "/home-battery-lifespan-degradation-safety/",
+   "target": "https://www.technologynetworks.com/applied-sciences/news/new-insights-into-all-solid-state-battery-degradation-381780",
+   "kind": "cites"
+  },
+  {
+   "source": "/home-battery-lifespan-degradation-safety/",
+   "target": "https://www.nanoge.org/proceedings/MATSUSSpring26/69ae91904bd70046d805adfe",
+   "kind": "cites"
+  },
+  {
+   "source": "/home-battery-lifespan-degradation-safety/",
+   "target": "https://knowledge.bsigroup.com/products/electrical-installations-protection-against-fire-of-battery-energy-storage-systems-for-use-in-dwellings-specification",
+   "kind": "cites"
+  },
+  {
+   "source": "/home-battery-lifespan-degradation-safety/",
+   "target": "https://www.bsigroup.com/en-GB/insights-and-media/insights/brochures/pas-63100-protection-against-fire-of-battery-energy-storage-systems/",
+   "kind": "cites"
+  },
+  {
+   "source": "/home-battery-lifespan-degradation-safety/",
+   "target": "https://electrical.theiet.org/bs-7671-18th-edition-wiring-regulations/",
+   "kind": "cites"
+  },
+  {
+   "source": "/home-battery-lifespan-degradation-safety/",
+   "target": "https://mcscertified.com/",
+   "kind": "cites"
+  },
+  {
+   "source": "/home-battery-lifespan-degradation-safety/",
+   "target": "https://www.ofgem.gov.uk/environmental-and-social-schemes/smart-export-guarantee-seg",
+   "kind": "cites"
+  },
+  {
+   "source": "/home-battery-lifespan-degradation-safety/",
+   "target": "https://www.electricalsafetyfirst.org.uk/",
+   "kind": "cites"
+  },
+  {
+   "source": "/home-battery-lifespan-degradation-safety/",
+   "target": "https://www.nationalfirechiefs.org.uk/",
+   "kind": "cites"
+  },
+  {
+   "source": "/home-battery-lifespan-degradation-safety/",
+   "target": "https://en.wikipedia.org/wiki/Battery_energy_storage_system",
+   "kind": "cites"
+  },
+  {
+   "source": "/home-battery-lifespan-degradation-safety/",
+   "target": "https://www.which.co.uk/reviews/solar-panels/article/solar-panels/solar-panel-battery-storage-a2AfJ0s5tCyT",
+   "kind": "cites"
+  },
+  {
+   "source": "/home-battery-lifespan-degradation-safety/",
+   "target": "https://www.gov.uk/topic/environmental-management/waste",
+   "kind": "cites"
+  },
+  {
+   "source": "/home-battery-lifespan-degradation-safety/",
+   "target": "https://www.fleetnews.co.uk/news/largest-used-ev-study-reveals-battery-degradation-rates",
+   "kind": "cites"
+  },
+  {
+   "source": "/home-battery-lifespan-degradation-safety/",
+   "target": "https://givenergy.com/wp-content/uploads/2026/03/UK-Datasheet-Giv-Bat-9.5-Gen-3-v2.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/home-battery-lifespan-degradation-safety/",
+   "target": "https://energylibrary.tesla.com/docs/Public/EnergyStorage/Powerwall/3/Datasheet/en-ie/Powerwall-3-Datasheet-IE.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/home-battery-lifespan-degradation-safety/",
+   "target": "https://www.which.co.uk/reviews/solar-panels/article/solar-panels/solar-panel-battery-storage-a2AfJ0s5tCyT",
+   "kind": "cites"
+  },
+  {
+   "source": "/home-battery-lifespan-degradation-safety/",
+   "target": "https://mcscertified.com/",
+   "kind": "cites"
+  },
+  {
+   "source": "/home-battery-lifespan-degradation-safety/",
+   "target": "https://www.ofgem.gov.uk/environmental-and-social-schemes/smart-export-guarantee-seg",
+   "kind": "cites"
+  },
+  {
+   "source": "/home-battery-lifespan-degradation-safety/",
+   "target": "https://energysavingtrust.org.uk/advice/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/home-battery-lifespan-degradation-safety/",
+   "target": "https://www.moneysavingexpert.com/utilities/solar-panels/",
+   "kind": "cites"
+  },
+  {
    "source": "/solar-panel-and-home-battery-costs/",
    "target": "/ev-owners-and-smart-tariffs/",
    "kind": "links_to"
@@ -242,6 +542,181 @@
    "kind": "links_to"
   },
   {
+   "source": "/solar-panel-and-home-battery-costs/",
+   "target": "https://energysavingtrust.org.uk/advice/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panel-and-home-battery-costs/",
+   "target": "https://www.moneysavingexpert.com/utilities/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panel-and-home-battery-costs/",
+   "target": "https://www.theguardian.com/environment/2026/aug/21/cut-cost-of-loans-for-solar-panels-on-uk-homes-ministers-urged",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panel-and-home-battery-costs/",
+   "target": "https://www.mdpi.com/2673-9941/6/5/57",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panel-and-home-battery-costs/",
+   "target": "https://energysavingtrust.org.uk/advice/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panel-and-home-battery-costs/",
+   "target": "https://www.moneysavingexpert.com/utilities/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panel-and-home-battery-costs/",
+   "target": "https://www.theguardian.com/environment/2026/aug/21/cut-cost-of-loans-for-solar-panels-on-uk-homes-ministers-urged",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panel-and-home-battery-costs/",
+   "target": "https://www.financial-news.co.uk/what-uk-solar-panels-actually-cost-in-2026-and-what-moves-the-number/",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panel-and-home-battery-costs/",
+   "target": "https://www.financial-news.co.uk/what-uk-solar-panels-actually-cost-in-2026-and-what-moves-the-number/",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panel-and-home-battery-costs/",
+   "target": "https://www.mdpi.com/2673-9941/6/5/57",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panel-and-home-battery-costs/",
+   "target": "https://www.rte.ie/brainstorm/2026/1216/1569962-energy-renewables-ev-solar-panels-considerations-planning/",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panel-and-home-battery-costs/",
+   "target": "https://www.thesun.co.uk/money/41412927/plug-in-solar-panels-slash-energy-bills/",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panel-and-home-battery-costs/",
+   "target": "https://www.ibtimes.co.uk/zendure-solarflow-uk-solar-battery-guide-1839967",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panel-and-home-battery-costs/",
+   "target": "https://energysavingtrust.org.uk/advice/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panel-and-home-battery-costs/",
+   "target": "https://www.theguardian.com/environment/2026/aug/21/cut-cost-of-loans-for-solar-panels-on-uk-homes-ministers-urged",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panel-and-home-battery-costs/",
+   "target": "https://www.financial-news.co.uk/what-uk-solar-panels-actually-cost-in-2026-and-what-moves-the-number/",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panel-and-home-battery-costs/",
+   "target": "https://givenergy.com/wp-content/uploads/2026/03/UK-Datasheet-Giv-Bat-9.5-Gen-3-v2.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panel-and-home-battery-costs/",
+   "target": "https://www.jasolar.eu/fileadmin/data/products/4.0/JAM54D41_GB.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panel-and-home-battery-costs/",
+   "target": "https://energylibrary.tesla.com/docs/Public/EnergyStorage/Powerwall/3/Datasheet/en-ie/Powerwall-3-Datasheet-IE.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panel-and-home-battery-costs/",
+   "target": "https://www.theguardian.com/money/2023/mar/04/solar-panels-home-batteries-save-cut-bill-costs",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panel-and-home-battery-costs/",
+   "target": "https://www.moneysavingexpert.com/utilities/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panel-and-home-battery-costs/",
+   "target": "https://www.mdpi.com/2673-9941/6/5/57",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panel-and-home-battery-costs/",
+   "target": "https://www.moneysavingexpert.com/utilities/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panel-and-home-battery-costs/",
+   "target": "https://www.mdpi.com/2673-9941/6/5/57",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panel-and-home-battery-costs/",
+   "target": "https://www.rte.ie/brainstorm/2026/1216/1569962-energy-renewables-ev-solar-panels-considerations-planning/",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panel-and-home-battery-costs/",
+   "target": "https://www.moneysavingexpert.com/utilities/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panel-and-home-battery-costs/",
+   "target": "https://www.theguardian.com/environment/2026/aug/21/cut-cost-of-loans-for-solar-panels-on-uk-homes-ministers-urged",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panel-and-home-battery-costs/",
+   "target": "https://www.theguardian.com/environment/2026/aug/21/cut-cost-of-loans-for-solar-panels-on-uk-homes-ministers-urged",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panel-and-home-battery-costs/",
+   "target": "https://www.moneysavingexpert.com/utilities/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panel-and-home-battery-costs/",
+   "target": "https://www.mdpi.com/2673-9941/6/5/57",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panel-and-home-battery-costs/",
+   "target": "https://www.financial-news.co.uk/what-uk-solar-panels-actually-cost-in-2026-and-what-moves-the-number/",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panel-and-home-battery-costs/",
+   "target": "https://energysavingtrust.org.uk/advice/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panel-and-home-battery-costs/",
+   "target": "https://energysavingtrust.org.uk/advice/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panel-and-home-battery-costs/",
+   "target": "https://www.theguardian.com/environment/2026/aug/21/cut-cost-of-loans-for-solar-panels-on-uk-homes-ministers-urged",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panel-and-home-battery-costs/",
+   "target": "https://www.mdpi.com/2673-9941/6/5/57",
+   "kind": "cites"
+  },
+  {
    "source": "/ev-owners-and-smart-tariffs/",
    "target": "/faq-and-myths/",
    "kind": "links_to"
@@ -282,6 +757,101 @@
    "kind": "links_to"
   },
   {
+   "source": "/ev-owners-and-smart-tariffs/",
+   "target": "https://bmmagazine.co.uk/business/ev-charger-installation-existing-solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/ev-owners-and-smart-tariffs/",
+   "target": "https://www.which.co.uk/reviews/solar-panels/article/solar-panels/solar-panel-battery-storage-a2AfJ0s5tCyT",
+   "kind": "cites"
+  },
+  {
+   "source": "/ev-owners-and-smart-tariffs/",
+   "target": "https://www.uswitch.com/electric-car/ev-energy-tariffs/guides/should-ev-owners-get-fixed-or-time-of-use-tariff/",
+   "kind": "cites"
+  },
+  {
+   "source": "/ev-owners-and-smart-tariffs/",
+   "target": "https://www.uswitch.com/electric-car/ev-energy-tariffs/guides/should-ev-owners-get-fixed-or-time-of-use-tariff/",
+   "kind": "cites"
+  },
+  {
+   "source": "/ev-owners-and-smart-tariffs/",
+   "target": "https://www.uswitch.com/electric-car/ev-energy-tariffs/guides/should-ev-owners-get-fixed-or-time-of-use-tariff/",
+   "kind": "cites"
+  },
+  {
+   "source": "/ev-owners-and-smart-tariffs/",
+   "target": "https://www.uswitch.com/electric-car/ev-energy-tariffs/guides/should-ev-owners-get-fixed-or-time-of-use-tariff/",
+   "kind": "cites"
+  },
+  {
+   "source": "/ev-owners-and-smart-tariffs/",
+   "target": "https://bmmagazine.co.uk/business/ev-charger-installation-existing-solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/ev-owners-and-smart-tariffs/",
+   "target": "https://www.uswitch.com/electric-car/ev-energy-tariffs/guides/should-ev-owners-get-fixed-or-time-of-use-tariff/",
+   "kind": "cites"
+  },
+  {
+   "source": "/ev-owners-and-smart-tariffs/",
+   "target": "https://www.which.co.uk/reviews/solar-panels/article/solar-panels/solar-panel-battery-storage-a2AfJ0s5tCyT",
+   "kind": "cites"
+  },
+  {
+   "source": "/ev-owners-and-smart-tariffs/",
+   "target": "https://www.which.co.uk/reviews/solar-panels/article/solar-panels/solar-panel-battery-storage-a2AfJ0s5tCyT",
+   "kind": "cites"
+  },
+  {
+   "source": "/ev-owners-and-smart-tariffs/",
+   "target": "https://www.which.co.uk/reviews/solar-panels/article/solar-panels/solar-panel-battery-storage-a2AfJ0s5tCyT",
+   "kind": "cites"
+  },
+  {
+   "source": "/ev-owners-and-smart-tariffs/",
+   "target": "https://www.rte.ie/brainstorm/2026/1216/1569962-energy-renewables-ev-solar-panels-considerations-planning/",
+   "kind": "cites"
+  },
+  {
+   "source": "/ev-owners-and-smart-tariffs/",
+   "target": "https://www.uswitch.com/electric-car/ev-energy-tariffs/guides/should-ev-owners-get-fixed-or-time-of-use-tariff/",
+   "kind": "cites"
+  },
+  {
+   "source": "/ev-owners-and-smart-tariffs/",
+   "target": "https://bmmagazine.co.uk/business/ev-charger-installation-existing-solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/ev-owners-and-smart-tariffs/",
+   "target": "https://www.ofgem.gov.uk/environmental-and-social-schemes/smart-export-guarantee-seg",
+   "kind": "cites"
+  },
+  {
+   "source": "/ev-owners-and-smart-tariffs/",
+   "target": "https://www.gov.uk/guidance/find-government-grants",
+   "kind": "cites"
+  },
+  {
+   "source": "/ev-owners-and-smart-tariffs/",
+   "target": "https://www.ofgem.gov.uk/environmental-and-social-schemes/smart-export-guarantee-seg",
+   "kind": "cites"
+  },
+  {
+   "source": "/ev-owners-and-smart-tariffs/",
+   "target": "https://www.insidehousing.co.uk/news/call-for-evidence-to-address-solar-disparity-between-houses-and-flats-97506",
+   "kind": "cites"
+  },
+  {
+   "source": "/ev-owners-and-smart-tariffs/",
+   "target": "https://www.insidehousing.co.uk/news/call-for-evidence-to-address-solar-disparity-between-houses-and-flats-97506",
+   "kind": "cites"
+  },
+  {
    "source": "/faq-and-myths/",
    "target": "/grants-vat-relief-and-export-payments/",
    "kind": "links_to"
@@ -315,6 +885,166 @@
    "source": "/faq-and-myths/",
    "target": "/which-solar-and-battery-setup-suits/",
    "kind": "links_to"
+  },
+  {
+   "source": "/faq-and-myths/",
+   "target": "https://energysavingtrust.org.uk/advice/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/faq-and-myths/",
+   "target": "https://www.moneysavingexpert.com/utilities/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/faq-and-myths/",
+   "target": "https://energysavingtrust.org.uk/advice/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/faq-and-myths/",
+   "target": "https://www.moneysavingexpert.com/utilities/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/faq-and-myths/",
+   "target": "https://www.which.co.uk/reviews/solar-panels/article/solar-panels/solar-panel-myths-five-common-concerns-about-solar-pv-debunked-asFB11x4Rm3P",
+   "kind": "cites"
+  },
+  {
+   "source": "/faq-and-myths/",
+   "target": "https://www.which.co.uk/reviews/solar-panels/article/solar-panels/buying-advice-for-solar-panels-avuN96O3Tapz",
+   "kind": "cites"
+  },
+  {
+   "source": "/faq-and-myths/",
+   "target": "https://www.moneysavingexpert.com/utilities/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/faq-and-myths/",
+   "target": "https://www.moneysavingexpert.com/utilities/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/faq-and-myths/",
+   "target": "https://www.which.co.uk/reviews/solar-panels/article/solar-panels/buying-advice-for-solar-panels-avuN96O3Tapz",
+   "kind": "cites"
+  },
+  {
+   "source": "/faq-and-myths/",
+   "target": "https://www.express.co.uk/finance/personalfinance/1662109/solar-panels-price-myths-debunked-uk",
+   "kind": "cites"
+  },
+  {
+   "source": "/faq-and-myths/",
+   "target": "https://en.wikipedia.org/wiki/Energy_storage",
+   "kind": "cites"
+  },
+  {
+   "source": "/faq-and-myths/",
+   "target": "https://www.intechopen.com/chapters/12226",
+   "kind": "cites"
+  },
+  {
+   "source": "/faq-and-myths/",
+   "target": "https://energysavingtrust.org.uk/advice/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/faq-and-myths/",
+   "target": "https://www.yahoo.com/lifestyle/articles/energy-expert-busts-common-solar-101541911.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/faq-and-myths/",
+   "target": "https://www.express.co.uk/finance/personalfinance/1662109/solar-panels-price-myths-debunked-uk",
+   "kind": "cites"
+  },
+  {
+   "source": "/faq-and-myths/",
+   "target": "https://www.express.co.uk/finance/personalfinance/1662109/solar-panels-price-myths-debunked-uk",
+   "kind": "cites"
+  },
+  {
+   "source": "/faq-and-myths/",
+   "target": "https://www.yahoo.com/lifestyle/articles/energy-expert-breaks-down-common-114500959.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/faq-and-myths/",
+   "target": "https://www.express.co.uk/finance/personalfinance/1662109/solar-panels-price-myths-debunked-uk",
+   "kind": "cites"
+  },
+  {
+   "source": "/faq-and-myths/",
+   "target": "https://www.which.co.uk/reviews/solar-panels/article/solar-panels/buying-advice-for-solar-panels-avuN96O3Tapz",
+   "kind": "cites"
+  },
+  {
+   "source": "/faq-and-myths/",
+   "target": "https://www.which.co.uk/reviews/solar-panels/article/solar-panels/buying-advice-for-solar-panels-avuN96O3Tapz",
+   "kind": "cites"
+  },
+  {
+   "source": "/faq-and-myths/",
+   "target": "https://energysavingtrust.org.uk/advice/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/faq-and-myths/",
+   "target": "https://www.which.co.uk/reviews/solar-panels/article/solar-panels/buying-advice-for-solar-panels-avuN96O3Tapz",
+   "kind": "cites"
+  },
+  {
+   "source": "/faq-and-myths/",
+   "target": "https://www.moneysavingexpert.com/utilities/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/faq-and-myths/",
+   "target": "https://www.moneysavingexpert.com/utilities/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/faq-and-myths/",
+   "target": "https://www.which.co.uk/reviews/solar-panels/article/solar-panels/solar-panel-myths-five-common-concerns-about-solar-pv-debunked-asFB11x4Rm3P",
+   "kind": "cites"
+  },
+  {
+   "source": "/faq-and-myths/",
+   "target": "https://energysavingtrust.org.uk/advice/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/faq-and-myths/",
+   "target": "https://www.yahoo.com/lifestyle/articles/energy-expert-busts-common-solar-101541911.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/faq-and-myths/",
+   "target": "https://www.moneysavingexpert.com/utilities/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/faq-and-myths/",
+   "target": "https://www.express.co.uk/finance/personalfinance/1662109/solar-panels-price-myths-debunked-uk",
+   "kind": "cites"
+  },
+  {
+   "source": "/faq-and-myths/",
+   "target": "https://en.wikipedia.org/wiki/Energy_storage",
+   "kind": "cites"
+  },
+  {
+   "source": "/faq-and-myths/",
+   "target": "https://www.which.co.uk/reviews/solar-panels/article/solar-panels/buying-advice-for-solar-panels-avuN96O3Tapz",
+   "kind": "cites"
+  },
+  {
+   "source": "/faq-and-myths/",
+   "target": "https://www.express.co.uk/finance/personalfinance/1662109/solar-panels-price-myths-debunked-uk",
+   "kind": "cites"
   },
   {
    "source": "/solar-panels-and-batteries-for-flats/",
@@ -362,6 +1092,151 @@
    "kind": "links_to"
   },
   {
+   "source": "/solar-panels-and-batteries-for-flats/",
+   "target": "https://www.retailgazette.co.uk/blog/2026/12/currys-becomes-first-uk-chain-to-sell-plug-in-solar-panels-in-stores/",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panels-and-batteries-for-flats/",
+   "target": "https://www.theguardian.com/money/2026/jul/23/uk-households-free-install-plug-in-balcony-solar-panels",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panels-and-batteries-for-flats/",
+   "target": "https://uk.news.yahoo.com/where-renters-t-install-solar-093822568.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panels-and-batteries-for-flats/",
+   "target": "https://uk.finance.yahoo.com/news/plug-solar-panels-sale-shops-073511279.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panels-and-batteries-for-flats/",
+   "target": "https://www.theguardian.com/money/2026/jul/23/uk-households-free-install-plug-in-balcony-solar-panels",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panels-and-batteries-for-flats/",
+   "target": "https://theconversation.com/how-balcony-solar-can-help-renters-and-homeowners-save-money-281620",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panels-and-batteries-for-flats/",
+   "target": "https://www.insidehousing.co.uk/news/call-for-evidence-to-address-solar-disparity-between-houses-and-flats-97506",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panels-and-batteries-for-flats/",
+   "target": "https://energysavingtrust.org.uk/advice/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panels-and-batteries-for-flats/",
+   "target": "https://www.moneysavingexpert.com/utilities/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panels-and-batteries-for-flats/",
+   "target": "https://theconversation.com/how-balcony-solar-can-help-renters-and-homeowners-save-money-281620",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panels-and-batteries-for-flats/",
+   "target": "https://www.insidehousing.co.uk/news/call-for-evidence-to-address-solar-disparity-between-houses-and-flats-97506",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panels-and-batteries-for-flats/",
+   "target": "https://www.insidehousing.co.uk/news/call-for-evidence-to-address-solar-disparity-between-houses-and-flats-97506",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panels-and-batteries-for-flats/",
+   "target": "https://uk.news.yahoo.com/where-renters-t-install-solar-093822568.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panels-and-batteries-for-flats/",
+   "target": "https://www.retailgazette.co.uk/blog/2026/12/currys-becomes-first-uk-chain-to-sell-plug-in-solar-panels-in-stores/",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panels-and-batteries-for-flats/",
+   "target": "https://www.theguardian.com/environment/2025/jul/04/balcony-solar-may-at-last-become-a-reality-for-flat-residents-in-britain",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panels-and-batteries-for-flats/",
+   "target": "https://www.theguardian.com/money/2026/jul/23/uk-households-free-install-plug-in-balcony-solar-panels",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panels-and-batteries-for-flats/",
+   "target": "https://www.gov.uk/planning-permission-england-wales",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panels-and-batteries-for-flats/",
+   "target": "https://www.retailgazette.co.uk/blog/2026/12/currys-becomes-first-uk-chain-to-sell-plug-in-solar-panels-in-stores/",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panels-and-batteries-for-flats/",
+   "target": "https://www.theguardian.com/money/2026/jul/23/uk-households-free-install-plug-in-balcony-solar-panels",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panels-and-batteries-for-flats/",
+   "target": "https://uk.finance.yahoo.com/news/plug-solar-panels-sale-shops-073511279.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panels-and-batteries-for-flats/",
+   "target": "https://www.insidehousing.co.uk/news/call-for-evidence-to-address-solar-disparity-between-houses-and-flats-97506",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panels-and-batteries-for-flats/",
+   "target": "https://www.insidehousing.co.uk/news/call-for-evidence-to-address-solar-disparity-between-houses-and-flats-97506",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panels-and-batteries-for-flats/",
+   "target": "https://www.gov.uk/guidance/find-government-grants",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panels-and-batteries-for-flats/",
+   "target": "https://uk.news.yahoo.com/where-renters-t-install-solar-093822568.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panels-and-batteries-for-flats/",
+   "target": "https://www.theguardian.com/money/2026/jul/23/uk-households-free-install-plug-in-balcony-solar-panels",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panels-and-batteries-for-flats/",
+   "target": "https://www.ofgem.gov.uk/environmental-and-social-schemes/smart-export-guarantee-seg",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panels-and-batteries-for-flats/",
+   "target": "https://mcscertified.com/",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panels-and-batteries-for-flats/",
+   "target": "https://www.gov.uk/guidance/find-government-grants",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-panels-and-batteries-for-flats/",
+   "target": "https://uk.finance.yahoo.com/news/plug-solar-panels-sale-shops-073511279.html",
+   "kind": "cites"
+  },
+  {
    "source": "/solar-and-home-battery-glossary-key/",
    "target": "/faq-and-myths/",
    "kind": "links_to"
@@ -397,6 +1272,141 @@
    "kind": "links_to"
   },
   {
+   "source": "/solar-and-home-battery-glossary-key/",
+   "target": "https://energysavingtrust.org.uk/advice/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-and-home-battery-glossary-key/",
+   "target": "https://energysavingtrust.org.uk/advice/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-and-home-battery-glossary-key/",
+   "target": "https://energysavingtrust.org.uk/advice/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-and-home-battery-glossary-key/",
+   "target": "https://www.fleetnews.co.uk/news/largest-used-ev-study-reveals-battery-degradation-rates",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-and-home-battery-glossary-key/",
+   "target": "https://www.which.co.uk/reviews/solar-panels/article/solar-panels/solar-panel-battery-storage-a2AfJ0s5tCyT",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-and-home-battery-glossary-key/",
+   "target": "https://www.which.co.uk/reviews/solar-panels/article/solar-panels/solar-panel-battery-storage-a2AfJ0s5tCyT",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-and-home-battery-glossary-key/",
+   "target": "https://mcscertified.com/",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-and-home-battery-glossary-key/",
+   "target": "https://www.ofgem.gov.uk/environmental-and-social-schemes/smart-export-guarantee-seg",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-and-home-battery-glossary-key/",
+   "target": "https://mcscertified.com/",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-and-home-battery-glossary-key/",
+   "target": "https://www.recc.org.uk/",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-and-home-battery-glossary-key/",
+   "target": "https://www.trustmark.org.uk/",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-and-home-battery-glossary-key/",
+   "target": "https://www.niceic.com/",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-and-home-battery-glossary-key/",
+   "target": "https://www.ofgem.gov.uk/environmental-and-social-schemes/smart-export-guarantee-seg",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-and-home-battery-glossary-key/",
+   "target": "https://www.gov.uk/guidance/find-government-grants",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-and-home-battery-glossary-key/",
+   "target": "https://www.gov.uk/guidance/find-government-grants",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-and-home-battery-glossary-key/",
+   "target": "https://www.gov.uk/planning-permission-england-wales",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-and-home-battery-glossary-key/",
+   "target": "https://energysavingtrust.org.uk/advice/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-and-home-battery-glossary-key/",
+   "target": "https://mcscertified.com/",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-and-home-battery-glossary-key/",
+   "target": "https://www.ofgem.gov.uk/environmental-and-social-schemes/smart-export-guarantee-seg",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-and-home-battery-glossary-key/",
+   "target": "https://en.wikipedia.org/wiki/Electric_vehicle_battery",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-and-home-battery-glossary-key/",
+   "target": "https://energysavingtrust.org.uk/advice/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-and-home-battery-glossary-key/",
+   "target": "https://www.moneysavingexpert.com/utilities/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-and-home-battery-glossary-key/",
+   "target": "https://www.ofgem.gov.uk/environmental-and-social-schemes/smart-export-guarantee-seg",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-and-home-battery-glossary-key/",
+   "target": "https://mcscertified.com/",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-and-home-battery-glossary-key/",
+   "target": "https://www.gov.uk/guidance/find-government-grants",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-and-home-battery-glossary-key/",
+   "target": "https://www.gov.uk/planning-permission-england-wales",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-and-home-battery-glossary-key/",
+   "target": "https://www.which.co.uk/reviews/solar-panels/article/solar-panels/solar-panel-battery-storage-a2AfJ0s5tCyT",
+   "kind": "cites"
+  },
+  {
    "source": "/grants-vat-relief-and-export-payments/",
    "target": "/ev-owners-and-smart-tariffs/",
    "kind": "links_to"
@@ -425,6 +1435,66 @@
    "source": "/grants-vat-relief-and-export-payments/",
    "target": "/which-solar-and-battery-setup-suits/",
    "kind": "links_to"
+  },
+  {
+   "source": "/grants-vat-relief-and-export-payments/",
+   "target": "https://www.moneysavingexpert.com/utilities/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/grants-vat-relief-and-export-payments/",
+   "target": "https://www.find-government-grants.service.gov.uk/grants",
+   "kind": "cites"
+  },
+  {
+   "source": "/grants-vat-relief-and-export-payments/",
+   "target": "https://www.gov.uk/guidance/find-government-grants",
+   "kind": "cites"
+  },
+  {
+   "source": "/grants-vat-relief-and-export-payments/",
+   "target": "https://en.wikipedia.org/wiki/Taxation_in_the_United_Kingdom",
+   "kind": "cites"
+  },
+  {
+   "source": "/grants-vat-relief-and-export-payments/",
+   "target": "https://www.find-government-grants.service.gov.uk/grants",
+   "kind": "cites"
+  },
+  {
+   "source": "/grants-vat-relief-and-export-payments/",
+   "target": "https://www.gov.uk/guidance/find-government-grants",
+   "kind": "cites"
+  },
+  {
+   "source": "/grants-vat-relief-and-export-payments/",
+   "target": "https://www.theguardian.com/environment/2026/aug/21/cut-cost-of-loans-for-solar-panels-on-uk-homes-ministers-urged",
+   "kind": "cites"
+  },
+  {
+   "source": "/grants-vat-relief-and-export-payments/",
+   "target": "https://www.theguardian.com/environment/2025/feb/13/solar-panels-could-cut-energy-bills-by-quarter-fuel-poor-uk-families-study",
+   "kind": "cites"
+  },
+  {
+   "source": "/grants-vat-relief-and-export-payments/",
+   "target": "https://www.grantuk.com/",
+   "kind": "cites"
+  },
+  {
+   "source": "/grants-vat-relief-and-export-payments/",
+   "target": "https://www.which.co.uk/reviews/solar-panels/article/solar-panels/solar-panel-battery-storage-a2AfJ0s5tCyT",
+   "kind": "cites"
+  },
+  {
+   "source": "/grants-vat-relief-and-export-payments/",
+   "target": "https://mcscertified.com/standards-tools-library/",
+   "kind": "cites"
+  },
+  {
+   "source": "/grants-vat-relief-and-export-payments/",
+   "target": "https://www.which.co.uk/reviews/solar-panels/article/solar-panels/solar-panel-battery-storage-a2AfJ0s5tCyT",
+   "kind": "cites"
   },
   {
    "source": "/how-solar-panels-and-home-batteries-work/",
@@ -467,6 +1537,141 @@
    "kind": "links_to"
   },
   {
+   "source": "/how-solar-panels-and-home-batteries-work/",
+   "target": "https://energysavingtrust.org.uk/advice/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-solar-panels-and-home-batteries-work/",
+   "target": "https://www.moneysavingexpert.com/utilities/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-solar-panels-and-home-batteries-work/",
+   "target": "https://energysavingtrust.org.uk/advice/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-solar-panels-and-home-batteries-work/",
+   "target": "https://www.which.co.uk/reviews/solar-panels/article/solar-panels/solar-panel-battery-storage-a2AfJ0s5tCyT",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-solar-panels-and-home-batteries-work/",
+   "target": "https://en.wikipedia.org/wiki/Solar_panel",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-solar-panels-and-home-batteries-work/",
+   "target": "https://energysavingtrust.org.uk/advice/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-solar-panels-and-home-batteries-work/",
+   "target": "https://www.jasolar.eu/fileadmin/data/products/4.0/JAM54D41_GB.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-solar-panels-and-home-batteries-work/",
+   "target": "https://givenergy.com/wp-content/uploads/2026/03/UK-Datasheet-Giv-Bat-9.5-Gen-3-v2.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-solar-panels-and-home-batteries-work/",
+   "target": "https://en.wikipedia.org/wiki/Solar_panel",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-solar-panels-and-home-batteries-work/",
+   "target": "https://markets.businessinsider.com/news-release/2026/12/21/3425379/0/en/from-showroom-solar-to-home-backup-fox-ess-puts-battery-storage-to-work-151ugi",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-solar-panels-and-home-batteries-work/",
+   "target": "https://en.wikipedia.org/wiki/Solar_panel",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-solar-panels-and-home-batteries-work/",
+   "target": "https://www.moneysavingexpert.com/utilities/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-solar-panels-and-home-batteries-work/",
+   "target": "https://www.which.co.uk/reviews/solar-panels/article/solar-panels/solar-panel-battery-storage-a2AfJ0s5tCyT",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-solar-panels-and-home-batteries-work/",
+   "target": "https://en.wikipedia.org/wiki/Solar_power_in_the_United_Kingdom",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-solar-panels-and-home-batteries-work/",
+   "target": "https://en.wikipedia.org/wiki/Solar_power_in_the_United_Kingdom",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-solar-panels-and-home-batteries-work/",
+   "target": "https://energysavingtrust.org.uk/advice/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-solar-panels-and-home-batteries-work/",
+   "target": "https://energysavingtrust.org.uk/advice/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-solar-panels-and-home-batteries-work/",
+   "target": "https://www.theguardian.com/money/2023/mar/04/solar-panels-home-batteries-save-cut-bill-costs",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-solar-panels-and-home-batteries-work/",
+   "target": "https://www.which.co.uk/reviews/solar-panels/article/solar-panels/solar-panel-battery-storage-a2AfJ0s5tCyT",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-solar-panels-and-home-batteries-work/",
+   "target": "https://www.moneysavingexpert.com/utilities/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-solar-panels-and-home-batteries-work/",
+   "target": "https://www.which.co.uk/reviews/solar-panels/article/solar-panels/solar-panel-battery-storage-a2AfJ0s5tCyT",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-solar-panels-and-home-batteries-work/",
+   "target": "https://www.which.co.uk/news/article/solar-panel-battery-popularity-is-booming-should-you-buy-one-axTLJ0x8JWop",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-solar-panels-and-home-batteries-work/",
+   "target": "https://energysavingtrust.org.uk/advice/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-solar-panels-and-home-batteries-work/",
+   "target": "https://www.t3.com/home-living/live/black-friday-solar-panel-and-home-battery-deals-live-todays-best-discounts-on-home-energy-tech",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-solar-panels-and-home-batteries-work/",
+   "target": "https://www.t3.com/home-living/smart-home/ecoflows-new-home-battery-arrives-just-as-plug-in-solar-becomes-legal-in-the-uk",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-solar-panels-and-home-batteries-work/",
+   "target": "https://uk.news.yahoo.com/households-wales-solar-panels-no-003000537.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/how-solar-panels-and-home-batteries-work/",
+   "target": "https://ijrer.org/index.php/ijrer/article/view/11046",
+   "kind": "cites"
+  },
+  {
    "source": "/choosing-an-installer/",
    "target": "/grants-vat-relief-and-export-payments/",
    "kind": "links_to"
@@ -500,6 +1705,151 @@
    "source": "/choosing-an-installer/",
    "target": "/which-solar-and-battery-setup-suits/",
    "kind": "links_to"
+  },
+  {
+   "source": "/choosing-an-installer/",
+   "target": "https://ca.news.yahoo.com/choose-solar-panel-installer-110058511.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/choosing-an-installer/",
+   "target": "https://ca.news.yahoo.com/choose-solar-panel-installer-110058511.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/choosing-an-installer/",
+   "target": "https://ca.news.yahoo.com/choose-solar-panel-installer-110058511.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/choosing-an-installer/",
+   "target": "https://ca.news.yahoo.com/choose-solar-panel-installer-110058511.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/choosing-an-installer/",
+   "target": "https://www.expertreviews.co.uk/home-garden/heating-energy/best-solar-panel-installers-uk",
+   "kind": "cites"
+  },
+  {
+   "source": "/choosing-an-installer/",
+   "target": "https://www.aol.co.uk/articles/glow-green-solar-review-costs-111510000.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/choosing-an-installer/",
+   "target": "https://www.ofgem.gov.uk/environmental-and-social-schemes/smart-export-guarantee-seg",
+   "kind": "cites"
+  },
+  {
+   "source": "/choosing-an-installer/",
+   "target": "https://mcscertified.com/standards-tools-library/",
+   "kind": "cites"
+  },
+  {
+   "source": "/choosing-an-installer/",
+   "target": "https://mcscertified.com/update-on-pas-63100-and-iet-code-of-practice-3rd-edition/",
+   "kind": "cites"
+  },
+  {
+   "source": "/choosing-an-installer/",
+   "target": "https://ca.news.yahoo.com/choose-solar-panel-installer-110058511.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/choosing-an-installer/",
+   "target": "https://ca.news.yahoo.com/choose-solar-panel-installer-110058511.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/choosing-an-installer/",
+   "target": "https://www.ofgem.gov.uk/environmental-and-social-schemes/smart-export-guarantee-seg",
+   "kind": "cites"
+  },
+  {
+   "source": "/choosing-an-installer/",
+   "target": "https://www.trustmark.org.uk/",
+   "kind": "cites"
+  },
+  {
+   "source": "/choosing-an-installer/",
+   "target": "https://www.recc.org.uk/",
+   "kind": "cites"
+  },
+  {
+   "source": "/choosing-an-installer/",
+   "target": "https://www.niceic.com/",
+   "kind": "cites"
+  },
+  {
+   "source": "/choosing-an-installer/",
+   "target": "https://electrical.theiet.org/bs-7671-18th-edition-wiring-regulations/",
+   "kind": "cites"
+  },
+  {
+   "source": "/choosing-an-installer/",
+   "target": "https://ca.news.yahoo.com/choose-solar-panel-installer-110058511.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/choosing-an-installer/",
+   "target": "https://energysavingtrust.org.uk/advice/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/choosing-an-installer/",
+   "target": "https://www.moneysavingexpert.com/utilities/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/choosing-an-installer/",
+   "target": "https://www.ofgem.gov.uk/environmental-and-social-schemes/smart-export-guarantee-seg",
+   "kind": "cites"
+  },
+  {
+   "source": "/choosing-an-installer/",
+   "target": "https://ca.news.yahoo.com/choose-solar-panel-installer-110058511.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/choosing-an-installer/",
+   "target": "https://www.consumeraffairs.com/solar-energy/solar-panel-scams.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/choosing-an-installer/",
+   "target": "https://www.ofgem.gov.uk/environmental-and-social-schemes/smart-export-guarantee-seg",
+   "kind": "cites"
+  },
+  {
+   "source": "/choosing-an-installer/",
+   "target": "https://www.gov.uk/guidance/find-government-grants",
+   "kind": "cites"
+  },
+  {
+   "source": "/choosing-an-installer/",
+   "target": "https://www.theguardian.com/environment/2026/aug/21/cut-cost-of-loans-for-solar-panels-on-uk-homes-ministers-urged",
+   "kind": "cites"
+  },
+  {
+   "source": "/choosing-an-installer/",
+   "target": "https://ca.news.yahoo.com/choose-solar-panel-installer-110058511.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/choosing-an-installer/",
+   "target": "https://www.gov.uk/government/organisations/competition-and-markets-authority",
+   "kind": "cites"
+  },
+  {
+   "source": "/choosing-an-installer/",
+   "target": "https://ca.news.yahoo.com/choose-solar-panel-installer-110058511.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/choosing-an-installer/",
+   "target": "https://www.recc.org.uk/",
+   "kind": "cites"
   },
   {
    "source": "/solar-only-vs-solar-plus-battery-vs/",
@@ -537,6 +1887,71 @@
    "kind": "links_to"
   },
   {
+   "source": "/solar-only-vs-solar-plus-battery-vs/",
+   "target": "https://www.which.co.uk/reviews/solar-panels/article/solar-panels/solar-panel-battery-storage-a2AfJ0s5tCyT",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-only-vs-solar-plus-battery-vs/",
+   "target": "https://www.which.co.uk/reviews/solar-panels/article/solar-panels/solar-panel-battery-storage-a2AfJ0s5tCyT",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-only-vs-solar-plus-battery-vs/",
+   "target": "https://www.zdnet.com/home-and-office/plug-in-solar-plus-batteries-save-money/",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-only-vs-solar-plus-battery-vs/",
+   "target": "https://www.ecmweb.com/renewables/article/55424858/solar-plus-storage-market-poised-for-rapid-growth",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-only-vs-solar-plus-battery-vs/",
+   "target": "https://en.wikipedia.org/wiki/Battery_energy_storage_system",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-only-vs-solar-plus-battery-vs/",
+   "target": "https://www.which.co.uk/reviews/solar-panels/article/solar-panels/solar-panel-battery-storage-a2AfJ0s5tCyT",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-only-vs-solar-plus-battery-vs/",
+   "target": "https://www.zdnet.com/home-and-office/plug-in-solar-plus-batteries-save-money/",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-only-vs-solar-plus-battery-vs/",
+   "target": "https://www.zdnet.com/home-and-office/plug-in-solar-plus-batteries-save-money/",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-only-vs-solar-plus-battery-vs/",
+   "target": "https://www.which.co.uk/reviews/solar-panels/article/solar-panels/solar-panel-battery-storage-a2AfJ0s5tCyT",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-only-vs-solar-plus-battery-vs/",
+   "target": "https://www.which.co.uk/reviews/solar-panels/article/solar-panels/solar-panel-battery-storage-a2AfJ0s5tCyT",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-only-vs-solar-plus-battery-vs/",
+   "target": "https://www.zdnet.com/home-and-office/plug-in-solar-plus-batteries-save-money/",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-only-vs-solar-plus-battery-vs/",
+   "target": "https://www.ibtimes.co.uk/zendure-solarflow-uk-solar-battery-guide-1839967",
+   "kind": "cites"
+  },
+  {
+   "source": "/solar-only-vs-solar-plus-battery-vs/",
+   "target": "https://www.zdnet.com/home-and-office/plug-in-solar-plus-batteries-save-money/",
+   "kind": "cites"
+  },
+  {
    "source": "/sources-and-verification/",
    "target": "/choosing-an-installer/",
    "kind": "links_to"
@@ -575,6 +1990,101 @@
    "source": "/sources-and-verification/",
    "target": "/which-solar-and-battery-setup-suits/",
    "kind": "links_to"
+  },
+  {
+   "source": "/sources-and-verification/",
+   "target": "https://energysavingtrust.org.uk/advice/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-verification/",
+   "target": "https://energysavingtrust.org.uk/advice/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-verification/",
+   "target": "https://www.moneysavingexpert.com/utilities/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-verification/",
+   "target": "https://www.ofgem.gov.uk/environmental-and-social-schemes/smart-export-guarantee-seg",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-verification/",
+   "target": "https://www.gov.uk/guidance/find-government-grants",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-verification/",
+   "target": "https://www.which.co.uk/reviews/solar-panels/article/solar-panels/solar-panel-myths-five-common-concerns-about-solar-pv-debunked-asFB11x4Rm3P",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-verification/",
+   "target": "https://www.moneysavingexpert.com/utilities/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-verification/",
+   "target": "https://xsci.com/preprint/doi/10.66977/xsci.2611.006x",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-verification/",
+   "target": "https://mcscertified.com/",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-verification/",
+   "target": "https://www.ofgem.gov.uk/environmental-and-social-schemes/smart-export-guarantee-seg",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-verification/",
+   "target": "https://mcscertified.com/standards-tools-library/",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-verification/",
+   "target": "https://ca.news.yahoo.com/choose-solar-panel-installer-110058511.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-verification/",
+   "target": "https://www.trustmark.org.uk/",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-verification/",
+   "target": "https://www.recc.org.uk/",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-verification/",
+   "target": "https://www.niceic.com/",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-verification/",
+   "target": "https://knowledge.bsigroup.com/products/electrical-installations-protection-against-fire-of-battery-energy-storage-systems-for-use-in-dwellings-specification",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-verification/",
+   "target": "https://electrical.theiet.org/bs-7671-18th-edition-wiring-regulations/",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-verification/",
+   "target": "https://givenergy.com/wp-content/uploads/2026/03/UK-Datasheet-Giv-Bat-9.5-Gen-3-v2.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/sources-and-verification/",
+   "target": "https://energylibrary.tesla.com/docs/Public/EnergyStorage/Powerwall/3/Datasheet/en-ie/Powerwall-3-Datasheet-IE.pdf",
+   "kind": "cites"
   },
   {
    "source": "/the-big-picture-how-solar-panels/",
@@ -625,6 +2135,81 @@
    "source": "/the-big-picture-how-solar-panels/",
    "target": "/which-solar-and-battery-setup-suits/",
    "kind": "links_to"
+  },
+  {
+   "source": "/the-big-picture-how-solar-panels/",
+   "target": "https://www.moneysavingexpert.com/utilities/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-big-picture-how-solar-panels/",
+   "target": "https://www.aol.com/articles/size-solar-panel-choose-fit-091554969.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-big-picture-how-solar-panels/",
+   "target": "https://www.expertreviews.co.uk/home-garden/heating-energy/solar-panel-sizes",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-big-picture-how-solar-panels/",
+   "target": "https://www.aol.com/articles/size-solar-panel-choose-fit-091554969.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-big-picture-how-solar-panels/",
+   "target": "https://www.which.co.uk/reviews/solar-panels/article/solar-panels/solar-panel-battery-storage-a2AfJ0s5tCyT",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-big-picture-how-solar-panels/",
+   "target": "https://www.which.co.uk/reviews/solar-panels/article/solar-panels/solar-panel-battery-storage-a2AfJ0s5tCyT",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-big-picture-how-solar-panels/",
+   "target": "https://www.moneysavingexpert.com/utilities/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-big-picture-how-solar-panels/",
+   "target": "https://www.financial-news.co.uk/what-uk-solar-panels-actually-cost-in-2026-and-what-moves-the-number/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-big-picture-how-solar-panels/",
+   "target": "https://www.financial-news.co.uk/what-uk-solar-panels-actually-cost-in-2026-and-what-moves-the-number/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-big-picture-how-solar-panels/",
+   "target": "https://www.theguardian.com/money/2026/may/09/home-batteries-cutting-energy-bills-fuel-prices-electricity-costs",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-big-picture-how-solar-panels/",
+   "target": "https://theconversation.com/these-5-charts-show-how-far-rooftop-solar-and-home-batteries-can-take-us-and-why-we-still-need-the-grid-276184",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-big-picture-how-solar-panels/",
+   "target": "https://www.financial-news.co.uk/what-uk-solar-panels-actually-cost-in-2026-and-what-moves-the-number/",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-big-picture-how-solar-panels/",
+   "target": "https://www.which.co.uk/reviews/solar-panels/article/solar-panels/solar-panel-battery-storage-a2AfJ0s5tCyT",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-big-picture-how-solar-panels/",
+   "target": "https://www.theguardian.com/environment/2026/aug/26/plug-in-balcony-solar-panels-to-go-on-sale-in-uk-for-first-time",
+   "kind": "cites"
+  },
+  {
+   "source": "/the-big-picture-how-solar-panels/",
+   "target": "https://theconversation.com/these-5-charts-show-how-far-rooftop-solar-and-home-batteries-can-take-us-and-why-we-still-need-the-grid-276184",
+   "kind": "cites"
   },
   {
    "source": "/which-solar-and-battery-setup-suits/",
@@ -665,6 +2250,116 @@
    "source": "/which-solar-and-battery-setup-suits/",
    "target": "/sources-and-verification/",
    "kind": "links_to"
+  },
+  {
+   "source": "/which-solar-and-battery-setup-suits/",
+   "target": "https://energysavingtrust.org.uk/advice/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/which-solar-and-battery-setup-suits/",
+   "target": "https://www.moneysavingexpert.com/utilities/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/which-solar-and-battery-setup-suits/",
+   "target": "https://www.theguardian.com/environment/2026/aug/21/cut-cost-of-loans-for-solar-panels-on-uk-homes-ministers-urged",
+   "kind": "cites"
+  },
+  {
+   "source": "/which-solar-and-battery-setup-suits/",
+   "target": "https://www.mdpi.com/2673-9941/6/5/57",
+   "kind": "cites"
+  },
+  {
+   "source": "/which-solar-and-battery-setup-suits/",
+   "target": "https://is.ijs.si/?p=27237",
+   "kind": "cites"
+  },
+  {
+   "source": "/which-solar-and-battery-setup-suits/",
+   "target": "https://en.wikipedia.org/wiki/Balcony_solar_power",
+   "kind": "cites"
+  },
+  {
+   "source": "/which-solar-and-battery-setup-suits/",
+   "target": "https://www.ibtimes.co.uk/zendure-solarflow-uk-solar-battery-guide-1839967",
+   "kind": "cites"
+  },
+  {
+   "source": "/which-solar-and-battery-setup-suits/",
+   "target": "https://www.carbonbrief.org/analysis-how-plug-in-solar-can-save-uk-homes-1100-on-energy-bills",
+   "kind": "cites"
+  },
+  {
+   "source": "/which-solar-and-battery-setup-suits/",
+   "target": "https://www.which.co.uk/reviews/solar-panels/article/solar-panels/solar-panel-battery-storage-a2AfJ0s5tCyT",
+   "kind": "cites"
+  },
+  {
+   "source": "/which-solar-and-battery-setup-suits/",
+   "target": "https://www.zdnet.com/home-and-office/plug-in-solar-plus-batteries-save-money/",
+   "kind": "cites"
+  },
+  {
+   "source": "/which-solar-and-battery-setup-suits/",
+   "target": "https://www.financial-news.co.uk/what-uk-solar-panels-actually-cost-in-2026-and-what-moves-the-number/",
+   "kind": "cites"
+  },
+  {
+   "source": "/which-solar-and-battery-setup-suits/",
+   "target": "https://energysavingtrust.org.uk/advice/solar-panels/",
+   "kind": "cites"
+  },
+  {
+   "source": "/which-solar-and-battery-setup-suits/",
+   "target": "https://www.which.co.uk/reviews/solar-panels/article/solar-panels/solar-panel-battery-storage-a2AfJ0s5tCyT",
+   "kind": "cites"
+  },
+  {
+   "source": "/which-solar-and-battery-setup-suits/",
+   "target": "https://www.find-government-grants.service.gov.uk/grants",
+   "kind": "cites"
+  },
+  {
+   "source": "/which-solar-and-battery-setup-suits/",
+   "target": "https://www.ibtimes.co.uk/zendure-solarflow-uk-solar-battery-guide-1839967",
+   "kind": "cites"
+  },
+  {
+   "source": "/which-solar-and-battery-setup-suits/",
+   "target": "https://www.ibtimes.co.uk/zendure-solarflow-uk-solar-battery-guide-1839967",
+   "kind": "cites"
+  },
+  {
+   "source": "/which-solar-and-battery-setup-suits/",
+   "target": "https://www.zdnet.com/home-and-office/plug-in-solar-plus-batteries-save-money/",
+   "kind": "cites"
+  },
+  {
+   "source": "/which-solar-and-battery-setup-suits/",
+   "target": "https://is.ijs.si/?p=27237",
+   "kind": "cites"
+  },
+  {
+   "source": "/which-solar-and-battery-setup-suits/",
+   "target": "https://www.ecmweb.com/renewables/article/55424858/solar-plus-storage-market-poised-for-rapid-growth",
+   "kind": "cites"
+  },
+  {
+   "source": "/which-solar-and-battery-setup-suits/",
+   "target": "https://www.which.co.uk/news/article/solar-panel-battery-popularity-is-booming-should-you-buy-one-axTLJ0x8JWop",
+   "kind": "cites"
+  },
+  {
+   "source": "/which-solar-and-battery-setup-suits/",
+   "target": "https://www.theguardian.com/money/2023/mar/04/solar-panels-home-batteries-save-cut-bill-costs",
+   "kind": "cites"
+  },
+  {
+   "source": "/which-solar-and-battery-setup-suits/",
+   "target": "https://www.carbonbrief.org/analysis-how-plug-in-solar-can-save-uk-homes-1100-on-energy-bills",
+   "kind": "cites"
   }
  ]
 }

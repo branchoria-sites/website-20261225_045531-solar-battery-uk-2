@@ -1,0 +1,26 @@
+{
+  "generated_at": "2026-12-25T05:12:00",
+  "gate": "stage4_built_site_commerce",
+  "mode": "fail",
+  "passed": true,
+  "measured": true,
+  "reason": "",
+  "site_roots": [
+    "D:\\Pholi2\\worktrees\\pm-solar-2026\\output\\_WORKFLOW_2026-12-25_004605\\_stage4_publish_repo_20261225_051146\\_site_local_smoke"
+  ],
+  "html_pages": 22,
+  "rendered_totals": {
+    "amazon_book_cards": 0,
+    "ebay_listing_cards": 0,
+    "affiliate_search_blocks": 0,
+    "total_rendered_commerce_units": 0
+  },
+  "pre_build_totals": {
+    "amazon_book_cards": 0,
+    "ebay_listing_cards": 0,
+    "affiliate_search_blocks": 0,
+    "total_rendered_commerce_units": 0
+  },
+  "census_status": "commerce_disabled",
+  "defect": ""
+}

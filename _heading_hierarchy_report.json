@@ -1,5 +1,5 @@
 {
-  "site_id": "captain-20261225-solar-uk-2026",
+  "site_id": "uk-solar-battery-guide-2026",
   "status": "measured",
   "pages_read": 15,
   "pages_with_violations": 0,
@@ -43,91 +43,91 @@
           {
             "level": 2,
             "text": "Why this matters in 2026",
-            "position": 7885,
+            "position": 8013,
             "id": null
           },
           {
             "level": 2,
             "text": "What this guide covers, and what it leaves out",
-            "position": 13367,
+            "position": 13655,
             "id": null
           },
           {
             "level": 2,
             "text": "How to use this guide",
-            "position": 16169,
+            "position": 16457,
             "id": null
           },
           {
             "level": 2,
             "text": "How solar panels and a battery work in a typical UK home",
-            "position": 18565,
+            "position": 18652,
             "id": null
           },
           {
             "level": 2,
             "text": "What it costs and how payback works in 2026",
-            "position": 23418,
+            "position": 23629,
             "id": null
           },
           {
             "level": 2,
             "text": "Which setup suits your household?",
-            "position": 34669,
+            "position": 35196,
             "id": null
           },
           {
             "level": 2,
             "text": "Which solar and battery setup suits your household?",
-            "position": 35505,
+            "position": 36032,
             "id": "decision-recommendations-0-heading"
           },
           {
             "level": 3,
             "text": "Flat or leaseholder",
-            "position": 35887,
+            "position": 36414,
             "id": null
           },
           {
             "level": 3,
             "text": "House with low daytime use",
-            "position": 37308,
+            "position": 37835,
             "id": null
           },
           {
             "level": 3,
             "text": "House with high daytime use or home working",
-            "position": 38602,
+            "position": 39129,
             "id": null
           },
           {
             "level": 3,
             "text": "EV owner",
-            "position": 39897,
+            "position": 40424,
             "id": null
           },
           {
             "level": 2,
             "text": "Grants, VAT relief and export payments",
-            "position": 42675,
+            "position": 43202,
             "id": null
           },
           {
             "level": 2,
             "text": "Choosing an installer , battery and tariff with confidence",
-            "position": 48091,
+            "position": 48712,
             "id": null
           },
           {
             "level": 2,
             "text": "Common questions and myths",
-            "position": 50834,
+            "position": 51487,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 56552,
+            "position": 57365,
             "id": null
           }
         ],
@@ -178,49 +178,49 @@
           {
             "level": 2,
             "text": "The short answer",
-            "position": 4615,
+            "position": 4643,
             "id": null
           },
           {
             "level": 2,
             "text": "How long a home battery lasts",
-            "position": 9631,
+            "position": 9751,
             "id": null
           },
           {
             "level": 2,
             "text": "LFP vs NMC chemistries compared",
-            "position": 16152,
+            "position": 16362,
             "id": null
           },
           {
             "level": 2,
             "text": "LFP vs NMC home batteries compared",
-            "position": 18828,
+            "position": 19094,
             "id": "decision-comparison-0-heading"
           },
           {
             "level": 2,
             "text": "Safety, installation and insurance",
-            "position": 32289,
+            "position": 32555,
             "id": null
           },
           {
             "level": 2,
             "text": "Maintenance, monitoring and recycling",
-            "position": 39675,
+            "position": 43517,
             "id": null
           },
           {
             "level": 2,
             "text": "What to check in a battery warranty",
-            "position": 43614,
+            "position": 47512,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 53169,
+            "position": 59293,
             "id": null
           }
         ],
@@ -259,67 +259,67 @@
           {
             "level": 2,
             "text": "Follow this branch",
-            "position": 5106,
+            "position": 5234,
             "id": null
           },
           {
             "level": 3,
             "text": "More in this section",
-            "position": 5251,
+            "position": 5379,
             "id": null
           },
           {
             "level": 2,
             "text": "The short answer: what solar and batteries cost in 2026",
-            "position": 6768,
+            "position": 6896,
             "id": null
           },
           {
             "level": 2,
             "text": "Typical installed costs by system size",
-            "position": 18200,
+            "position": 18610,
             "id": null
           },
           {
             "level": 2,
             "text": "Typical installed costs in the UK in 2026",
-            "position": 23577,
+            "position": 26961,
             "id": "decision-comparison-0-heading"
           },
           {
             "level": 2,
             "text": "Running costs, savings and payback",
-            "position": 31820,
+            "position": 35204,
             "id": null
           },
           {
             "level": 2,
             "text": "Ten-year total cost of ownership",
-            "position": 39069,
+            "position": 42611,
             "id": null
           },
           {
             "level": 2,
             "text": "Ten-year total cost of ownership: solar and battery options for a typical UK home",
-            "position": 39705,
+            "position": 43247,
             "id": "decision-tco-1-heading"
           },
           {
             "level": 2,
             "text": "What changes the payback",
-            "position": 47929,
+            "position": 51535,
             "id": null
           },
           {
             "level": 2,
             "text": "Assumptions, caveats and how to check a quote",
-            "position": 55466,
+            "position": 59232,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 61518,
+            "position": 65380,
             "id": null
           }
         ],
@@ -376,55 +376,55 @@
           {
             "level": 2,
             "text": "How much an EV adds to household demand",
-            "position": 8514,
+            "position": 8610,
             "id": null
           },
           {
             "level": 2,
             "text": "Time-of-use tariffs compared",
-            "position": 10404,
+            "position": 10532,
             "id": null
           },
           {
             "level": 2,
             "text": "Time-of-use tariffs for EV owners compared",
-            "position": 12204,
+            "position": 12364,
             "id": "decision-comparison-0-heading"
           },
           {
             "level": 2,
             "text": "Solar, battery and EV charging together",
-            "position": 28141,
+            "position": 28333,
             "id": null
           },
           {
             "level": 2,
             "text": "Ten-year cost of ownership for an EV owner",
-            "position": 34336,
+            "position": 34656,
             "id": null
           },
           {
             "level": 2,
             "text": "Ten-year cost of ownership for an EV owner: solar and battery options",
-            "position": 34803,
+            "position": 35123,
             "id": "decision-tco-1-heading"
           },
           {
             "level": 2,
             "text": "Practical limits and eligibility",
-            "position": 42589,
+            "position": 41253,
             "id": null
           },
           {
             "level": 2,
             "text": "What would change this assessment",
-            "position": 48471,
+            "position": 47231,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 54614,
+            "position": 53438,
             "id": null
           }
         ],
@@ -475,31 +475,31 @@
           {
             "level": 2,
             "text": "Costs and savings",
-            "position": 5661,
+            "position": 5725,
             "id": null
           },
           {
             "level": 2,
             "text": "Suitability and performance",
-            "position": 17542,
+            "position": 16209,
             "id": null
           },
           {
             "level": 2,
             "text": "Grants, VAT and export payments",
-            "position": 29881,
+            "position": 28868,
             "id": null
           },
           {
             "level": 2,
             "text": "Installation, maintenance and myths",
-            "position": 35024,
+            "position": 34043,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 46190,
+            "position": 45493,
             "id": null
           }
         ],
@@ -550,85 +550,85 @@
           {
             "level": 2,
             "text": "The short answer: three routes, in order of realism",
-            "position": 7547,
+            "position": 7675,
             "id": null
           },
           {
             "level": 2,
             "text": "Leaseholders, tenants and permissions",
-            "position": 13891,
+            "position": 14179,
             "id": null
           },
           {
             "level": 2,
             "text": "Planning, listed buildings and safety",
-            "position": 18844,
+            "position": 19209,
             "id": null
           },
           {
             "level": 2,
             "text": "Alternatives for flats and renters",
-            "position": 27068,
+            "position": 25904,
             "id": null
           },
           {
             "level": 2,
             "text": "Pros and cons of rooftop solar for flats",
-            "position": 35783,
+            "position": 33320,
             "id": null
           },
           {
             "level": 2,
             "text": "Rooftop solar for flats and leaseholders: pros and cons",
-            "position": 36153,
+            "position": 33690,
             "id": "decision-pros-cons-0-heading"
           },
           {
             "level": 3,
             "text": "Pros",
-            "position": 36475,
+            "position": 34012,
             "id": null
           },
           {
             "level": 3,
             "text": "Cons",
-            "position": 38076,
+            "position": 35613,
             "id": null
           },
           {
             "level": 2,
             "text": "Is solar or a battery realistic for your flat or rental?",
-            "position": 40508,
+            "position": 38045,
             "id": null
           },
           {
             "level": 2,
             "text": "Is solar or a battery realistic for your flat or rental?",
-            "position": 40930,
+            "position": 38467,
             "id": "decision-who-for-1-heading"
           },
           {
             "level": 3,
             "text": "Who this is for",
-            "position": 41144,
+            "position": 38681,
             "id": null
           },
           {
             "level": 3,
             "text": "Who should avoid it",
-            "position": 42479,
+            "position": 40016,
             "id": null
           },
           {
             "level": 2,
             "text": "Questions to ask before paying",
-            "position": 46335,
+            "position": 42159,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 54660,
+            "position": 50644,
             "id": null
           }
         ],
@@ -679,31 +679,31 @@
           {
             "level": 2,
             "text": "Essential terms explained",
-            "position": 5255,
+            "position": 3542,
             "id": null
           },
           {
             "level": 2,
             "text": "Units, standards and certifications",
-            "position": 14205,
+            "position": 12684,
             "id": null
           },
           {
             "level": 2,
             "text": "Commonly confused terms",
-            "position": 25980,
+            "position": 21471,
             "id": null
           },
           {
             "level": 2,
             "text": "Where to verify definitions",
-            "position": 31180,
+            "position": 26763,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 38265,
+            "position": 34040,
             "id": null
           }
         ],
@@ -754,55 +754,55 @@
           {
             "level": 2,
             "text": "The short answer: three mechanisms, three checks",
-            "position": 3556,
+            "position": 3565,
             "id": null
           },
           {
             "level": 2,
             "text": "VAT relief on solar panels and batteries",
-            "position": 7697,
+            "position": 7802,
             "id": null
           },
           {
             "level": 2,
             "text": "Grants and loans across the UK nations",
-            "position": 11582,
+            "position": 10224,
             "id": null
           },
           {
             "level": 2,
             "text": "The Smart Export Guarantee and export tariffs",
-            "position": 19478,
+            "position": 16591,
             "id": null
           },
           {
             "level": 2,
             "text": "Export payment options compared",
-            "position": 21945,
+            "position": 19896,
             "id": "decision-comparison-0-heading"
           },
           {
             "level": 2,
             "text": "Paperwork and eligibility checklist",
-            "position": 38287,
+            "position": 36238,
             "id": null
           },
           {
             "level": 2,
             "text": "VAT relief and export payment checklist",
-            "position": 38825,
+            "position": 36776,
             "id": "decision-checklist-1-heading"
           },
           {
             "level": 2,
             "text": "What to watch for after 31 March 2027",
-            "position": 44309,
+            "position": 42260,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 48694,
+            "position": 44964,
             "id": null
           }
         ],
@@ -853,61 +853,61 @@
           {
             "level": 2,
             "text": "The short answer: solar makes, a battery shifts",
-            "position": 6025,
+            "position": 6089,
             "id": null
           },
           {
             "level": 2,
             "text": "How a rooftop solar system works",
-            "position": 8951,
+            "position": 9079,
             "id": null
           },
           {
             "level": 2,
             "text": "How much a typical 4 kWp system generates",
-            "position": 17659,
+            "position": 18112,
             "id": null
           },
           {
             "level": 2,
             "text": "Self-consumption, export and the battery's role",
-            "position": 23973,
+            "position": 24578,
             "id": null
           },
           {
             "level": 2,
             "text": "Adding a home battery: pros and cons",
-            "position": 31006,
+            "position": 30026,
             "id": null
           },
           {
             "level": 2,
             "text": "Adding a home battery to a solar system: pros and cons",
-            "position": 31671,
+            "position": 30691,
             "id": "decision-pros-cons-0-heading"
           },
           {
             "level": 3,
             "text": "Pros",
-            "position": 31992,
+            "position": 31012,
             "id": null
           },
           {
             "level": 3,
             "text": "Cons",
-            "position": 33496,
+            "position": 32516,
             "id": null
           },
           {
             "level": 2,
             "text": "What varies by home and roof",
-            "position": 35924,
+            "position": 34944,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 44051,
+            "position": 41740,
             "id": null
           }
         ],
@@ -979,67 +979,67 @@
           {
             "level": 2,
             "text": "Follow this branch",
-            "position": 3436,
+            "position": 3500,
             "id": null
           },
           {
             "level": 3,
             "text": "More in this section",
-            "position": 3581,
+            "position": 3645,
             "id": null
           },
           {
             "level": 2,
             "text": "The short answer",
-            "position": 5286,
+            "position": 5350,
             "id": null
           },
           {
             "level": 2,
             "text": "MCS and other installer certifications",
-            "position": 11016,
+            "position": 11202,
             "id": null
           },
           {
             "level": 2,
             "text": "What a good quote and survey include",
-            "position": 19359,
+            "position": 20664,
             "id": null
           },
           {
             "level": 2,
             "text": "Warranties, guarantees and performance estimates",
-            "position": 25507,
+            "position": 26908,
             "id": null
           },
           {
             "level": 2,
             "text": "Sales tactics and scam warning signs",
-            "position": 29526,
+            "position": 29246,
             "id": null
           },
           {
             "level": 2,
             "text": "Before you sign: installer checklist",
-            "position": 39265,
+            "position": 39199,
             "id": null
           },
           {
             "level": 2,
             "text": "Before you sign: solar and battery installer checklist",
-            "position": 39598,
+            "position": 39532,
             "id": "decision-checklist-0-heading"
           },
           {
             "level": 2,
             "text": "What to do next",
-            "position": 46681,
+            "position": 46615,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 49308,
+            "position": 47751,
             "id": null
           }
         ],
@@ -1096,79 +1096,79 @@
           {
             "level": 2,
             "text": "The four options compared",
-            "position": 10234,
+            "position": 8641,
             "id": null
           },
           {
             "level": 2,
             "text": "Solar only vs solar plus battery vs battery only",
-            "position": 10835,
+            "position": 9242,
             "id": "decision-comparison-0-heading"
           },
           {
             "level": 2,
             "text": "Upfront cost, running cost and payback",
-            "position": 30480,
+            "position": 28947,
             "id": null
           },
           {
             "level": 2,
             "text": "Self-consumption and the value of a battery",
-            "position": 35586,
+            "position": 32404,
             "id": null
           },
           {
             "level": 2,
             "text": "Solar plus battery: pros and cons",
-            "position": 41470,
+            "position": 38416,
             "id": null
           },
           {
             "level": 2,
             "text": "Solar plus battery: pros and cons",
-            "position": 41957,
+            "position": 38903,
             "id": "decision-pros-cons-1-heading"
           },
           {
             "level": 3,
             "text": "Pros",
-            "position": 42258,
+            "position": 39204,
             "id": null
           },
           {
             "level": 3,
             "text": "Cons",
-            "position": 43647,
+            "position": 40593,
             "id": null
           },
           {
             "level": 2,
             "text": "Which setup suits which household",
-            "position": 46509,
+            "position": 41964,
             "id": null
           },
           {
             "level": 2,
             "text": "Which setup suits which household",
-            "position": 49011,
+            "position": 44530,
             "id": "decision-who-for-2-heading"
           },
           {
             "level": 3,
             "text": "Who this is for",
-            "position": 49202,
+            "position": 44721,
             "id": null
           },
           {
             "level": 3,
             "text": "Who should avoid it",
-            "position": 50522,
+            "position": 46041,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 52511,
+            "position": 48030,
             "id": null
           }
         ],
@@ -1219,37 +1219,37 @@
           {
             "level": 2,
             "text": "Official data and regulations",
-            "position": 5424,
+            "position": 5452,
             "id": null
           },
           {
             "level": 2,
             "text": "Independent research and consumer bodies",
-            "position": 11836,
+            "position": 10286,
             "id": null
           },
           {
             "level": 2,
             "text": "Industry and technical standards",
-            "position": 17280,
+            "position": 15823,
             "id": null
           },
           {
             "level": 2,
             "text": "How to verify claims and report errors",
-            "position": 25349,
+            "position": 26087,
             "id": null
           },
           {
             "level": 2,
             "text": "How to verify a claim before acting on it",
-            "position": 25651,
+            "position": 26389,
             "id": "decision-checklist-0-heading"
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 31435,
+            "position": 32173,
             "id": null
           }
         ],
@@ -1300,31 +1300,31 @@
           {
             "level": 2,
             "text": "The big picture",
-            "position": 4975,
+            "position": 5007,
             "id": null
           },
           {
             "level": 2,
             "text": "How the pages fit together",
-            "position": 18605,
+            "position": 17268,
             "id": null
           },
           {
             "level": 2,
             "text": "Key takeaways across the section",
-            "position": 22246,
+            "position": 20909,
             "id": null
           },
           {
             "level": 2,
             "text": "Where to start",
-            "position": 31053,
+            "position": 26640,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 33019,
+            "position": 28606,
             "id": null
           }
         ],
@@ -1363,115 +1363,115 @@
           {
             "level": 2,
             "text": "Follow this branch",
-            "position": 5879,
+            "position": 6039,
             "id": null
           },
           {
             "level": 3,
             "text": "More in this section",
-            "position": 6024,
+            "position": 6184,
             "id": null
           },
           {
             "level": 2,
             "text": "The short answer by household type",
-            "position": 7554,
+            "position": 7714,
             "id": null
           },
           {
             "level": 2,
             "text": "How to use this page",
-            "position": 14360,
+            "position": 14676,
             "id": null
           },
           {
             "level": 2,
             "text": "Recommended setups by household type",
-            "position": 19983,
+            "position": 20432,
             "id": null
           },
           {
             "level": 2,
             "text": "Recommended setups by household type",
-            "position": 20511,
+            "position": 20960,
             "id": "decision-recommendations-0-heading"
           },
           {
             "level": 3,
             "text": "Flat or leaseholder",
-            "position": 20878,
+            "position": 21327,
             "id": null
           },
           {
             "level": 3,
             "text": "House with low daytime use",
-            "position": 22542,
+            "position": 22991,
             "id": null
           },
           {
             "level": 3,
             "text": "House with high daytime use or home working",
-            "position": 23984,
+            "position": 24433,
             "id": null
           },
           {
             "level": 3,
             "text": "EV owner",
-            "position": 25405,
+            "position": 25854,
             "id": null
           },
           {
             "level": 3,
             "text": "High-electricity-use or off-gas home",
-            "position": 27044,
+            "position": 27493,
             "id": null
           },
           {
             "level": 2,
             "text": "Weighted decision matrix",
-            "position": 32451,
+            "position": 31275,
             "id": null
           },
           {
             "level": 2,
             "text": "Weighted decision matrix: choosing a solar and battery setup",
-            "position": 33045,
+            "position": 31869,
             "id": "decision-matrix-1-heading"
           },
           {
             "level": 2,
             "text": "Who should consider solar and a battery",
-            "position": 43956,
+            "position": 42876,
             "id": null
           },
           {
             "level": 2,
             "text": "Who should consider solar and a battery",
-            "position": 44334,
+            "position": 43254,
             "id": "decision-who-for-2-heading"
           },
           {
             "level": 3,
             "text": "Who this is for",
-            "position": 44531,
+            "position": 43451,
             "id": null
           },
           {
             "level": 3,
             "text": "Who should avoid it",
-            "position": 46109,
+            "position": 45029,
             "id": null
           },
           {
             "level": 2,
             "text": "What to do next",
-            "position": 50866,
+            "position": 48105,
             "id": null
           },
           {
             "level": 2,
             "text": "Endnotes",
-            "position": 56098,
+            "position": 51918,
             "id": null
           }
         ],

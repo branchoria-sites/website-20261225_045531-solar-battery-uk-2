@@ -1,4 +1,4 @@
-﻿/* Phoenix interactive calculator layer v1 - deterministic, client-side, no deps.
+/* Phoenix interactive calculator layer v1 - deterministic, client-side, no deps.
    Reads /assets/data/calculators.json (emitted from the article's own stated
    formula and constants) and mounts a live calculator panel. */
 (function () {
@@ -48,86 +48,147 @@
     document.head.appendChild(s);
   }
 
+  function panelHead(spec, fallbackId, fallbackTitle) {
+    var panel = el("section", "pxc-panel"); panel.id = "calculator-" + (spec.id || fallbackId);
+    panel.appendChild(el("div", "pxc-kicker", spec.kicker || "Calculator"));
+    panel.appendChild(el("h2", null, spec.title || fallbackTitle));
+    if (spec.description) panel.appendChild(el("p", "pxc-muted", spec.description));
+    return panel;
+  }
+
+  function mkField(spec, state, grid, render, label, key, min, max, step, unit) {
+    var wrap = el("div", "pxc-field");
+    var lab = el("label", null, label + (unit ? " (" + unit + ")" : ""));
+    lab.setAttribute("for", "pxc-" + spec.id + "-" + key);
+    wrap.appendChild(lab);
+    var range = el("input"); range.type = "range"; range.min = min; range.max = max; range.step = step;
+    range.id = "pxc-" + spec.id + "-" + key; range.value = state[key];
+    var num = el("input"); num.type = "number"; num.min = min; num.max = max; num.step = step;
+    num.value = state[key]; num.setAttribute("aria-label", label + " numeric");
+    function clamp(v) { return Math.max(min, Math.min(max, v)); }
+    range.addEventListener("input", function () { state[key] = clamp(parseFloat(range.value)); num.value = state[key]; render(); });
+    num.addEventListener("input", function () { var v = parseFloat(num.value); if (isFinite(v)) { state[key] = v; range.value = v; render(); } });
+    num.addEventListener("change", function () {
+      var v = parseFloat(num.value);
+      if (!isFinite(v)) v = state[key];
+      v = clamp(v); state[key] = v; num.value = v; range.value = v; render();
+    });
+    wrap.appendChild(range); wrap.appendChild(num);
+    grid.appendChild(wrap);
+    return { range: range, num: num };
+  }
+
+  function mkStat(label) {
+    var d = el("div", "pxc-stat"), b = el("b"), s = el("span", null, label);
+    d.appendChild(b); d.appendChild(s);
+    return { d: d, b: b };
+  }
+
+  function mkBar() {
+    var b = el("div", "pxc-bar"); b.setAttribute("role", "img");
+    var a = el("i"); a.style.background = "#2f6feb";
+    var c = el("i"); c.style.background = "#8c959f";
+    b.appendChild(a); b.appendChild(c);
+    return { b: b, a: a, c: c };
+  }
+
+  function addPresets(spec, panel, state, fields, render) {
+    if (!spec.presets || !spec.presets.length) return;
+    var box = el("div", "pxc-presets");
+    spec.presets.forEach(function (p) {
+      var btn = el("button", null, p.label);
+      btn.type = "button";
+      btn.addEventListener("click", function () {
+        Object.keys(p).forEach(function (k) {
+          if (k !== "label" && fields[k]) {
+            state[k] = p[k];
+            fields[k].range.value = p[k];
+            fields[k].num.value = p[k];
+          }
+        });
+        render();
+      });
+      box.appendChild(btn);
+    });
+    panel.appendChild(box);
+  }
+
   function rocketCalculator(spec) {
     if (!spec || !spec.defaults || !isFinite(spec.defaults.dv) || !isFinite(spec.defaults.isp)) return null;
-    var panel = el("section", "pxc-panel"); panel.id = "calculator-" + (spec.id || "rocket");
-    panel.appendChild(el("div", "pxc-kicker", spec.kicker || "Calculator"));
-    panel.appendChild(el("h2", null, spec.title || "Rocket equation calculator"));
-    if (spec.description) panel.appendChild(el("p", "pxc-muted", spec.description));
-
+    var panel = panelHead(spec, "rocket", "Rocket equation calculator");
     var g0 = spec.g0 || 9.80665;
     var state = { dv: Number(spec.defaults.dv), isp: Number(spec.defaults.isp) };
 
     var grid = el("div", "pxc-grid");
-    function field(label, key, min, max, step, unit) {
-      var wrap = el("div", "pxc-field");
-      var lab = el("label", null, label + (unit ? " (" + unit + ")" : ""));
-      lab.setAttribute("for", "pxc-" + spec.id + "-" + key);
-      wrap.appendChild(lab);
-      var range = el("input"); range.type = "range"; range.min = min; range.max = max; range.step = step;
-      range.id = "pxc-" + spec.id + "-" + key; range.value = state[key];
-      var num = el("input"); num.type = "number"; num.min = min; num.max = max; num.step = step;
-      num.value = state[key]; num.setAttribute("aria-label", label + " numeric");
-      function clamp(v) { return Math.max(min, Math.min(max, v)); }
-      range.addEventListener("input", function () { state[key] = clamp(parseFloat(range.value)); num.value = state[key]; render(); });
-      num.addEventListener("input", function () { var v = parseFloat(num.value); if (isFinite(v)) { state[key] = v; range.value = v; render(); } });
-      num.addEventListener("change", function () {
-        var v = parseFloat(num.value);
-        if (!isFinite(v)) v = state[key];
-        v = clamp(v); state[key] = v; num.value = v; range.value = v; render();
-      });
-      wrap.appendChild(range); wrap.appendChild(num);
-      grid.appendChild(wrap);
-      return { range: range, num: num };
-    }
-    var dvField = field("Delta-v", "dv", 0.5, 30, 0.1, "km/s");
-    var ispField = field("Specific impulse (Isp)", "isp", 100, 5000, 10, "s");
+    var fields = {
+      dv: mkField(spec, state, grid, render, "Delta-v", "dv", 0.5, 30, 0.1, "km/s"),
+      isp: mkField(spec, state, grid, render, "Specific impulse (Isp)", "isp", 100, 5000, 10, "s")
+    };
     panel.appendChild(grid);
 
     var out = el("div", "pxc-out");
-    var statExhaust = el("div", "pxc-stat"); var bEx = el("b"); var sEx = el("span", null, "Exhaust velocity (km/s)");
-    statExhaust.appendChild(bEx); statExhaust.appendChild(sEx);
-    var statRatio = el("div", "pxc-stat"); var bRa = el("b"); var sRa = el("span", null, "Required mass ratio m0/mf");
-    statRatio.appendChild(bRa); statRatio.appendChild(sRa);
-    var statProp = el("div", "pxc-stat"); var bPr = el("b"); var sPr = el("span", null, "Propellant fraction");
-    statProp.appendChild(bPr); statProp.appendChild(sPr);
-    out.appendChild(statExhaust); out.appendChild(statRatio); out.appendChild(statProp);
+    var ex = mkStat("Exhaust velocity (km/s)"), ra = mkStat("Required mass ratio m0/mf"), pr = mkStat("Propellant fraction");
+    out.appendChild(ex.d); out.appendChild(ra.d); out.appendChild(pr.d);
     panel.appendChild(out);
 
-    var bar = el("div", "pxc-bar"); bar.setAttribute("role", "img");
-    var barProp = el("i"); barProp.style.background = "#2f6feb";
-    var barDry = el("i"); barDry.style.background = "#8c959f";
-    bar.appendChild(barProp); bar.appendChild(barDry);
-    panel.appendChild(bar);
-
-    if (spec.presets && spec.presets.length) {
-      var presets = el("div", "pxc-presets");
-      spec.presets.forEach(function (p) {
-        var btn = el("button", null, p.label);
-        btn.type = "button";
-        btn.addEventListener("click", function () {
-          if (p.dv != null) { state.dv = p.dv; dvField.range.value = p.dv; dvField.num.value = p.dv; }
-          if (p.isp != null) { state.isp = p.isp; ispField.range.value = p.isp; ispField.num.value = p.isp; }
-          render();
-        });
-        presets.appendChild(btn);
-      });
-      panel.appendChild(presets);
-    }
-
-    var note = el("p", "pxc-note", spec.note || "");
-    panel.appendChild(note);
+    var bar = mkBar();
+    panel.appendChild(bar.b);
+    addPresets(spec, panel, state, fields, render);
+    panel.appendChild(el("p", "pxc-note", spec.note || ""));
 
     function render() {
       var ve = state.isp * g0 / 1000;            // km/s
       var ratio = Math.exp(state.dv / ve);        // m0/mf
       var propFrac = 1 - 1 / ratio;               // propellant share of initial mass
-      bEx.textContent = fmt(ve, 2);
-      bRa.textContent = fmt(ratio, 2);
-      bPr.textContent = fmt(propFrac * 100, 1) + "%";
-      barProp.style.width = (propFrac * 100).toFixed(1) + "%";
-      barDry.style.width = (100 - propFrac * 100).toFixed(1) + "%";
-      bar.setAttribute("aria-label", "Propellant " + fmt(propFrac * 100, 1) + " percent, dry mass " + fmt((1 - propFrac) * 100, 1) + " percent");
+      ex.b.textContent = fmt(ve, 2);
+      ra.b.textContent = fmt(ratio, 2);
+      pr.b.textContent = fmt(propFrac * 100, 1) + "%";
+      bar.a.style.width = (propFrac * 100).toFixed(1) + "%";
+      bar.c.style.width = (100 - propFrac * 100).toFixed(1) + "%";
+      bar.b.setAttribute("aria-label", "Propellant " + fmt(propFrac * 100, 1) + " percent, dry mass " + fmt((1 - propFrac) * 100, 1) + " percent");
+    }
+    render();
+    return panel;
+  }
+
+  function paybackCalculator(spec) {
+    if (!spec || !spec.defaults || !isFinite(spec.defaults.upfront) || !isFinite(spec.defaults.annual)) return null;
+    var panel = panelHead(spec, "payback", "Payback calculator");
+    var cur = spec.currency || "£";
+    var state = {
+      upfront: Number(spec.defaults.upfront),
+      annual: Number(spec.defaults.annual),
+      horizon: Number(spec.defaults.horizon) || 10
+    };
+
+    var grid = el("div", "pxc-grid");
+    var fields = {
+      upfront: mkField(spec, state, grid, render, "Net upfront cost", "upfront", 1000, 30000, 100, cur),
+      annual: mkField(spec, state, grid, render, "Annual net benefit", "annual", 0, 3000, 10, cur + " per year"),
+      horizon: mkField(spec, state, grid, render, "Horizon", "horizon", 1, 25, 1, "years")
+    };
+    panel.appendChild(grid);
+
+    var out = el("div", "pxc-out");
+    var pay = mkStat("Simple payback"), net = mkStat("Net position at horizon"), rec = mkStat("Capital recovered by horizon");
+    out.appendChild(pay.d); out.appendChild(net.d); out.appendChild(rec.d);
+    panel.appendChild(out);
+
+    var bar = mkBar();
+    panel.appendChild(bar.b);
+    addPresets(spec, panel, state, fields, render);
+    panel.appendChild(el("p", "pxc-note", spec.note || ""));
+
+    function render() {
+      var years = state.annual > 0 ? state.upfront / state.annual : Infinity;
+      var netNow = state.annual * state.horizon - state.upfront;
+      var recovered = state.upfront > 0 ? Math.min(1, (state.annual * state.horizon) / state.upfront) : 0;
+      pay.b.textContent = isFinite(years) ? fmt(years, 1) + " yrs" : "—";
+      net.b.textContent = (netNow < 0 ? "−" : "+") + cur + fmt(Math.abs(netNow), 0);
+      rec.b.textContent = fmt(recovered * 100, 0) + "%";
+      bar.a.style.width = (recovered * 100).toFixed(1) + "%";
+      bar.c.style.width = (100 - recovered * 100).toFixed(1) + "%";
+      bar.b.setAttribute("aria-label", "Capital recovered by year " + state.horizon + ": " + fmt(recovered * 100, 0) + " percent");
     }
     render();
     return panel;
@@ -149,7 +210,7 @@
         if (cand && cand.parentNode === article) anchor = cand;
       }
       specs.filter(function (s) { return s.page === path; }).forEach(function (spec) {
-        var node = rocketCalculator(spec);
+        var node = spec.kind === "payback" ? paybackCalculator(spec) : rocketCalculator(spec);
         if (!node) return;
         if (anchor) article.insertBefore(node, anchor); else article.appendChild(node);
       });

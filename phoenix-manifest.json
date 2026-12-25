@@ -1,27 +1,27 @@
 {
   "schema_version": "1.2",
   "site": {
-    "id": "captain-20261225-solar-uk-2026",
-    "identity_source": "legacy_job_id",
+    "id": "uk-solar-battery-guide-2026",
+    "identity_source": "site_slug",
     "network": "unassigned",
     "title": "UK Solar & Battery Guide 2026",
-    "canonical_url": "",
+    "canonical_url": "https://branchoria-sites.github.io/website-20261225_045531-solar-battery-uk-2",
     "description": "Practical guides on UK Solar & Battery Guide 2026, organized for fast browsing and comparison.",
     "primary_focus_id": "",
     "focus_ids": [],
     "primary_topic_ids": [],
     "primary_subject_ids": []
   },
-  "release_id": "release-48916a9cb96020c7256b",
+  "release_id": "release-6f68c661c47ad025e15f",
   "previous_release_id": "release-48916a9cb96020c7256b",
-  "generated_at": "2026-12-25T05:05:51Z",
+  "generated_at": "2026-12-25T06:48:16Z",
   "entity_entrypoints": [],
   "pages": [
     {
       "id": "captain-20261225-solar-uk-2026:page:2e54bdd830fc8d7205cbe714",
       "logical_id": "solar-panels-and-home-batteries-fo-ab6768",
       "identity_source": "article_manifest",
-      "canonical_url": "/solar-panels-and-home-batteries/",
+      "canonical_url": "https://branchoria-sites.github.io/website-20261225_045531-solar-battery-uk-2/solar-panels-and-home-batteries/",
       "title": "Solar Panels and Home Batteries for a Typical UK Home in 2026",
       "summary": "For most typical UK homes in 2026, the sensible order is solar first, battery second. A rooftop solar system turns daylight into electricity you use immediately, and that self-consumption is where most of the saving comes from.",
       "hierarchy": {
@@ -38,14 +38,14 @@
       "topic_ids": [],
       "geography_ids": [],
       "content_fingerprint": "sha256:f5ad6d733bbea34e7fd6a9e134cf0cd5b84c415d4a3c2bca88d1f6787452d6c2",
-      "reconciliation_fingerprint": "sha256:3961128a7d12a332e40ab17f296800c53a409c7d81a86834867955e09c581dfb",
+      "reconciliation_fingerprint": "sha256:4d2f4e4833143b5180db3a8f583476866b505901d7841ba4823f8e2e86b8cb62",
       "updated_at": "2026-12-25T04:22:36Z"
     },
     {
       "id": "page:battery-lifespan-safety-and-maintenance",
       "logical_id": "page:battery-lifespan-safety-and-maintenance",
       "identity_source": "explicit_page_id",
-      "canonical_url": "/home-battery-lifespan-degradation-safety/",
+      "canonical_url": "https://branchoria-sites.github.io/website-20261225_045531-solar-battery-uk-2/home-battery-lifespan-degradation-safety/",
       "title": "Battery lifespan and safety",
       "summary": "An explainer page for UK homeowners that explains how long home batteries last, how LFP and NMC chemistries compare, and the safety, insurance, maintenance and recycling considerations in 2026. It includes a battery chemistry comparison table and a page-level decision summary.",
       "hierarchy": {
@@ -63,14 +63,14 @@
       "topic_ids": [],
       "geography_ids": [],
       "content_fingerprint": "sha256:a7f3450950d441ab9282db5898348ebb749ecfe5dc7ca77bb79fad21b85e5aae",
-      "reconciliation_fingerprint": "sha256:ccced55786f0fb0076a0f7f54c95857905939826e82bf301110eafb6f27dd4f0",
+      "reconciliation_fingerprint": "sha256:ef428e1e009c154fa0ee6b84ac67896cc22cd99f2137b5482aa4ba91c8a4a853",
       "updated_at": "2026-12-25T04:23:50Z"
     },
     {
       "id": "page:costs-and-payback-2026",
       "logical_id": "page:costs-and-payback-2026",
       "identity_source": "explicit_page_id",
-      "canonical_url": "/solar-panel-and-home-battery-costs/",
+      "canonical_url": "https://branchoria-sites.github.io/website-20261225_045531-solar-battery-uk-2/solar-panel-and-home-battery-costs/",
       "title": "Solar panel and home battery costs, payback and savings in the UK in 2026",
       "summary": "An explainer page for UK homeowners that answers what solar panels and a home battery cost to buy, run and pay back in 2026, with real 2026 figures, a ten-year TCO table, a cost comparison table and a page-level decision summary. Its job is to help the reader decide whether solar or a battery is worth it for their household.",
       "hierarchy": {
@@ -88,14 +88,14 @@
       "topic_ids": [],
       "geography_ids": [],
       "content_fingerprint": "sha256:f0477ce6f0c3dcfdadc3b61e20027be8c64c244866989d0522858dea292c53e0",
-      "reconciliation_fingerprint": "sha256:f4f8936919059de576dd4ca788ba17b504c380d3d65374ebbecaa3f93e0128b0",
+      "reconciliation_fingerprint": "sha256:7633e8e77637289c055d5fc5ee0a9ab6036a5f0d9f7fc531a68848d175d6c2b7",
       "updated_at": "2026-12-25T04:23:06Z"
     },
     {
       "id": "page:ev-owners-and-time-of-use-tariffs",
       "logical_id": "page:ev-owners-and-time-of-use-tariffs",
       "identity_source": "explicit_page_id",
-      "canonical_url": "/ev-owners-and-smart-tariffs/",
+      "canonical_url": "https://branchoria-sites.github.io/website-20261225_045531-solar-battery-uk-2/ev-owners-and-smart-tariffs/",
       "title": "EV owners and smart tariffs",
       "summary": "An explainer page for UK EV owners that explains how much electricity home charging uses, how time-of-use tariffs work in 2026, and whether solar and a battery pay back for an EV household. It includes a ten-year TCO table, a time-of-use tariff comparison table and a page-level decision summary.",
       "hierarchy": {
@@ -113,14 +113,14 @@
       "topic_ids": [],
       "geography_ids": [],
       "content_fingerprint": "sha256:9020a6ec6d1cefb0cd5d3edd9db92ad63f8d88244fe3b69852c217915d1c0230",
-      "reconciliation_fingerprint": "sha256:fa8988ba1df2f367fe6dd062feefff2bae61be0e522748a64ef1f8dde7bea779",
+      "reconciliation_fingerprint": "sha256:77ce509fc9f979688c0c9efeaa522f6fcb31f7ae801bf20d7b76ab85d77aaca3",
       "updated_at": "2026-12-25T04:23:40Z"
     },
     {
       "id": "page:faq",
       "logical_id": "page:faq",
       "identity_source": "explicit_page_id",
-      "canonical_url": "/faq-and-myths/",
+      "canonical_url": "https://branchoria-sites.github.io/website-20261225_045531-solar-battery-uk-2/faq-and-myths/",
       "title": "FAQ and myths",
       "summary": "An FAQ page for UK homeowners that answers the most common questions and corrects myths about solar panels, home batteries, costs, grants and payback in 2026, with a page-level decision summary.",
       "hierarchy": {
@@ -138,14 +138,14 @@
       "topic_ids": [],
       "geography_ids": [],
       "content_fingerprint": "sha256:236c0fcc216ba4b3b7e901203cc4bb46bf3232ecb7233c8546b95c7d0977aaef",
-      "reconciliation_fingerprint": "sha256:c9650913deb35ca539027046b7aab51f7adf878f1cdde6d226225f18308a940b",
+      "reconciliation_fingerprint": "sha256:82987799af2879dbd4c11a3f52578d13909e65abe88b42a5e1fbcc9e737ee1cb",
       "updated_at": "2026-12-25T04:23:02Z"
     },
     {
       "id": "page:flats-renters-and-leaseholders",
       "logical_id": "page:flats-renters-and-leaseholders",
       "identity_source": "explicit_page_id",
-      "canonical_url": "/solar-panels-and-batteries-for-flats/",
+      "canonical_url": "https://branchoria-sites.github.io/website-20261225_045531-solar-battery-uk-2/solar-panels-and-batteries-for-flats/",
       "title": "Flats, renters and leaseholders",
       "summary": "An explainer page for UK flat owners, renters and leaseholders that explains permissions, planning rules, safety and realistic alternatives such as community solar and shared rooftop schemes. It includes a pros and cons block, a who-for block and a page-level decision summary.",
       "hierarchy": {
@@ -162,14 +162,14 @@
       "topic_ids": [],
       "geography_ids": [],
       "content_fingerprint": "sha256:695944fe13db5b07b2a94f2bda31a8b616ac2a208605a80c3aa1a6a99893f467",
-      "reconciliation_fingerprint": "sha256:15885eea22354bc796f68f08d0bf6cbf95f434580abddc0ccc97148389ed4346",
+      "reconciliation_fingerprint": "sha256:ddd0e28c3c5e5317631f47eb26f216ebe23edffcfc46274357d344fc72e7ee04",
       "updated_at": "2026-12-25T04:23:34Z"
     },
     {
       "id": "page:glossary",
       "logical_id": "page:glossary",
       "identity_source": "explicit_page_id",
-      "canonical_url": "/solar-and-home-battery-glossary-key/",
+      "canonical_url": "https://branchoria-sites.github.io/website-20261225_045531-solar-battery-uk-2/solar-and-home-battery-glossary-key/",
       "title": "Solar and home battery glossary: key terms, units and standards",
       "summary": "A glossary page for UK homeowners that defines the key solar and home battery terms, units, standards and certifications in plain English.",
       "hierarchy": {
@@ -187,14 +187,14 @@
       "topic_ids": [],
       "geography_ids": [],
       "content_fingerprint": "sha256:f513237cc0a66f546c015f9f1e338d6f09b4385b795507f646d1777c5decd1e3",
-      "reconciliation_fingerprint": "sha256:97a8a834894c9a5ee6f6e366c090a9bba22dbd83bfd61f3ca8161a8231bac26e",
+      "reconciliation_fingerprint": "sha256:5132d54c736fc41473ad2884afbf897562dd52c92dce2e817b7079a4ed2cc741",
       "updated_at": "2026-12-25T04:22:54Z"
     },
     {
       "id": "page:grants-vat-and-export-payments",
       "logical_id": "page:grants-vat-and-export-payments",
       "identity_source": "explicit_page_id",
-      "canonical_url": "/grants-vat-relief-and-export-payments/",
+      "canonical_url": "https://branchoria-sites.github.io/website-20261225_045531-solar-battery-uk-2/grants-vat-relief-and-export-payments/",
       "title": "Grants, VAT and export payments",
       "summary": "An explainer page for UK homeowners that explains the 2026 VAT relief on solar panels and home batteries, grants and loans across the UK nations, and Smart Export Guarantee export payments. It includes an export tariff comparison table, a VAT and export paperwork checklist and a page-level decision summary.",
       "hierarchy": {
@@ -211,14 +211,14 @@
       "topic_ids": [],
       "geography_ids": [],
       "content_fingerprint": "sha256:87d91810c5d061949e43a428694475f44ed66e060efd02501871d0e58524ea29",
-      "reconciliation_fingerprint": "sha256:8de9445523a5191f207fd8e18a178f81fe4fe2e3fbd0d44a6a7f820e7aaef25e",
+      "reconciliation_fingerprint": "sha256:b436133e1a03219fcc624aabb6d2f281466ea429baf6493e7f33ccb6b1e9f3d3",
       "updated_at": "2026-12-25T04:23:37Z"
     },
     {
       "id": "page:how-solar-and-batteries-work",
       "logical_id": "page:how-solar-and-batteries-work",
       "identity_source": "explicit_page_id",
-      "canonical_url": "/how-solar-panels-and-home-batteries-work/",
+      "canonical_url": "https://branchoria-sites.github.io/website-20261225_045531-solar-battery-uk-2/how-solar-panels-and-home-batteries-work/",
       "title": "How solar panels and home batteries work in a UK home",
       "summary": "An explainer page for UK homeowners that explains how rooftop solar PV, inverters and home batteries work together in a typical UK home, how much a 4 kWp system generates, and what self-consumption and export mean. It includes a pros and cons block on adding a home battery and a page-level decision summary.",
       "hierarchy": {
@@ -236,14 +236,14 @@
       "topic_ids": [],
       "geography_ids": [],
       "content_fingerprint": "sha256:baca420be60b5a715a42122d0a119ddb9132fee1e1eb9d28779eefe7b7c4f4f1",
-      "reconciliation_fingerprint": "sha256:225418368d5f6a61b2a57159ca56816c9c061dbcbd875542a861970c7f26b4ca",
+      "reconciliation_fingerprint": "sha256:7e2ec645f85110be5bb4fd2a93f2461effe575d3fb217634b6f63195545f3e35",
       "updated_at": "2026-12-25T04:23:24Z"
     },
     {
       "id": "captain-20261225-solar-uk-2026:page:54aaf412cbd3dba422eed470",
       "logical_id": "solar-panels-and-home-batteries-fo-ab6768:index",
       "identity_source": "generated_parent_logical_id",
-      "canonical_url": "/solar-panels-and-home-batteries/contents/",
+      "canonical_url": "https://branchoria-sites.github.io/website-20261225_045531-solar-battery-uk-2/solar-panels-and-home-batteries/contents/",
       "title": "All Topics",
       "summary": "Guide to sub-topic pages of Solar Panels And Home Batteries, covering Battery lifespan and safety, Solar panel and home battery costs, payback and savings in the UK... and EV owners and smart tariffs and more.",
       "hierarchy": {
@@ -258,14 +258,14 @@
       "topic_ids": [],
       "geography_ids": [],
       "content_fingerprint": "sha256:093c335e6f1e8156be2556150b108e27616190715be540720d0bb445dcbaf255",
-      "reconciliation_fingerprint": "sha256:9f8deb785045a3105498b1895aa380bfb5b828fbe4127d065c313b24fa8fe259",
-      "updated_at": "2026-12-25T05:04:40Z"
+      "reconciliation_fingerprint": "sha256:d3cb3f8212f41a6402e9017bf96f1247e063268fd5a4f1f7bc3a6c79a33d064e",
+      "updated_at": "2026-12-25T06:47:10Z"
     },
     {
       "id": "page:installers-mcs-and-scams",
       "logical_id": "page:installers-mcs-and-scams",
       "identity_source": "explicit_page_id",
-      "canonical_url": "/choosing-an-installer/",
+      "canonical_url": "https://branchoria-sites.github.io/website-20261225_045531-solar-battery-uk-2/choosing-an-installer/",
       "title": "Choosing an installer",
       "summary": "An explainer page for UK homeowners that explains MCS certification and other installer schemes, what a good quote and survey include, warranties and guarantees, and how to spot mis-selling and scams. It includes a buying checklist and a page-level decision summary.",
       "hierarchy": {
@@ -283,14 +283,14 @@
       "topic_ids": [],
       "geography_ids": [],
       "content_fingerprint": "sha256:5c0458f10d1e10028963f09f169fef654a6ea909c7466e76c32b342fdcef5a8b",
-      "reconciliation_fingerprint": "sha256:7c48032740effd179405c9130dd9ea89091d2ec82907090b97d3be91f6cf0fdf",
+      "reconciliation_fingerprint": "sha256:d94053c644e446eccef0bba9925b878d8fc1c209433ee9917b5389f7a5c0b5ea",
       "updated_at": "2026-12-25T04:23:18Z"
     },
     {
       "id": "page:solar-vs-battery-vs-both",
       "logical_id": "page:solar-vs-battery-vs-both",
       "identity_source": "explicit_page_id",
-      "canonical_url": "/solar-only-vs-solar-plus-battery-vs/",
+      "canonical_url": "https://branchoria-sites.github.io/website-20261225_045531-solar-battery-uk-2/solar-only-vs-solar-plus-battery-vs/",
       "title": "Solar only vs solar plus battery vs battery only: which is right for your home?",
       "summary": "A comparison page for UK homeowners that compares solar only, solar plus battery, battery only and no solar on upfront cost, running cost, self-consumption, payback and suitability for flats, low or high daytime use and EV owners. It includes a comparison table, a pros and cons block, a who-for block and a page-level decision summary.",
       "hierarchy": {
@@ -308,14 +308,14 @@
       "topic_ids": [],
       "geography_ids": [],
       "content_fingerprint": "sha256:bdbf1907086d7a36241e7d2fe58de8e72661886008b4432a55a6a73877a3030f",
-      "reconciliation_fingerprint": "sha256:b8cee82cfe416534ccf8c5c4c63c92a307abc1e31eabcdcfb5a9de4922251a50",
+      "reconciliation_fingerprint": "sha256:c5f9bced6b4664f2653ce56535a5b564a529b26fb67f3318b58aa4df9dec2195",
       "updated_at": "2026-12-25T04:23:21Z"
     },
     {
       "id": "page:sources",
       "logical_id": "page:sources",
       "identity_source": "explicit_page_id",
-      "canonical_url": "/sources-and-verification/",
+      "canonical_url": "https://branchoria-sites.github.io/website-20261225_045531-solar-battery-uk-2/sources-and-verification/",
       "title": "Sources and verification",
       "summary": "A sources page for UK homeowners that lists the official datasets, regulations, reports and independent sources behind this guide, including GOV.UK, Ofgem, Energy Saving Trust, MCS and DESNZ, and explains how to verify the key claims.",
       "hierarchy": {
@@ -333,14 +333,14 @@
       "topic_ids": [],
       "geography_ids": [],
       "content_fingerprint": "sha256:4b18b40f390e028a5e638db39f2f8b37a47982671f00a7f207e1c3afa4fa4838",
-      "reconciliation_fingerprint": "sha256:8bf32e20bf05f6f1150719b901375edfb4f78f80a5de75024057cb5a5d64b606",
+      "reconciliation_fingerprint": "sha256:d38d4022167a109aa3ea2c7e24ee758c6fda2e74a2fc3b618b9c2ab5d052c68e",
       "updated_at": "2026-12-25T04:22:52Z"
     },
     {
       "id": "page:the-big-picture-how-solar-panels-and-home-batteries-for-a-typica",
       "logical_id": "page:the-big-picture-how-solar-panels-and-home-batteries-for-a-typica",
       "identity_source": "explicit_page_id",
-      "canonical_url": "/the-big-picture-how-solar-panels/",
+      "canonical_url": "https://branchoria-sites.github.io/website-20261225_045531-solar-battery-uk-2/the-big-picture-how-solar-panels/",
       "title": "The big picture: how solar panels and home batteries for a typical UK home in 2026 fits together",
       "summary": "A section overview page for UK homeowners and households in a typical home (flats, terraced, semi-detached and detached houses) considering solar panels and/or a home battery in 2026 that answers 'The big picture: how solar panels and home batteries for a typical UK home in 2026 fits together' as part of a guide to solar panels and home batteries for a...",
       "hierarchy": {
@@ -358,14 +358,14 @@
       "topic_ids": [],
       "geography_ids": [],
       "content_fingerprint": "sha256:af0c3380917749b676106487c8cc228334fc056f2b1cefb32605b13862bcc3ae",
-      "reconciliation_fingerprint": "sha256:0913731c6b726fe49295cb34e079735e21a8855a4e3a39140897804089ab39e9",
+      "reconciliation_fingerprint": "sha256:e4f7f9dd0381d3417d49fd091161098716a5a26e5e0965ce9abca22cc64a324b",
       "updated_at": "2026-12-25T04:23:53Z"
     },
     {
       "id": "page:which-household-are-you",
       "logical_id": "page:which-household-are-you",
       "identity_source": "explicit_page_id",
-      "canonical_url": "/which-solar-and-battery-setup-suits/",
+      "canonical_url": "https://branchoria-sites.github.io/website-20261225_045531-solar-battery-uk-2/which-solar-and-battery-setup-suits/",
       "title": "Which household are you?",
       "summary": "A decision guide for UK homeowners that gives a clear recommendation by household type (flat or leaseholder, house with low daytime use, house with high daytime use or home working, EV owner, high-electricity-use or off-gas home). It includes recommendation cards, a weighted decision matrix, a who-for block and a page-level decision summary.",
       "hierarchy": {
@@ -382,7 +382,7 @@
       "topic_ids": [],
       "geography_ids": [],
       "content_fingerprint": "sha256:656b109f51300f296ffcd47055d1fdd5e720d2c5accd8102627b534c58efe3eb",
-      "reconciliation_fingerprint": "sha256:4a83d55fb4d46c2cd4118dfda70d7268e1c66da41e1e2cfdea046e69a4b5ddc2",
+      "reconciliation_fingerprint": "sha256:8d7d6f7162050134d99112bd2d410a54f0145bbbe3c58da24c92e0d77873579a",
       "updated_at": "2026-12-25T04:23:09Z"
     }
   ]
