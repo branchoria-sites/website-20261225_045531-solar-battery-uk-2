@@ -341,12 +341,12 @@ ui_strings:
   not_found_description: The page you were looking for does not exist or may have moved.
   not_found_home: Go to the homepage
   not_found_contents: Browse the full site index
-  home_stat_shape: Topics
-  home_stat_pages: Pages
-  home_stat_depth: Guides
-  home_stat_widest_layer: Sections
+  home_stat_shape: Coverage
+  home_stat_pages: Length
+  home_stat_depth: Reading guides
+  home_stat_widest_layer: Structure
   home_stat_main_branches: Main branches
-  home_stat_major_sections: Major sections
+  home_stat_major_sections: Structure
   topics_label: topics
   guides_label: guides
   levels_label: levels
@@ -415,88 +415,88 @@ last_modified_at: '2026-12-25 04:23:24'
 parent_title: UK Solar & Battery Guide 2026
 parent_permalink: /solar-panels-and-home-batteries/
 parent_nav_short_title: UK Solar & Battery Guide 2026
-parent_heading_title: Solar Panels and Home Batteries for a Typical UK Home in 2026
+parent_heading_title: Solar Panels and Home Batteries for UK Homes in 2026
 ancestor_links:
 - basename: solar_panels_and_home_batteries_fo_ab6768
   title: UK Solar & Battery Guide 2026
   permalink: /solar-panels-and-home-batteries/
   short_title: UK Solar & Battery Guide 2026
-  heading_title: Solar Panels and Home Batteries for a Typical UK Home in 2026
+  heading_title: Solar Panels and Home Batteries for UK Homes in 2026
 breadcrumb_links:
 - basename: solar_panels_and_home_batteries_fo_ab6768
   title: UK Solar & Battery Guide 2026
   permalink: /solar-panels-and-home-batteries/
   short_title: UK Solar & Battery Guide 2026
-  heading_title: Solar Panels and Home Batteries for a Typical UK Home in 2026
+  heading_title: Solar Panels and Home Batteries for UK Homes in 2026
 sibling_links:
 - basename: solar_panels_and_home_batteries_fo_ab6768_battery_lifespan_safety_and_mainte_71930b
-  title: Battery lifespan and safety | Solar Panels and Home Batteries for a Typical UK Home in 2026
-  permalink: /home-battery-lifespan-degradation-safety/
+  title: Battery lifespan and safety | Solar Panels and Home Batteries for UK Homes in 2026
+  permalink: /home-battery-lifespan-degradation/
   short_title: Battery lifespan and safety
-  heading_title: Home battery lifespan, degradation, safety and maintenance in 2026
+  heading_title: Home battery lifespan, degradation and safety in 2026
 - basename: solar_panels_and_home_batteries_fo_ab6768_installers_mcs_and_scams_a9ca4f
-  title: Choosing an installer | Solar Panels and Home Batteries for a Typical UK Home in 2026
+  title: Choosing an installer | Solar Panels and Home Batteries for UK Homes in 2026
   permalink: /choosing-an-installer/
   short_title: Choosing an installer
-  heading_title: 'Choosing a solar installer: MCS certification, warranties and avoiding scams'
+  heading_title: 'Choosing a solar installer: MCS, warranties and scams'
 - basename: solar_panels_and_home_batteries_fo_ab6768_ev_owners_and_time_of_use_tariffs_4838dd
-  title: EV owners and smart tariffs | Solar Panels and Home Batteries for a Typical UK Home in 2026
+  title: EV owners and smart tariffs | Solar Panels and Home Batteries for UK Homes in 2026
   permalink: /ev-owners-and-smart-tariffs/
   short_title: EV owners and smart tariffs
-  heading_title: 'EV owners, time of use tariffs and home batteries: is solar worth it in 2026?'
+  heading_title: EV owners, time of use tariffs and home batteries
 - basename: solar_panels_and_home_batteries_fo_ab6768_faq_e75bc0
-  title: FAQ and myths | Solar Panels and Home Batteries for a Typical UK Home in 2026
+  title: FAQ and myths | Solar Panels and Home Batteries for UK Homes in 2026
   permalink: /faq-and-myths/
   short_title: FAQ and myths
-  heading_title: 'Solar panels and home batteries: common questions and myths'
+  heading_title: 'Solar panels and home batteries: questions and myths'
 - basename: solar_panels_and_home_batteries_fo_ab6768_flats_renters_and_leaseholders_99c8e7
-  title: Flats, renters and leaseholders | Solar Panels and Home Batteries for a Typical UK Home in 2026
-  permalink: /solar-panels-and-batteries-for-flats/
+  title: Flats, renters and leaseholders | Solar Panels and Home Batteries for UK Homes in 2026
+  permalink: /solar-and-batteries-for-flats-renters/
   short_title: Flats, renters and leaseholders
-  heading_title: Solar panels and batteries for flats, renters and leaseholders in the UK
+  heading_title: Solar and batteries for flats, renters, leaseholders
 - basename: solar_panels_and_home_batteries_fo_ab6768_grants_vat_and_export_payments_480d3b
-  title: Grants, VAT and export payments | Solar Panels and Home Batteries for a Typical UK Home in 2026
+  title: Grants, VAT and export payments | Solar Panels and Home Batteries for UK Homes in 2026
   permalink: /grants-vat-relief-and-export-payments/
   short_title: Grants, VAT and export payments
-  heading_title: Grants, VAT relief and export payments for solar and batteries in the UK in 2026
+  heading_title: Grants, VAT relief and export payments for solar 2026
+- basename: solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4
+  title: Solar and battery costs, payback and savings in 2026 | Solar Panels and Home Batteries for UK Homes in 2026
+  permalink: /solar-and-battery-costs-payback/
+  short_title: Solar and battery costs, payback and savings in 2026
+  heading_title: Solar and battery costs, payback and savings in 2026
 - basename: solar_panels_and_home_batteries_fo_ab6768_glossary_407257
-  title: 'Solar and home battery glossary: key terms, units and standards | Solar Panels and Home Batteries for a Typical UK Home in 2026'
+  title: 'Solar and home battery glossary: key terms and units | Solar Panels and Home Batteries for UK Homes in 2026'
   permalink: /solar-and-home-battery-glossary-key/
-  short_title: 'Solar and home battery glossary: key terms, units and standards'
-  heading_title: 'Solar and home battery glossary: key terms, units and standards'
+  short_title: 'Solar and home battery glossary: key terms and units'
+  heading_title: 'Solar and home battery glossary: key terms and units'
 - basename: solar_panels_and_home_batteries_fo_ab6768_solar_vs_battery_vs_both_04688d
-  title: Solar only vs solar plus battery vs battery only | Solar Panels and Home Batteries for a Typical UK Home in 2026
+  title: Solar only vs solar plus battery vs battery only | Solar Panels and Home Batteries for UK Homes in 2026
   permalink: /solar-only-vs-solar-plus-battery-vs/
   short_title: Solar only vs solar plus battery vs battery only
-  heading_title: 'Solar only vs solar plus battery vs battery only: which is right for your home?'
-- basename: solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4
-  title: Solar panel and home battery costs, payback and savings in the UK... | Solar Panels and Home Batteries for a Typical UK Home in 2026
-  permalink: /solar-panel-and-home-battery-costs/
-  short_title: Solar panel and home battery costs, payback and savings in the UK...
-  heading_title: Solar panel and home battery costs, payback and savings in the UK in 2026
+  heading_title: Solar only vs solar plus battery vs battery only
 - basename: solar_panels_and_home_batteries_fo_ab6768_sources_bce16d
-  title: Sources and verification | Solar Panels and Home Batteries for a Typical UK Home in 2026
+  title: Sources and verification | Solar Panels and Home Batteries for UK Homes in 2026
   permalink: /sources-and-verification/
   short_title: Sources and verification
   heading_title: Sources, official data and how to verify claims
 - basename: solar_panels_and_home_batteries_fo_ab6768_the_big_picture_how_solar_panels_a_342c25
-  title: The big picture | Solar Panels and Home Batteries for a Typical UK Home in 2026
-  permalink: /the-big-picture-how-solar-panels/
-  short_title: The big picture
-  heading_title: 'The big picture: how solar panels and home batteries for a typical UK home in 2026 fits together'
+  title: 'The big picture: how solar and batteries fit together | Solar Panels and Home Batteries for UK Homes in 2026'
+  permalink: /the-big-picture-how-solar-and-batteries/
+  short_title: 'The big picture: how solar and batteries fit together'
+  heading_title: 'The big picture: how solar and batteries fit together'
 - basename: solar_panels_and_home_batteries_fo_ab6768_which_household_are_you_54f29f
-  title: Which household are you? | Solar Panels and Home Batteries for a Typical UK Home in 2026
+  title: Which household are you? | Solar Panels and Home Batteries for UK Homes in 2026
   permalink: /which-solar-and-battery-setup-suits/
   short_title: Which household are you?
-  heading_title: Which solar and battery setup suits your household? Recommendations by home type and usage
+  heading_title: Which solar and battery setup suits your household?
 branch_preview_limit: 8
-parent_contents_permalink: /solar-panels-and-home-batteries/contents/
+parent_contents_permalink: /solar-panels-and-home-batteries-for-a-typical-uk-h/contents/
 up_link:
   basename: solar_panels_and_home_batteries_fo_ab6768
-  title: solar panels and home batteries for a typical UK h
+  title: Solar Panels and Home Batteries for UK Homes in 2026
   permalink: /solar-panels-and-home-batteries/
-  short_title: solar panels and home batteries for a typical UK h
-  heading_title: Solar Panels and Home Batteries for a Typical UK Home in 2026
+  short_title: Solar Panels and Home Batteries for UK Homes in 2026
+  heading_title: Solar Panels and Home Batteries for UK Homes in 2026
 toc_items:
 - level: 2
   text: Introduction
@@ -526,16 +526,16 @@ has_inline_related_reports_panel: true
 branch_nav_suppressed: false
 prev_link:
   basename: solar_panels_and_home_batteries_fo_ab6768_grants_vat_and_export_payments_480d3b
-  title: Grants, VAT and export payments | Solar Panels and Home Batteries for a Typical UK Home in 2026
+  title: Grants, VAT and export payments | Solar Panels and Home Batteries for UK Homes in 2026
   permalink: /grants-vat-relief-and-export-payments/
   short_title: Grants, VAT and export payments
-  heading_title: Grants, VAT relief and export payments for solar and batteries in the UK in 2026
+  heading_title: Grants, VAT relief and export payments for solar 2026
 next_link:
-  basename: solar_panels_and_home_batteries_fo_ab6768_glossary_407257
-  title: 'Solar and home battery glossary: key terms, units and standards | Solar Panels and Home Batteries for a Typical UK Home in 2026'
-  permalink: /solar-and-home-battery-glossary-key/
-  short_title: 'Solar and home battery glossary: key terms, units and standards'
-  heading_title: 'Solar and home battery glossary: key terms, units and standards'
+  basename: solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4
+  title: Solar and battery costs, payback and savings in 2026 | Solar Panels and Home Batteries for UK Homes in 2026
+  permalink: /solar-and-battery-costs-payback/
+  short_title: Solar and battery costs, payback and savings in 2026
+  heading_title: Solar and battery costs, payback and savings in 2026
 header:
   og_image: /assets/images/solar_panels_and_home_batteries_fo_ab6768_how_solar_and_batteries_work_43db30-overview-social-f2e678f88e.jpg
   preview_image: /assets/images/solar_panels_and_home_batteries_fo_ab6768_how_solar_and_batteries_work_43db30-overview.webp
@@ -547,6 +547,13 @@ share_hook: How much a typical UK system generates
 social_card_layout: image
 social_image_alt: Preview card for "How solar panels and home batteries work in a UK home", with the selected article image beside the title.
 overview_data:
+  key_facts:
+  - A typical UK rooftop solar system turns daylight into direct-current electricity, uses an inverter to convert it into alternating current for household appliances, and sends any surplus either to the grid or into a home battery.
+  - The battery does not generate electricity; it shifts it in time, usually from sunny midday to evening or from a cheap off-peak tariff window to a peak period.
+  - That distinction is the single most important thing to understand before comparing quotes.
+  - The average UK solar installation is around £7,600, with typical break-even around ten years before any battery, so the array is usually the core investment and the battery is an optional flexibility upgrade.
+  - For the wider decision, start with the UK Solar & Battery Guide 2026; this page explains the machinery behind it.
+  - '{"verdict":"A rooftop solar PV system is the core generator; a home battery is an optional time-shifting device, not a second source of electricity.","recommendation":"Size the array to the roof and annual use, then decide on a battery by…'
   summary: A typical UK rooftop solar system turns daylight into direct-current electricity, uses an inverter to convert it into alternating current for household appliances, and sends any surplus either to the grid or into a home battery. The battery does not generate electricity; it shifts it in time, usually from sunny midday to evening or from a cheap off-peak tariff window to a peak period. That distinction is the single…
   intro: A typical UK rooftop solar system turns daylight into direct-current electricity, uses an inverter to convert it into alternating current for household appliances, and sends any surplus either to the grid or into a home battery. The battery does not generate electricity; it shifts it in time, usually from sunny midday to evening or from a cheap off-peak tariff window to a peak period. That distinction is the single…
   heading: How solar panels and home batteries work in a UK home
@@ -568,7 +575,7 @@ decision_summary:
 
 <!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search retrieval=enabled sources=13 grounding=retrieved citations=from-retrieved-sources -->
 
-Related page in this guide: [Glossary]({{ 'solar-and-home-battery-glossary-key/' | relative_url }}).
+Related pages in this guide: [Costs and payback 2026]({{ 'solar-and-battery-costs-payback/' | relative_url }}) and [Glossary]({{ 'solar-and-home-battery-glossary-key/' | relative_url }}).
 
 
 
@@ -584,11 +591,11 @@ Related page in this guide: [Glossary]({{ 'solar-and-home-battery-glossary-key/'
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this section</h3>
 <ul>
-<li><a href="{{ '/which-solar-and-battery-setup-suits/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Which household are you?</span><span class="article-branch-link-heading">Which solar and battery setup suits your household? Recommendations by home type and usage</span></a></li>
+<li><a href="{{ '/solar-panels-and-home-batteries/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">solar panels and home batteries for a typical UK h</span><span class="article-branch-link-heading">Solar Panels and Home Batteries for UK Homes in 2026</span></a></li>
+<li><a href="{{ '/which-solar-and-battery-setup-suits/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Which household are you?</span><span class="article-branch-link-heading">Which solar and battery setup suits your household?</span></a></li>
 <li><a href="{{ '/sources-and-verification/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Sources and verification</span><span class="article-branch-link-heading">Sources, official data and how to verify claims</span></a></li>
-<li><a href="{{ '/solar-panels-and-home-batteries/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">solar panels and home batteries for a typical UK h</span><span class="article-branch-link-heading">Solar Panels and Home Batteries for a Typical UK Home in 2026</span></a></li>
-<li><a href="{{ '/solar-only-vs-solar-plus-battery-vs/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar only vs solar plus battery vs battery only</span><span class="article-branch-link-heading">Solar only vs solar plus battery vs battery only: which is right for your home?</span></a></li>
-<li><a href="{{ '/solar-panel-and-home-battery-costs/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar panel and home battery costs, payback and savings in the UK...</span><span class="article-branch-link-heading">Solar panel and home battery costs, payback and savings in the UK in 2026</span></a></li>
+<li><a href="{{ '/solar-only-vs-solar-plus-battery-vs/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar only vs solar plus battery vs battery only</span></a></li>
+<li><a href="{{ '/solar-and-home-battery-glossary-key/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar and home battery glossary: key terms and units</span></a></li>
 </ul>
 </section>
 </div>
@@ -608,7 +615,7 @@ A typical UK rooftop solar system turns daylight into direct-current electricity
 
 A solar array is a generator. Its panels produce electricity whenever there is enough light, and the amount depends on the array's rated capacity, the weather, the roof and shading<span class="citation-chip-wrap"><a class="citation-chip" href="https://energysavingtrust.org.uk/advice/solar-panels/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[6] View source: Energy Saving Trust, “Solar panels: costs, savings and benefits explained”, https://energysavingtrust.org.uk/advice/solar-panels/. Published 2026. Accessed 23 December 2026">[6]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Energy Saving Trust, “Solar panels: costs, savings and benefits explained”, https://energysavingtrust.org.uk/advice/solar-panels/. Published 2026. Accessed 23 December 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. A battery is a storage device. It takes electricity from the solar array or from the grid, holds it chemically, and releases it later<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.which.co.uk/reviews/solar-panels/article/solar-panels/solar-panel-battery-storage-a2AfJ0s5tCyT" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: Which?, “Solar panel battery storage”, https://www.which.co.uk/reviews/solar-panels/article/solar-panels/solar-panel-battery-storage-a2AfJ0s5tCyT. Published 2026. Accessed 23 December 2026">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Which?, “Solar panel battery storage”, https://www.which.co.uk/reviews/solar-panels/article/solar-panels/solar-panel-battery-storage-a2AfJ0s5tCyT. Published 2026. Accessed 23 December 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. That means a battery cannot make a shaded roof productive, and it cannot replace a solar array; it can only change when the electricity is used.
 
-The practical consequence is that [solar-only]({{ 'solar-only-vs-solar-plus-battery-vs/' | relative_url }}) and solar-plus-battery are different decisions. Solar-only reduces imports whenever the household is using power during daylight. Solar-plus-battery also captures some surplus for later, or buys cheap off-peak power for the evening. Whether that extra step is worth it depends on your tariff, your evening demand and how much surplus your array actually produces. The comparison is covered in in [solar vs battery vs both]({{ 'solar-only-vs-solar-plus-battery-vs/' | relative_url }}) and [costs and payback 2026]({{ 'solar-panel-and-home-battery-costs/' | relative_url }}).
+The practical consequence is that [solar-only]({{ 'solar-only-vs-solar-plus-battery-vs/' | relative_url }}) and solar-plus-battery are different decisions. Solar-only reduces imports whenever the household is using power during daylight. Solar-plus-battery also captures some surplus for later, or buys cheap off-peak power for the evening. Whether that extra step is worth it depends on your tariff, your evening demand and how much surplus your array actually produces. The comparison is covered in in [solar vs battery vs both]({{ 'solar-only-vs-solar-plus-battery-vs/' | relative_url }}) and [costs and payback 2026]({{ 'solar-and-battery-costs-payback/' | relative_url }}).
 
 ## How a rooftop solar system works {#how-a-rooftop-solar-system-works}
 
@@ -685,7 +692,7 @@ The case for a battery is strongest when the household has surplus solar to shif
 
 The physics is the same in a flat, a terrace and a detached house, but the constraints are not. Roof orientation and shading are the first variables: a south-facing roof without shading from trees or buildings works best<span class="citation-chip-wrap"><a class="citation-chip" href="https://energysavingtrust.org.uk/advice/solar-panels/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[6] View source: Energy Saving Trust, “Solar panels: costs, savings and benefits explained”, https://energysavingtrust.org.uk/advice/solar-panels/. Published 2026. Accessed 23 December 2026">[6]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Energy Saving Trust, “Solar panels: costs, savings and benefits explained”, https://energysavingtrust.org.uk/advice/solar-panels/. Published 2026. Accessed 23 December 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. An east-west roof can still generate a useful spread across the day, but it will not match a clear south-facing roof of the same size. Roof condition, access and scaffolding affect installation cost and feasibility; the quote should show these items separately rather than bury them in a single price.
 
-Tenure is the second variable. For [flats, renters and leaseholders]({{ 'solar-panels-and-batteries-for-flats/' | relative_url }}), the question is often permission and external space rather than panel efficiency. Small plug-in solar systems became legal in the UK in August 2026 for compliant systems connected to a standard household socket, which widens the options for some households that cannot install a rooftop array<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.t3.com/home-living/live/black-friday-solar-panel-and-home-battery-deals-live-todays-best-discounts-on-home-energy-tech" target="_blank" rel="noopener noreferrer nofollow" aria-label="[7] View source: T3, “Black Friday plug-in solar panel and home battery deals – today’s best discounts on energy tech”, https://www.t3.com/home-living/live/black-friday-solar-panel-and-home-battery-deals-live-todays-best-discounts-on-home-energy-tech. Published 2026. Accessed 23 December 2026">[7]</a><span class="citation-popover" role="note"><span class="citation-popover-source">T3, “Black Friday plug-in solar panel and home battery deals – today’s best discounts on energy tech”, https://www.t3.com/home-living/live/black-friday-solar-panel-and-home-battery-deals-live-todays-best-discounts-on-home-energy-tech. Published 2026. Accessed 23 December 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.t3.com/home-living/smart-home/ecoflows-new-home-battery-arrives-just-as-plug-in-solar-becomes-legal-in-the-uk" target="_blank" rel="noopener noreferrer nofollow" aria-label="[9] View source: T3, “EcoFlow’s new home battery arrives just as plug-in solar becomes legal in the UK”, https://www.t3.com/home-living/smart-home/ecoflows-new-home-battery-arrives-just-as-plug-in-solar-becomes-legal-in-the-uk. Published 2026. Accessed 23 December 2026">[9]</a><span class="citation-popover" role="note"><span class="citation-popover-source">T3, “EcoFlow’s new home battery arrives just as plug-in solar becomes legal in the UK”, https://www.t3.com/home-living/smart-home/ecoflows-new-home-battery-arrives-just-as-plug-in-solar-becomes-legal-in-the-uk. Published 2026. Accessed 23 December 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. These are not a substitute for a full rooftop system, but they can reduce imports for a flat or rented home where the building owner agrees and the electrical connection is safe.
+Tenure is the second variable. For [flats, renters and leaseholders]({{ 'solar-and-batteries-for-flats-renters/' | relative_url }}), the question is often permission and external space rather than panel efficiency. Small plug-in solar systems became legal in the UK in August 2026 for compliant systems connected to a standard household socket, which widens the options for some households that cannot install a rooftop array<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.t3.com/home-living/live/black-friday-solar-panel-and-home-battery-deals-live-todays-best-discounts-on-home-energy-tech" target="_blank" rel="noopener noreferrer nofollow" aria-label="[7] View source: T3, “Black Friday plug-in solar panel and home battery deals – today’s best discounts on energy tech”, https://www.t3.com/home-living/live/black-friday-solar-panel-and-home-battery-deals-live-todays-best-discounts-on-home-energy-tech. Published 2026. Accessed 23 December 2026">[7]</a><span class="citation-popover" role="note"><span class="citation-popover-source">T3, “Black Friday plug-in solar panel and home battery deals – today’s best discounts on energy tech”, https://www.t3.com/home-living/live/black-friday-solar-panel-and-home-battery-deals-live-todays-best-discounts-on-home-energy-tech. Published 2026. Accessed 23 December 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.t3.com/home-living/smart-home/ecoflows-new-home-battery-arrives-just-as-plug-in-solar-becomes-legal-in-the-uk" target="_blank" rel="noopener noreferrer nofollow" aria-label="[9] View source: T3, “EcoFlow’s new home battery arrives just as plug-in solar becomes legal in the UK”, https://www.t3.com/home-living/smart-home/ecoflows-new-home-battery-arrives-just-as-plug-in-solar-becomes-legal-in-the-uk. Published 2026. Accessed 23 December 2026">[9]</a><span class="citation-popover" role="note"><span class="citation-popover-source">T3, “EcoFlow’s new home battery arrives just as plug-in solar becomes legal in the UK”, https://www.t3.com/home-living/smart-home/ecoflows-new-home-battery-arrives-just-as-plug-in-solar-becomes-legal-in-the-uk. Published 2026. Accessed 23 December 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. These are not a substitute for a full rooftop system, but they can reduce imports for a flat or rented home where the building owner agrees and the electrical connection is safe.
 
 Access to support can also vary by nation and scheme. Some households in Wales were offered free solar panels and batteries through a local programme, with work scheduled for early 2027<span class="citation-chip-wrap"><a class="citation-chip" href="https://uk.news.yahoo.com/households-wales-solar-panels-no-003000537.html" target="_blank" rel="noopener noreferrer nofollow" aria-label="[10] View source: Yahoo News, “Some households in Wales can get solar panels at no cost — even without an invitation letter”, https://uk.news.yahoo.com/households-wales-solar-panels-no-003000537.html. Published 2026. Accessed 23 December 2026">[10]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Yahoo News, “Some households in Wales can get solar panels at no cost — even without an invitation letter”, https://uk.news.yahoo.com/households-wales-solar-panels-no-003000537.html. Published 2026. Accessed 23 December 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. That is an example of targeted support rather than a national entitlement, so it should be checked locally rather than assumed in a payback calculation. Finally, panels are not maintenance-free: research shows that infrared thermal imaging can be used to detect PV faults, which is why monitoring and a clear warranty process matter after installation<span class="citation-chip-wrap"><a class="citation-chip" href="https://ijrer.org/index.php/ijrer/article/view/11046" target="_blank" rel="noopener noreferrer nofollow" aria-label="[12] View source: International Journal of Renewable Energy Research, “Solar panel failure detection by infrared UAS digital photogrammetry: a case study”, https://ijrer.org/index.php/ijrer/article/view/11046. Published 2020. Accessed 23 December 2026">[12]</a><span class="citation-popover" role="note"><span class="citation-popover-source">International Journal of Renewable Energy Research, “Solar panel failure detection by infrared UAS digital photogrammetry: a case study”, https://ijrer.org/index.php/ijrer/article/view/11046. Published 2020. Accessed 23 December 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. For definitions of kWp, kWh, SEG and other terms used here, see the [glossary]({{ 'solar-and-home-battery-glossary-key/' | relative_url }}).
 
@@ -700,7 +707,7 @@ Access to support can also vary by nation and scheme. Some households in Wales w
 4. <a id="endnote-4"></a> Business Insider, “From Showroom Solar to Home Backup, Fox ESS Puts Battery Storage to Work”, [https://markets.businessinsider.com/news-release/2026/12/21/3425379/0/en/from-showroom-solar-to-home-backup-fox-ess-puts-battery-storage-to-work-151ugi](https://markets.businessinsider.com/news-release/2026/12/21/3425379/0/en/from-showroom-solar-to-home-backup-fox-ess-puts-battery-storage-to-work-151ugi). Published 2026. Accessed 23 December 2026.
 5. <a id="endnote-5"></a> Wikipedia, “Solar power in the United Kingdom”, [https://en.wikipedia.org/wiki/Solar\_power\_in\_the\_United\_Kingdom](https://en.wikipedia.org/wiki/Solar_power_in_the_United_Kingdom). Updated 2026. Accessed 23 December 2026.
 6. <a id="endnote-6"></a> Energy Saving Trust, “Solar panels: costs, savings and benefits explained”, [https://energysavingtrust.org.uk/advice/solar-panels/](https://energysavingtrust.org.uk/advice/solar-panels/). Published 2026. Accessed 23 December 2026.
-7. <a id="endnote-7"></a> T3, “Black Friday plug-in [solar panel and]({{ '/solar-panel-and-home-battery-costs/' | relative_url }}) home battery deals – today’s best discounts on energy tech”, [https://www.t3.com/home-living/live/black-friday-solar-panel-and-home-battery-deals-live-todays-best-discounts-on-home-energy-tech](https://www.t3.com/home-living/live/black-friday-solar-panel-and-home-battery-deals-live-todays-best-discounts-on-home-energy-tech). Published 2026. Accessed 23 December 2026.
+7. <a id="endnote-7"></a> T3, “Black Friday plug-in solar panel and home battery deals – today’s best discounts on energy tech”, [https://www.t3.com/home-living/live/black-friday-solar-panel-and-home-battery-deals-live-todays-best-discounts-on-home-energy-tech](https://www.t3.com/home-living/live/black-friday-solar-panel-and-home-battery-deals-live-todays-best-discounts-on-home-energy-tech). Published 2026. Accessed 23 December 2026.
 8. <a id="endnote-8"></a> MoneySavingExpert, “Solar panels: Are they worth it?”, [https://www.moneysavingexpert.com/utilities/solar-panels/](https://www.moneysavingexpert.com/utilities/solar-panels/). Published 2025. Accessed 23 December 2026.
 9. <a id="endnote-9"></a> T3, “EcoFlow’s new home battery arrives just as plug-in solar becomes legal in the UK”, [https://www.t3.com/home-living/smart-home/ecoflows-new-home-battery-arrives-just-as-plug-in-solar-becomes-legal-in-the-uk](https://www.t3.com/home-living/smart-home/ecoflows-new-home-battery-arrives-just-as-plug-in-solar-becomes-legal-in-the-uk). Published 2026. Accessed 23 December 2026.
 10. <a id="endnote-10"></a> Yahoo News, “Some households in Wales can get solar panels at no cost — even without an invitation letter”, [https://uk.news.yahoo.com/households-wales-solar-panels-no-003000537.html](https://uk.news.yahoo.com/households-wales-solar-panels-no-003000537.html). Published 2026. Accessed 23 December 2026.

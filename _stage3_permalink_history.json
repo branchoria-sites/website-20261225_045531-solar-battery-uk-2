@@ -4,64 +4,100 @@
   "pages": {
     "solar_panels_and_home_batteries_fo_ab6768": {
       "permalink": "/solar-panels-and-home-batteries/",
-      "title": "Solar Panels and Home Batteries for a Typical UK Home in 2026"
+      "title": "Solar Panels and Home Batteries for UK Homes in 2026"
     },
     "solar_panels_and_home_batteries_fo_ab6768_battery_lifespan_safety_and_mainte_71930b": {
-      "permalink": "/home-battery-lifespan-degradation-safety/",
-      "title": "Home battery lifespan, degradation, safety and maintenance in 2026"
+      "permalink": "/home-battery-lifespan-degradation/",
+      "title": "Home battery lifespan, degradation and safety in 2026"
     },
     "solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4": {
-      "permalink": "/solar-panel-and-home-battery-costs/",
-      "title": "Solar panel and home battery costs, payback and savings in the UK in 2026"
+      "permalink": "/solar-and-battery-costs-payback/",
+      "title": "Solar and battery costs, payback and savings in 2026"
     },
     "solar_panels_and_home_batteries_fo_ab6768_ev_owners_and_time_of_use_tariffs_4838dd": {
       "permalink": "/ev-owners-and-smart-tariffs/",
-      "title": "EV owners, time of use tariffs and home batteries: is solar worth it in 2026?"
+      "title": "EV owners, time of use tariffs and home batteries"
     },
     "solar_panels_and_home_batteries_fo_ab6768_faq_e75bc0": {
       "permalink": "/faq-and-myths/",
-      "title": "Solar panels and home batteries: common questions and myths"
+      "title": "Solar panels and home batteries: questions and myths"
     },
     "solar_panels_and_home_batteries_fo_ab6768_flats_renters_and_leaseholders_99c8e7": {
-      "permalink": "/solar-panels-and-batteries-for-flats/",
-      "title": "Solar panels and batteries for flats, renters and leaseholders in the UK"
+      "permalink": "/solar-and-batteries-for-flats-renters/",
+      "title": "Solar and batteries for flats, renters, leaseholders"
     },
     "solar_panels_and_home_batteries_fo_ab6768_glossary_407257": {
       "permalink": "/solar-and-home-battery-glossary-key/",
-      "title": "Solar and home battery glossary: key terms, units and standards"
+      "title": "Solar and home battery glossary: key terms and units"
     },
     "solar_panels_and_home_batteries_fo_ab6768_grants_vat_and_export_payments_480d3b": {
       "permalink": "/grants-vat-relief-and-export-payments/",
-      "title": "Grants, VAT relief and export payments for solar and batteries in the UK in 2026"
+      "title": "Grants, VAT relief and export payments for solar 2026"
     },
     "solar_panels_and_home_batteries_fo_ab6768_how_solar_and_batteries_work_43db30": {
       "permalink": "/how-solar-panels-and-home-batteries-work/",
       "title": "How solar panels and home batteries work in a UK home"
     },
     "solar_panels_and_home_batteries_fo_ab6768_index": {
-      "permalink": "/solar-panels-and-home-batteries/contents/",
-      "title": "Solar Panels And Home Batteries: All Topics"
+      "permalink": "/solar-panels-and-home-batteries-for-a-typical-uk-h/contents/",
+      "title": "solar panels and home batteries for a typical UK h: All Topics"
     },
     "solar_panels_and_home_batteries_fo_ab6768_installers_mcs_and_scams_a9ca4f": {
       "permalink": "/choosing-an-installer/",
-      "title": "Choosing a solar installer: MCS certification, warranties and avoiding scams"
+      "title": "Choosing a solar installer: MCS, warranties and scams"
     },
     "solar_panels_and_home_batteries_fo_ab6768_solar_vs_battery_vs_both_04688d": {
       "permalink": "/solar-only-vs-solar-plus-battery-vs/",
-      "title": "Solar only vs solar plus battery vs battery only: which is right for your home?"
+      "title": "Solar only vs solar plus battery vs battery only"
     },
     "solar_panels_and_home_batteries_fo_ab6768_sources_bce16d": {
       "permalink": "/sources-and-verification/",
       "title": "Sources, official data and how to verify claims"
     },
     "solar_panels_and_home_batteries_fo_ab6768_the_big_picture_how_solar_panels_a_342c25": {
-      "permalink": "/the-big-picture-how-solar-panels/",
-      "title": "The big picture: how solar panels and home batteries for a typical UK home in 2026 fits together"
+      "permalink": "/the-big-picture-how-solar-and-batteries/",
+      "title": "The big picture: how solar and batteries fit together"
     },
     "solar_panels_and_home_batteries_fo_ab6768_which_household_are_you_54f29f": {
       "permalink": "/which-solar-and-battery-setup-suits/",
-      "title": "Which solar and battery setup suits your household? Recommendations by home type and usage"
+      "title": "Which solar and battery setup suits your household?"
     }
   },
-  "records": []
+  "records": [
+    {
+      "base_name": "solar_panels_and_home_batteries_fo_ab6768_battery_lifespan_safety_and_mainte_71930b",
+      "pairing": "base_name",
+      "status": "redirect",
+      "target": "/home-battery-lifespan-degradation/",
+      "url": "/home-battery-lifespan-degradation-safety/"
+    },
+    {
+      "base_name": "solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4",
+      "pairing": "base_name",
+      "status": "redirect",
+      "target": "/solar-and-battery-costs-payback/",
+      "url": "/solar-panel-and-home-battery-costs/"
+    },
+    {
+      "base_name": "solar_panels_and_home_batteries_fo_ab6768_flats_renters_and_leaseholders_99c8e7",
+      "pairing": "base_name",
+      "status": "redirect",
+      "target": "/solar-and-batteries-for-flats-renters/",
+      "url": "/solar-panels-and-batteries-for-flats/"
+    },
+    {
+      "base_name": "solar_panels_and_home_batteries_fo_ab6768_index",
+      "pairing": "base_name",
+      "status": "redirect",
+      "target": "/solar-panels-and-home-batteries-for-a-typical-uk-h/contents/",
+      "url": "/solar-panels-and-home-batteries/contents/"
+    },
+    {
+      "base_name": "solar_panels_and_home_batteries_fo_ab6768_the_big_picture_how_solar_panels_a_342c25",
+      "pairing": "base_name",
+      "status": "redirect",
+      "target": "/the-big-picture-how-solar-and-batteries/",
+      "url": "/the-big-picture-how-solar-panels/"
+    }
+  ]
 }

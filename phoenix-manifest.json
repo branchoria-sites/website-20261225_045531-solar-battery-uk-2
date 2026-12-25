@@ -12,9 +12,9 @@
     "primary_topic_ids": [],
     "primary_subject_ids": []
   },
-  "release_id": "release-6f68c661c47ad025e15f",
+  "release_id": "release-49200b777a523490adb0",
   "previous_release_id": "release-6f68c661c47ad025e15f",
-  "generated_at": "2026-12-25T12:00:58Z",
+  "generated_at": "2026-12-25T14:52:20Z",
   "entity_entrypoints": [],
   "pages": [
     {
@@ -22,7 +22,7 @@
       "logical_id": "solar-panels-and-home-batteries-fo-ab6768",
       "identity_source": "article_manifest",
       "canonical_url": "https://branchoria-sites.github.io/website-20261225_045531-solar-battery-uk-2/solar-panels-and-home-batteries/",
-      "title": "Solar Panels and Home Batteries for a Typical UK Home in 2026",
+      "title": "Solar Panels and Home Batteries for UK Homes in 2026",
       "summary": "For most typical UK homes in 2026, the sensible order is solar first, battery second. A rooftop solar system turns daylight into electricity you use immediately, and that self-consumption is where most of the saving comes from.",
       "hierarchy": {
         "level": 1,
@@ -37,7 +37,7 @@
       "time_periods": [],
       "topic_ids": [],
       "geography_ids": [],
-      "content_fingerprint": "sha256:f5ad6d733bbea34e7fd6a9e134cf0cd5b84c415d4a3c2bca88d1f6787452d6c2",
+      "content_fingerprint": "sha256:9e2f5c00845a011f5b7d068c97d26400823743c9a79a91ea37eefb698e4bd99b",
       "reconciliation_fingerprint": "sha256:4d2f4e4833143b5180db3a8f583476866b505901d7841ba4823f8e2e86b8cb62",
       "updated_at": "2026-12-25T04:22:36Z",
       "aliases": [
@@ -48,7 +48,7 @@
       "id": "page:battery-lifespan-safety-and-maintenance",
       "logical_id": "page:battery-lifespan-safety-and-maintenance",
       "identity_source": "explicit_page_id",
-      "canonical_url": "https://branchoria-sites.github.io/website-20261225_045531-solar-battery-uk-2/home-battery-lifespan-degradation-safety/",
+      "canonical_url": "https://branchoria-sites.github.io/website-20261225_045531-solar-battery-uk-2/home-battery-lifespan-degradation/",
       "title": "Battery lifespan and safety",
       "summary": "An explainer page for UK homeowners that explains how long home batteries last, how LFP and NMC chemistries compare, and the safety, insurance, maintenance and recycling considerations in 2026. It includes a battery chemistry comparison table and a page-level decision summary.",
       "hierarchy": {
@@ -76,8 +76,8 @@
       "id": "page:costs-and-payback-2026",
       "logical_id": "page:costs-and-payback-2026",
       "identity_source": "explicit_page_id",
-      "canonical_url": "https://branchoria-sites.github.io/website-20261225_045531-solar-battery-uk-2/solar-panel-and-home-battery-costs/",
-      "title": "Solar panel and home battery costs, payback and savings in the UK in 2026",
+      "canonical_url": "https://branchoria-sites.github.io/website-20261225_045531-solar-battery-uk-2/solar-and-battery-costs-payback/",
+      "title": "Solar and battery costs, payback and savings in 2026",
       "summary": "An explainer page for UK homeowners that answers what solar panels and a home battery cost to buy, run and pay back in 2026, with real 2026 figures, a ten-year TCO table, a cost comparison table and a page-level decision summary. Its job is to help the reader decide whether solar or a battery is worth it for their household.",
       "hierarchy": {
         "level": 2,
@@ -93,7 +93,7 @@
       "time_periods": [],
       "topic_ids": [],
       "geography_ids": [],
-      "content_fingerprint": "sha256:f0477ce6f0c3dcfdadc3b61e20027be8c64c244866989d0522858dea292c53e0",
+      "content_fingerprint": "sha256:f639489bbb9747fdbf8f72684f0654773d351c8ad413b8078fe31849a07b17ab",
       "reconciliation_fingerprint": "sha256:7633e8e77637289c055d5fc5ee0a9ab6036a5f0d9f7fc531a68848d175d6c2b7",
       "updated_at": "2026-12-25T04:23:06Z",
       "aliases": [
@@ -160,7 +160,7 @@
       "id": "page:flats-renters-and-leaseholders",
       "logical_id": "page:flats-renters-and-leaseholders",
       "identity_source": "explicit_page_id",
-      "canonical_url": "https://branchoria-sites.github.io/website-20261225_045531-solar-battery-uk-2/solar-panels-and-batteries-for-flats/",
+      "canonical_url": "https://branchoria-sites.github.io/website-20261225_045531-solar-battery-uk-2/solar-and-batteries-for-flats-renters/",
       "title": "Flats, renters and leaseholders",
       "summary": "An explainer page for UK flat owners, renters and leaseholders that explains permissions, planning rules, safety and realistic alternatives such as community solar and shared rooftop schemes. It includes a pros and cons block, a who-for block and a page-level decision summary.",
       "hierarchy": {
@@ -188,7 +188,7 @@
       "logical_id": "page:glossary",
       "identity_source": "explicit_page_id",
       "canonical_url": "https://branchoria-sites.github.io/website-20261225_045531-solar-battery-uk-2/solar-and-home-battery-glossary-key/",
-      "title": "Solar and home battery glossary: key terms, units and standards",
+      "title": "Solar and home battery glossary: key terms and units",
       "summary": "A glossary page for UK homeowners that defines the key solar and home battery terms, units, standards and certifications in plain English.",
       "hierarchy": {
         "level": 2,
@@ -204,7 +204,7 @@
       "time_periods": [],
       "topic_ids": [],
       "geography_ids": [],
-      "content_fingerprint": "sha256:f513237cc0a66f546c015f9f1e338d6f09b4385b795507f646d1777c5decd1e3",
+      "content_fingerprint": "sha256:60b7212cbc1d144b2d5e8f423df66bee4e0e237bcec399aff64b52261489afdd",
       "reconciliation_fingerprint": "sha256:5132d54c736fc41473ad2884afbf897562dd52c92dce2e817b7079a4ed2cc741",
       "updated_at": "2026-12-25T04:22:54Z",
       "aliases": [
@@ -270,9 +270,9 @@
       "id": "captain-20261225-solar-uk-2026:page:54aaf412cbd3dba422eed470",
       "logical_id": "solar-panels-and-home-batteries-fo-ab6768:index",
       "identity_source": "generated_parent_logical_id",
-      "canonical_url": "https://branchoria-sites.github.io/website-20261225_045531-solar-battery-uk-2/solar-panels-and-home-batteries/contents/",
+      "canonical_url": "https://branchoria-sites.github.io/website-20261225_045531-solar-battery-uk-2/solar-panels-and-home-batteries-for-a-typical-uk-h/contents/",
       "title": "All Topics",
-      "summary": "Guide to sub-topic pages of Solar Panels And Home Batteries, covering Battery lifespan and safety, Solar panel and home battery costs, payback and savings in the UK... and EV owners and smart tariffs and more.",
+      "summary": "Guide to sub-topic pages of solar panels and home batteries for a typical UK h, covering Battery lifespan and safety, Solar and battery costs, payback and savings in 2026 and EV owners and smart tariffs and more.",
       "hierarchy": {
         "level": 2,
         "parent_id": "captain-20261225-solar-uk-2026:page:2e54bdd830fc8d7205cbe714"
@@ -284,9 +284,9 @@
       "time_periods": [],
       "topic_ids": [],
       "geography_ids": [],
-      "content_fingerprint": "sha256:093c335e6f1e8156be2556150b108e27616190715be540720d0bb445dcbaf255",
+      "content_fingerprint": "sha256:61b21ab67df41969ab96b27a008921436c5db66a35b42e97bd70776445389670",
       "reconciliation_fingerprint": "sha256:d3cb3f8212f41a6402e9017bf96f1247e063268fd5a4f1f7bc3a6c79a33d064e",
-      "updated_at": "2026-12-25T11:58:46Z",
+      "updated_at": "2026-12-25T14:50:36Z",
       "aliases": [
         "https://branchoria-sites.github.io/website-20261225_045531-solar-battery-uk-2/solar-panels-and-home-batteries/contents/"
       ]
@@ -324,7 +324,7 @@
       "logical_id": "page:solar-vs-battery-vs-both",
       "identity_source": "explicit_page_id",
       "canonical_url": "https://branchoria-sites.github.io/website-20261225_045531-solar-battery-uk-2/solar-only-vs-solar-plus-battery-vs/",
-      "title": "Solar only vs solar plus battery vs battery only: which is right for your home?",
+      "title": "Solar only vs solar plus battery vs battery only",
       "summary": "A comparison page for UK homeowners that compares solar only, solar plus battery, battery only and no solar on upfront cost, running cost, self-consumption, payback and suitability for flats, low or high daytime use and EV owners. It includes a comparison table, a pros and cons block, a who-for block and a page-level decision summary.",
       "hierarchy": {
         "level": 2,
@@ -340,7 +340,7 @@
       "time_periods": [],
       "topic_ids": [],
       "geography_ids": [],
-      "content_fingerprint": "sha256:bdbf1907086d7a36241e7d2fe58de8e72661886008b4432a55a6a73877a3030f",
+      "content_fingerprint": "sha256:6d1431701d8466a95cc7feda9fce8f7cc95f32f2f6ff30d65f9a3a43235dfed6",
       "reconciliation_fingerprint": "sha256:c5f9bced6b4664f2653ce56535a5b564a529b26fb67f3318b58aa4df9dec2195",
       "updated_at": "2026-12-25T04:23:21Z",
       "aliases": [
@@ -379,8 +379,8 @@
       "id": "page:the-big-picture-how-solar-panels-and-home-batteries-for-a-typica",
       "logical_id": "page:the-big-picture-how-solar-panels-and-home-batteries-for-a-typica",
       "identity_source": "explicit_page_id",
-      "canonical_url": "https://branchoria-sites.github.io/website-20261225_045531-solar-battery-uk-2/the-big-picture-how-solar-panels/",
-      "title": "The big picture: how solar panels and home batteries for a typical UK home in 2026 fits together",
+      "canonical_url": "https://branchoria-sites.github.io/website-20261225_045531-solar-battery-uk-2/the-big-picture-how-solar-and-batteries/",
+      "title": "The big picture: how solar and batteries fit together",
       "summary": "A section overview page for UK homeowners and households in a typical home (flats, terraced, semi-detached and detached houses) considering solar panels and/or a home battery in 2026 that answers 'The big picture: how solar panels and home batteries for a typical UK home in 2026 fits together' as part of a guide to solar panels and home batteries for a...",
       "hierarchy": {
         "level": 2,
@@ -396,7 +396,7 @@
       "time_periods": [],
       "topic_ids": [],
       "geography_ids": [],
-      "content_fingerprint": "sha256:af0c3380917749b676106487c8cc228334fc056f2b1cefb32605b13862bcc3ae",
+      "content_fingerprint": "sha256:86f1094e4d40af741e66826853809bf4752670f55d1397bac92969cc4624946f",
       "reconciliation_fingerprint": "sha256:e4f7f9dd0381d3417d49fd091161098716a5a26e5e0965ce9abca22cc64a324b",
       "updated_at": "2026-12-25T04:23:53Z",
       "aliases": [

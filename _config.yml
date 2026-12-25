@@ -16,8 +16,8 @@ site_visual_identity_confidence: 'high'
 layout_archetype: 'magazine'
 visual_palette: 'heritage-amber'
 visual_motif: 'horizon'
-font_heading: 'Plus Jakarta Sans'
-font_body: 'Lora'
+font_heading: 'Manrope'
+font_body: 'Merriweather'
 appearance_menu_enabled: true
 appearance_menu_default_open: false
 appearance_toast_ms: 5000
@@ -47,7 +47,7 @@ homepage_copy_policy: 'polished'
 home_layout_mode: 'vertical'
 auto_home_layout_mode: 'catalog'
 hierarchy_viz_mode: 'cluster-diagram'
-ui_bundle_version: 'build-1798200058'
+ui_bundle_version: 'build-1798210340'
 google_site_verification: ''
 phoenix_network_hub_url: ''
 phoenix_network_hub_label: ''
@@ -350,12 +350,12 @@ ui_strings:
   not_found_description: The page you were looking for does not exist or may have moved.
   not_found_home: Go to the homepage
   not_found_contents: Browse the full site index
-  home_stat_shape: Topics
-  home_stat_pages: Pages
-  home_stat_depth: Guides
-  home_stat_widest_layer: Sections
+  home_stat_shape: Coverage
+  home_stat_pages: Length
+  home_stat_depth: Reading guides
+  home_stat_widest_layer: Structure
   home_stat_main_branches: Main branches
-  home_stat_major_sections: Major sections
+  home_stat_major_sections: Structure
   topics_label: topics
   guides_label: guides
   levels_label: levels

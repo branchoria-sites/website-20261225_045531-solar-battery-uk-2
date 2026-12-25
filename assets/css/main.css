@@ -2777,7 +2777,10 @@ body.page-article .page-tools,
 .article-branch-section a {
   color: var(--text);
   text-decoration: none;
-  display: block;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 24px;
   padding: 0.12rem 0;
 }
 
@@ -7928,8 +7931,8 @@ body.profile-editorial .topic-card-grid-featured,
 
 /* Visual DNA overrides (deterministic per site) */
 :root {
-  --font-heading-stack: "Plus Jakarta Sans", "Plus Jakarta Sans Fallback", "Avenir Next", "Segoe UI", sans-serif;
-  --font-body-stack: "Lora", "Lora Fallback", Georgia, serif;
+  --font-heading-stack: "Manrope", "Manrope Fallback", "Avenir Next", "Segoe UI", sans-serif;
+  --font-body-stack: "Merriweather", "Merriweather Fallback", Georgia, serif;
   --brand: #8a4f08;
   --brand-dark: #6a3c08;
   --accent: #9f3f32;

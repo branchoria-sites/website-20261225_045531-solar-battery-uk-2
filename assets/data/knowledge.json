@@ -5,7 +5,7 @@
  "pages": [
   {
    "url": "/solar-panels-and-home-batteries/",
-   "title": "Solar Panels and Home Batteries for a Typical UK Home in 2026",
+   "title": "Solar Panels and Home Batteries for UK Homes in 2026",
    "description": "For most typical UK homes in 2026, the sensible order is solar first, battery second.",
    "word_count": 1842,
    "section_count": 12,
@@ -70,10 +70,10 @@
    }
   },
   {
-   "url": "/home-battery-lifespan-degradation-safety/",
-   "title": "Home battery lifespan, degradation, safety and maintenance in 2026",
+   "url": "/home-battery-lifespan-degradation/",
+   "title": "Home battery lifespan, degradation and safety in 2026",
    "description": "An explainer page for UK homeowners that explains how long home batteries last, how LFP and NMC chemistries compare, and the safety, insurance, maintenance...",
-   "word_count": 1838,
+   "word_count": 1842,
    "section_count": 8,
    "sections": [
     {
@@ -112,15 +112,15 @@
    "citation_count": 28,
    "unique_sources": 21,
    "modality_counts": {
-    "statement": 66,
+    "statement": 67,
     "inference": 8,
     "reported_fact": 8,
     "disputed": 1
    }
   },
   {
-   "url": "/solar-panel-and-home-battery-costs/",
-   "title": "Solar panel and home battery costs, payback and savings in the UK in 2026",
+   "url": "/solar-and-battery-costs-payback/",
+   "title": "Solar and battery costs, payback and savings in 2026",
    "description": "An explainer page for UK homeowners that answers what solar panels and a home battery cost to buy, run and pay back in 2026, with real 2026 figures, a...",
    "word_count": 2031,
    "section_count": 8,
@@ -131,7 +131,7 @@
     },
     {
      "level": 2,
-     "text": "The short answer: what solar and batteries cost in 2026"
+     "text": "The short answer: what [solar and batteries]({{ 'solar-and-batteries-for-flats-renters/' | relative_url }}) cost in 2026"
     },
     {
      "level": 2,
@@ -169,9 +169,9 @@
   },
   {
    "url": "/ev-owners-and-smart-tariffs/",
-   "title": "EV owners, time of use tariffs and home batteries: is solar worth it in 2026?",
+   "title": "EV owners, time of use tariffs and home batteries",
    "description": "An explainer page for UK EV owners that explains how much electricity home charging uses, how time-of-use tariffs work in 2026, and whether solar and a...",
-   "word_count": 1598,
+   "word_count": 1588,
    "section_count": 9,
    "sections": [
     {
@@ -214,14 +214,14 @@
    "citation_count": 19,
    "unique_sources": 7,
    "modality_counts": {
-    "statement": 69,
+    "statement": 68,
     "inference": 7,
     "reported_fact": 2
    }
   },
   {
    "url": "/faq-and-myths/",
-   "title": "Solar panels and home batteries: common questions and myths",
+   "title": "Solar panels and home batteries: questions and myths",
    "description": "An FAQ page for UK homeowners that answers the most common questions and corrects myths about solar panels, home batteries, costs, grants and payback...",
    "word_count": 1293,
    "section_count": 6,
@@ -260,10 +260,10 @@
    }
   },
   {
-   "url": "/solar-panels-and-batteries-for-flats/",
-   "title": "Solar panels and batteries for flats, renters and leaseholders in the UK",
+   "url": "/solar-and-batteries-for-flats-renters/",
+   "title": "Solar and batteries for flats, renters, leaseholders",
    "description": "An explainer page for UK flat owners, renters and leaseholders that explains permissions, planning rules, safety and realistic alternatives such as community...",
-   "word_count": 1629,
+   "word_count": 1628,
    "section_count": 9,
    "sections": [
     {
@@ -314,9 +314,9 @@
   },
   {
    "url": "/solar-and-home-battery-glossary-key/",
-   "title": "Solar and home battery glossary: key terms, units and standards",
+   "title": "Solar and home battery glossary: key terms and units",
    "description": "A glossary page for UK homeowners that defines the key solar and home battery terms, units, standards and certifications in plain English.",
-   "word_count": 1151,
+   "word_count": 1155,
    "section_count": 6,
    "sections": [
     {
@@ -354,9 +354,9 @@
   },
   {
    "url": "/grants-vat-relief-and-export-payments/",
-   "title": "Grants, VAT relief and export payments for solar and batteries in the UK in 2026",
+   "title": "Grants, VAT relief and export payments for solar 2026",
    "description": "An explainer page for UK homeowners that explains the 2026 VAT relief on solar panels and home batteries, grants and loans across the UK nations, and Smart...",
-   "word_count": 1476,
+   "word_count": 1467,
    "section_count": 8,
    "sections": [
     {
@@ -404,7 +404,7 @@
    "url": "/how-solar-panels-and-home-batteries-work/",
    "title": "How solar panels and home batteries work in a UK home",
    "description": "An explainer page for UK homeowners that explains how rooftop solar PV, inverters and home batteries work together in a typical UK home, how much a 4 kWp...",
-   "word_count": 1428,
+   "word_count": 1433,
    "section_count": 8,
    "sections": [
     {
@@ -443,16 +443,16 @@
    "citation_count": 27,
    "unique_sources": 14,
    "modality_counts": {
-    "statement": 59,
+    "statement": 60,
     "inference": 5,
     "reported_fact": 1
    }
   },
   {
    "url": "/choosing-an-installer/",
-   "title": "Choosing a solar installer: MCS certification, warranties and avoiding scams",
+   "title": "Choosing a solar installer: MCS, warranties and scams",
    "description": "An explainer page for UK homeowners that explains MCS certification and other installer schemes, what a good quote and survey include, warranties...",
-   "word_count": 1639,
+   "word_count": 1644,
    "section_count": 9,
    "sections": [
     {
@@ -502,9 +502,9 @@
   },
   {
    "url": "/solar-only-vs-solar-plus-battery-vs/",
-   "title": "Solar only vs solar plus battery vs battery only: which is right for your home?",
+   "title": "Solar only vs solar plus battery vs battery only",
    "description": "A comparison page for UK homeowners that compares solar only, solar plus battery, battery only and no solar on upfront cost, running cost, self-consumption,...",
-   "word_count": 1200,
+   "word_count": 1190,
    "section_count": 8,
    "sections": [
     {
@@ -553,7 +553,7 @@
    "url": "/sources-and-verification/",
    "title": "Sources, official data and how to verify claims",
    "description": "A sources page for UK homeowners that lists the official datasets, regulations, reports and independent sources behind this guide, including GOV.UK, Ofgem,...",
-   "word_count": 1028,
+   "word_count": 1026,
    "section_count": 6,
    "sections": [
     {
@@ -590,10 +590,10 @@
    }
   },
   {
-   "url": "/the-big-picture-how-solar-panels/",
-   "title": "The big picture: how solar panels and home batteries for a typical UK home in 2026 fits together",
+   "url": "/the-big-picture-how-solar-and-batteries/",
+   "title": "The big picture: how solar and batteries fit together",
    "description": "A section overview page for UK homeowners and households in a typical home (flats, terraced, semi-detached and detached houses) considering solar panels...",
-   "word_count": 1261,
+   "word_count": 1252,
    "section_count": 6,
    "sections": [
     {
@@ -624,16 +624,16 @@
    "citation_count": 15,
    "unique_sources": 8,
    "modality_counts": {
-    "statement": 48,
+    "statement": 47,
     "inference": 4,
     "reported_fact": 3
    }
   },
   {
    "url": "/which-solar-and-battery-setup-suits/",
-   "title": "Which solar and battery setup suits your household? Recommendations by home type and usage",
+   "title": "Which solar and battery setup suits your household?",
    "description": "A decision guide for UK homeowners that gives a clear recommendation by household type (flat or leaseholder, house with low daytime use, house with high...",
-   "word_count": 1290,
+   "word_count": 1295,
    "section_count": 8,
    "sections": [
     {
@@ -1571,7 +1571,7 @@
    ]
   },
   {
-   "page": "/home-battery-lifespan-degradation-safety/",
+   "page": "/home-battery-lifespan-degradation/",
    "text": "Degradation is not a straight line \u2014 research on lithium-ion cells shows the rate and mechanism can change abruptly at change-points, so a battery that performs well for three years can decline faster afterwards .",
    "modality": "statement",
    "markers": [
@@ -1587,7 +1587,7 @@
    ]
   },
   {
-   "page": "/home-battery-lifespan-degradation-safety/",
+   "page": "/home-battery-lifespan-degradation/",
    "text": "Cycling depth and charging method affect how fast the cells age: laboratory work comparing constant-current and tapered-current charging found that the better strategy depends on the degradation characteristics of the cell, and that piecewise charging can reduce degradation rates .",
    "modality": "reported_fact",
    "markers": [
@@ -1603,7 +1603,7 @@
    ]
   },
   {
-   "page": "/home-battery-lifespan-degradation-safety/",
+   "page": "/home-battery-lifespan-degradation/",
    "text": "Temperature and thermal behaviour affect it too, with degradation, gas evolution and heat generation interacting in non-linear ways as batteries are pushed to higher energy density and faster charging .",
    "modality": "statement",
    "markers": [
@@ -1619,7 +1619,7 @@
    ]
   },
   {
-   "page": "/home-battery-lifespan-degradation-safety/",
+   "page": "/home-battery-lifespan-degradation/",
    "text": "The path there can include change-points where the degradation rate or mechanism shifts abruptly \u2014 for example because of material ageing or external conditions .",
    "modality": "statement",
    "markers": [
@@ -1635,7 +1635,7 @@
    ]
   },
   {
-   "page": "/home-battery-lifespan-degradation-safety/",
+   "page": "/home-battery-lifespan-degradation/",
    "text": "It found a median 85% capacity retained in 8\u20139-year-old vehicles, a median state of health of 93.53% at 4\u20135 years, and an average of 95.15% across the whole test fleet .",
    "modality": "reported_fact",
    "markers": [
@@ -1651,7 +1651,7 @@
    ]
   },
   {
-   "page": "/home-battery-lifespan-degradation-safety/",
+   "page": "/home-battery-lifespan-degradation/",
    "text": "The study found the vast majority comfortably outperform that, with a very small proportion falling outside the warranty parameters .",
    "modality": "reported_fact",
    "markers": [
@@ -1667,7 +1667,7 @@
    ]
   },
   {
-   "page": "/home-battery-lifespan-degradation-safety/",
+   "page": "/home-battery-lifespan-degradation/",
    "text": "A synthesis of 122 studies on PV-coupled storage found that reported payback periods range from a few years to beyond the asset's service life, with levelised storage costs of roughly US$170\u2013350 per megawatt-hour .",
    "modality": "inference",
    "markers": [
@@ -1683,7 +1683,7 @@
    ]
   },
   {
-   "page": "/home-battery-lifespan-degradation-safety/",
+   "page": "/home-battery-lifespan-degradation/",
    "text": "LFP is described as heavier but cheaper and more sustainable .",
    "modality": "statement",
    "markers": [
@@ -1699,7 +1699,7 @@
    ]
   },
   {
-   "page": "/home-battery-lifespan-degradation-safety/",
+   "page": "/home-battery-lifespan-degradation/",
    "text": "They currently require pressure of tens of megapascals for stable operation, which creates performance problems and means they are not yet a mainstream home-battery choice .",
    "modality": "statement",
    "markers": [
@@ -1715,7 +1715,7 @@
    ]
   },
   {
-   "page": "/home-battery-lifespan-degradation-safety/",
+   "page": "/home-battery-lifespan-degradation/",
    "text": "Under high-power or long-life operation these processes can trigger electro-thermal self-acceleration and create latent safety risks .",
    "modality": "statement",
    "markers": [
@@ -1731,7 +1731,7 @@
    ]
   },
   {
-   "page": "/home-battery-lifespan-degradation-safety/",
+   "page": "/home-battery-lifespan-degradation/",
    "text": "In the UK, PAS 63100:2024 sets out the fire-protection specification for battery energy storage systems in dwellings, and BS 7671 (the IET Wiring Regulations) governs the electrical installation .",
    "modality": "statement",
    "markers": [
@@ -1761,7 +1761,7 @@
    ]
   },
   {
-   "page": "/home-battery-lifespan-degradation-safety/",
+   "page": "/home-battery-lifespan-degradation/",
    "text": "First, use an MCS-certified installer for a solar-plus-battery installation: certification is the standard route to the certificate your electricity supplier needs for export payment registration , and it also gives you a route of redress if the work is substandard.",
    "modality": "reported_fact",
    "markers": [
@@ -1784,7 +1784,7 @@
    ]
   },
   {
-   "page": "/home-battery-lifespan-degradation-safety/",
+   "page": "/home-battery-lifespan-degradation/",
    "text": "General electrical safety advice is published by Electrical Safety First, and fire and rescue services coordinate guidance on battery and energy storage safety through the National Fire Chiefs Council .",
    "modality": "reported_fact",
    "markers": [
@@ -1807,7 +1807,7 @@
    ]
   },
   {
-   "page": "/home-battery-lifespan-degradation-safety/",
+   "page": "/home-battery-lifespan-degradation/",
    "text": "Storage systems are generally built to deliver their rated power for a period of hours rather than indefinitely .",
    "modality": "statement",
    "markers": [
@@ -1823,7 +1823,7 @@
    ]
   },
   {
-   "page": "/home-battery-lifespan-degradation-safety/",
+   "page": "/home-battery-lifespan-degradation/",
    "text": "Where the system exports, remember that charging a battery reduces export income while increasing self-consumption, so the two effects should be modelled together .",
    "modality": "statement",
    "markers": [
@@ -1839,7 +1839,7 @@
    ]
   },
   {
-   "page": "/home-battery-lifespan-degradation-safety/",
+   "page": "/home-battery-lifespan-degradation/",
    "text": "Batteries are subject to separate UK waste rules with producer and distributor obligations, and the current guidance on treating and disposing of waste batteries should be checked before removal .",
    "modality": "statement",
    "markers": [
@@ -1855,7 +1855,7 @@
    ]
   },
   {
-   "page": "/home-battery-lifespan-degradation-safety/",
+   "page": "/home-battery-lifespan-degradation/",
    "text": "The EV market's typical 70% over eight years or 100,000 miles is a useful benchmark for how such guarantees are framed .",
    "modality": "statement",
    "markers": [
@@ -1871,7 +1871,7 @@
    ]
   },
   {
-   "page": "/home-battery-lifespan-degradation-safety/",
+   "page": "/home-battery-lifespan-degradation/",
    "text": "Manufacturer datasheets show how much the terms vary: GivEnergy's Giv-Bat 9.5 Gen 3 datasheet quotes a 12-year warranty covering unlimited cycles, while Tesla's Powerwall 3 datasheet quotes a 10-year warranty .",
    "modality": "statement",
    "markers": [
@@ -1894,7 +1894,7 @@
    ]
   },
   {
-   "page": "/home-battery-lifespan-degradation-safety/",
+   "page": "/home-battery-lifespan-degradation/",
    "text": "A battery sold as \"solar storage\" may have terms written around solar cycling .",
    "modality": "statement",
    "markers": [
@@ -1910,7 +1910,7 @@
    ]
   },
   {
-   "page": "/home-battery-lifespan-degradation-safety/",
+   "page": "/home-battery-lifespan-degradation/",
    "text": "And if the battery is part of a solar-plus-battery purchase, confirm the installer's MCS certificate will list the battery, since certification underpins both export registration and the complaint route .",
    "modality": "statement",
    "markers": [
@@ -1933,7 +1933,7 @@
    ]
   },
   {
-   "page": "/home-battery-lifespan-degradation-safety/",
+   "page": "/home-battery-lifespan-degradation/",
    "text": "Those pages set out the UK average solar installation of around \u00a37,600 and the typical ten-year break-even .",
    "modality": "statement",
    "markers": [
@@ -1956,7 +1956,7 @@
    ]
   },
   {
-   "page": "/solar-panel-and-home-battery-costs/",
+   "page": "/solar-and-battery-costs-payback/",
    "text": "In 2026, a typical UK solar-only installation costs around \u00a37,600, with a common quoted range of \u00a35,000 to \u00a310,000 and typical payback around ten years .",
    "modality": "statement",
    "markers": [
@@ -1986,7 +1986,7 @@
    ]
   },
   {
-   "page": "/solar-panel-and-home-battery-costs/",
+   "page": "/solar-and-battery-costs-payback/",
    "text": "A home battery adds cost and has a much less predictable payback: a 2026 review of PV-coupled storage found reported paybacks ranging from a few years to beyond the asset\u2019s service life .",
    "modality": "reported_fact",
    "markers": [
@@ -2002,7 +2002,7 @@
    ]
   },
   {
-   "page": "/solar-panel-and-home-battery-costs/",
+   "page": "/solar-and-battery-costs-payback/",
    "text": "The best single UK figure for a domestic solar installation is the Energy Saving Trust average of around \u00a37,600 .",
    "modality": "statement",
    "markers": [
@@ -2018,7 +2018,7 @@
    ]
   },
   {
-   "page": "/solar-panel-and-home-battery-costs/",
+   "page": "/solar-and-battery-costs-payback/",
    "text": "MoneySavingExpert uses the same average and notes that hefty upfront costs mean it could take about ten years to break even .",
    "modality": "inference",
    "markers": [
@@ -2034,7 +2034,7 @@
    ]
   },
   {
-   "page": "/solar-panel-and-home-battery-costs/",
+   "page": "/solar-and-battery-costs-payback/",
    "text": "Guardian reporting in 2026 puts installations at about \u00a35,000 to \u00a310,000 and warns that commercial loans at high interest rates can wipe out most of the bill savings in the first decade .",
    "modality": "inference",
    "markers": [
@@ -2050,7 +2050,7 @@
    ]
   },
   {
-   "page": "/solar-panel-and-home-battery-costs/",
+   "page": "/solar-and-battery-costs-payback/",
    "text": "A system quoted at \u00a38,000 and another at \u00a311,000 may differ in array size, inverter, scaffolding, installation profile and warranty position rather than simply in installer margin .",
    "modality": "statement",
    "markers": [
@@ -2066,7 +2066,7 @@
    ]
   },
   {
-   "page": "/solar-panel-and-home-battery-costs/",
+   "page": "/solar-and-battery-costs-payback/",
    "text": "System size is the dominant variable, but roof access, shading, electrical work and battery integration also move the price .",
    "modality": "statement",
    "markers": [
@@ -2082,7 +2082,7 @@
    ]
   },
   {
-   "page": "/solar-panel-and-home-battery-costs/",
+   "page": "/solar-and-battery-costs-payback/",
    "text": "There is no single UK median battery price in the supplied sources, and the economics are highly scenario-dependent .",
    "modality": "statement",
    "markers": [
@@ -2098,7 +2098,7 @@
    ]
   },
   {
-   "page": "/solar-panel-and-home-battery-costs/",
+   "page": "/solar-and-battery-costs-payback/",
    "text": "A full system with a 10 kWh battery, changeover box, smart inverter and EV charger was about \u00a314,000 .",
    "modality": "inference",
    "markers": [
@@ -2114,7 +2114,7 @@
    ]
   },
   {
-   "page": "/solar-panel-and-home-battery-costs/",
+   "page": "/solar-and-battery-costs-payback/",
    "text": "In 2026 a \u00a3499 plug-in solar kit was reported, following approval for compliant plug-in systems in August 2026 .",
    "modality": "reported_fact",
    "markers": [
@@ -2130,7 +2130,7 @@
    ]
   },
   {
-   "page": "/solar-panel-and-home-battery-costs/",
+   "page": "/solar-and-battery-costs-payback/",
    "text": "Regulatory changes in Great Britain from 27 August 2026 allow compliant plug-in solar, but plug-in solar and home battery storage are subject to different installation requirements .",
    "modality": "statement",
    "markers": [
@@ -2146,7 +2146,7 @@
    ]
   },
   {
-   "page": "/solar-panel-and-home-battery-costs/",
+   "page": "/solar-and-battery-costs-payback/",
    "text": "What it does provide is a central average of about \u00a37,600 for a home system , a reported 2026 range of \u00a35,000 to \u00a310,000 , and an explanation that system size is the dominant cost driver .",
    "modality": "inference",
    "markers": [
@@ -2176,7 +2176,7 @@
    ]
   },
   {
-   "page": "/solar-panel-and-home-battery-costs/",
+   "page": "/solar-and-battery-costs-payback/",
    "text": "For scale, GivEnergy's Giv-Bat 9.5 Gen 3 datasheet describes a 9.5 kWh home battery, Tesla's Powerwall 3 datasheet a 13.5 kWh unit, and JA Solar's JAM54D41 datasheet a 440W panel \u2014 about nine panels for a 4 kWp array .",
    "modality": "inference",
    "markers": [
@@ -2206,7 +2206,7 @@
    ]
   },
   {
-   "page": "/solar-panel-and-home-battery-costs/",
+   "page": "/solar-and-battery-costs-payback/",
    "text": "The 2023 Guardian case of 14 panels on an east-west roof with two 8.2 kWh batteries cost \u00a39,500 and was expected to save about \u00a31,600 a year .",
    "modality": "inference",
    "markers": [
@@ -2222,7 +2222,7 @@
    ]
   },
   {
-   "page": "/solar-panel-and-home-battery-costs/",
+   "page": "/solar-and-battery-costs-payback/",
    "text": "Solar savings come from two places: avoiding electricity imports when the household uses solar output in real time, and receiving export income for surplus electricity sent to the grid .",
    "modality": "statement",
    "markers": [
@@ -2238,7 +2238,7 @@
    ]
   },
   {
-   "page": "/solar-panel-and-home-battery-costs/",
+   "page": "/solar-and-battery-costs-payback/",
    "text": "A battery adds a third route by storing surplus or cheap off-peak electricity for later use .",
    "modality": "statement",
    "markers": [
@@ -2254,7 +2254,7 @@
    ]
   },
   {
-   "page": "/solar-panel-and-home-battery-costs/",
+   "page": "/solar-and-battery-costs-payback/",
    "text": "At \u00a37,600 and a \u00a3760 annual net benefit, payback is ten years, which is consistent with MoneySavingExpert\u2019s typical solar-only figure .",
    "modality": "inference",
    "markers": [
@@ -2270,7 +2270,7 @@
    ]
   },
   {
-   "page": "/solar-panel-and-home-battery-costs/",
+   "page": "/solar-and-battery-costs-payback/",
    "text": "It reported payback periods from a few years to beyond the asset's service life and a levelised cost of storage of roughly US$170\u2013350 per megawatt-hour .",
    "modality": "inference",
    "markers": [
@@ -2286,7 +2286,7 @@
    ]
   },
   {
-   "page": "/solar-panel-and-home-battery-costs/",
+   "page": "/solar-and-battery-costs-payback/",
    "text": "A full system with 10 kWh battery, smart inverter and EV charger was about \u00a314,000 .",
    "modality": "inference",
    "markers": [
@@ -2302,7 +2302,7 @@
    ]
   },
   {
-   "page": "/solar-panel-and-home-battery-costs/",
+   "page": "/solar-and-battery-costs-payback/",
    "text": "A solar-only system with \u00a3500\u2013\u00a3760 of annual bill savings would reduce its net ten-year cost by \u00a35,000\u2013\u00a37,600, which is why the solar-only payback can be around ten years .",
    "modality": "statement",
    "markers": [
@@ -2325,7 +2325,7 @@
    ]
   },
   {
-   "page": "/solar-panel-and-home-battery-costs/",
+   "page": "/solar-and-battery-costs-payback/",
    "text": "The Guardian\u2019s 2026 report notes that high-interest loans can wipe out early savings .",
    "modality": "statement",
    "markers": [
@@ -2341,7 +2341,7 @@
    ]
   },
   {
-   "page": "/solar-panel-and-home-battery-costs/",
+   "page": "/solar-and-battery-costs-payback/",
    "text": "Surplus solar without a battery is exported and paid through the Smart Export Guarantee or a similar tariff .",
    "modality": "statement",
    "markers": [
@@ -2357,7 +2357,7 @@
    ]
   },
   {
-   "page": "/solar-panel-and-home-battery-costs/",
+   "page": "/solar-and-battery-costs-payback/",
    "text": "The 2026 review\u2019s wide payback range reflects these economic drivers, not just purchase price .",
    "modality": "statement",
    "markers": [
@@ -2373,7 +2373,7 @@
    ]
   },
   {
-   "page": "/solar-panel-and-home-battery-costs/",
+   "page": "/solar-and-battery-costs-payback/",
    "text": "System size is the dominant cost variable , and a south-facing roof without shading performs better than a shaded or east-west roof .",
    "modality": "statement",
    "markers": [
@@ -2396,7 +2396,7 @@
    ]
   },
   {
-   "page": "/solar-panel-and-home-battery-costs/",
+   "page": "/solar-and-battery-costs-payback/",
    "text": "The \u00a37,600 average is a useful anchor , and the \u00a35,000\u2013\u00a310,000 range reflects real installation variation .",
    "modality": "statement",
    "markers": [
@@ -2419,7 +2419,7 @@
    ]
   },
   {
-   "page": "/solar-panel-and-home-battery-costs/",
+   "page": "/solar-and-battery-costs-payback/",
    "text": "The battery figures are more uncertain: the 2026 review found paybacks from a few years to beyond asset life , and the supplied UK evidence does not include a single median battery price.",
    "modality": "reported_fact",
    "markers": [
@@ -3179,7 +3179,7 @@
    ]
   },
   {
-   "page": "/solar-panels-and-batteries-for-flats/",
+   "page": "/solar-and-batteries-for-flats-renters/",
    "text": "Since 27 August 2026 households across Great Britain can buy plug-in solar kits and connect them to an ordinary wall socket, capped at 800W, with retail prices starting around \u00a3499 .",
    "modality": "statement",
    "markers": [
@@ -3202,7 +3202,7 @@
    ]
   },
   {
-   "page": "/solar-panels-and-batteries-for-flats/",
+   "page": "/solar-and-batteries-for-flats-renters/",
    "text": "Government estimates put savings at up to \u00a3110 a year and suggest a kit can supply up to 20% of an average home's electricity while the sun shines .",
    "modality": "inference",
    "markers": [
@@ -3225,7 +3225,7 @@
    ]
   },
   {
-   "page": "/solar-panels-and-batteries-for-flats/",
+   "page": "/solar-and-batteries-for-flats-renters/",
    "text": "The first is plug-in solar: a small kit, one or two panels, a microinverter and a standard plug, mounted on a balcony, terrace, external wall or in a garden .",
    "modality": "statement",
    "markers": [
@@ -3248,7 +3248,7 @@
    ]
   },
   {
-   "page": "/solar-panels-and-batteries-for-flats/",
+   "page": "/solar-and-batteries-for-flats-renters/",
    "text": "The second is rooftop solar led by the landlord or freeholder, which might serve a whole block or a communal roof and requires consent, shared finance and settled metering .",
    "modality": "reported_fact",
    "markers": [
@@ -3264,7 +3264,7 @@
    ]
   },
   {
-   "page": "/solar-panels-and-batteries-for-flats/",
+   "page": "/solar-and-batteries-for-flats-renters/",
    "text": "For scale, a typical UK rooftop installation averages around \u00a37,600 with break-even around ten years .",
    "modality": "statement",
    "markers": [
@@ -3287,7 +3287,7 @@
    ]
   },
   {
-   "page": "/solar-panels-and-batteries-for-flats/",
+   "page": "/solar-and-batteries-for-flats-renters/",
    "text": "The Conversation's assessment of balcony solar notes that plug-in systems are designed to be used without specialised technicians or construction permits, and have been popular with renters in Europe for over a decade .",
    "modality": "statement",
    "markers": [
@@ -3303,7 +3303,7 @@
    ]
   },
   {
-   "page": "/solar-panels-and-batteries-for-flats/",
+   "page": "/solar-and-batteries-for-flats-renters/",
    "text": "Community batteries allow multiple homes to access stored electricity captured from rooftop solar, and the UK market for them is described as underdeveloped compared with countries such as Australia .",
    "modality": "statement",
    "markers": [
@@ -3319,7 +3319,7 @@
    ]
   },
   {
-   "page": "/solar-panels-and-batteries-for-flats/",
+   "page": "/solar-and-batteries-for-flats-renters/",
    "text": "The same coverage points to shared solar systems installed on homes in Cardiff as an example of what multi-household arrangements can look like .",
    "modality": "statement",
    "markers": [
@@ -3335,7 +3335,7 @@
    ]
   },
   {
-   "page": "/solar-panels-and-batteries-for-flats/",
+   "page": "/solar-and-batteries-for-flats-renters/",
    "text": "Regulations introduced in England on 27 August 2026 set out specific restrictions on where plug-in panels can be installed, including a ban on mounting them on wooden balconies .",
    "modality": "statement",
    "markers": [
@@ -3351,7 +3351,7 @@
    ]
   },
   {
-   "page": "/solar-panels-and-batteries-for-flats/",
+   "page": "/solar-and-batteries-for-flats-renters/",
    "text": "The legalisation applied across Great Britain \u2014 England, Scotland and Wales \u2014 with retailers selling into that market ; Northern Ireland is not covered by that change.",
    "modality": "statement",
    "markers": [
@@ -3367,7 +3367,7 @@
    ]
   },
   {
-   "page": "/solar-panels-and-batteries-for-flats/",
+   "page": "/solar-and-batteries-for-flats-renters/",
    "text": "Before the change, UK regulations meant such panels could not simply be plugged into the mains like a toaster, and a safety study was part of the route to approval .",
    "modality": "statement",
    "markers": [
@@ -3383,7 +3383,7 @@
    ]
   },
   {
-   "page": "/solar-panels-and-batteries-for-flats/",
+   "page": "/solar-and-batteries-for-flats-renters/",
    "text": "The framework that now applies requires compliant devices to meet the government's technical and safety requirements .",
    "modality": "reported_fact",
    "markers": [
@@ -3399,7 +3399,7 @@
    ]
   },
   {
-   "page": "/solar-panels-and-batteries-for-flats/",
+   "page": "/solar-and-batteries-for-flats-renters/",
    "text": "For general planning guidance, see the official planning pages .",
    "modality": "statement",
    "markers": [
@@ -3415,7 +3415,7 @@
    ]
   },
   {
-   "page": "/solar-panels-and-batteries-for-flats/",
+   "page": "/solar-and-batteries-for-flats-renters/",
    "text": "Currys became the first UK chain to sell plug-in solar panels in stores in December 2026, with kits at \u00a3499 for a single panel and \u00a3599 for a two-panel system, available across England, Scotland and Wales .",
    "modality": "statement",
    "markers": [
@@ -3431,7 +3431,7 @@
    ]
   },
   {
-   "page": "/solar-panels-and-batteries-for-flats/",
+   "page": "/solar-and-batteries-for-flats-renters/",
    "text": "Earlier in the year, retailers including Currys, B&Q and Asda were named as sellers following the legal change .",
    "modality": "statement",
    "markers": [
@@ -3447,7 +3447,7 @@
    ]
   },
   {
-   "page": "/solar-panels-and-batteries-for-flats/",
+   "page": "/solar-and-batteries-for-flats-renters/",
    "text": "Prices were expected to settle somewhere around \u00a3400 to \u00a3600 depending on size and model .",
    "modality": "statement",
    "markers": [
@@ -3463,7 +3463,7 @@
    ]
   },
   {
-   "page": "/solar-panels-and-batteries-for-flats/",
+   "page": "/solar-and-batteries-for-flats-renters/",
    "text": "A communal array on a large, unshaded roof can generate more than any individual flat could use, and shared battery storage could let several households draw on stored electricity later .",
    "modality": "statement",
    "markers": [
@@ -3479,7 +3479,7 @@
    ]
   },
   {
-   "page": "/solar-panels-and-batteries-for-flats/",
+   "page": "/solar-and-batteries-for-flats-renters/",
    "text": "They are worth raising at residents' meetings or with the managing agent, because government interest in removing the barriers is active .",
    "modality": "statement",
    "markers": [
@@ -3495,7 +3495,7 @@
    ]
   },
   {
-   "page": "/solar-panels-and-batteries-for-flats/",
+   "page": "/solar-and-batteries-for-flats-renters/",
    "text": "Grants are fragmented and usually targeted at homeowners or buildings rather than tenants, so check official sources rather than an installer's claim .",
    "modality": "statement",
    "markers": [
@@ -3511,7 +3511,7 @@
    ]
   },
   {
-   "page": "/solar-panels-and-batteries-for-flats/",
+   "page": "/solar-and-batteries-for-flats-renters/",
    "text": "In England, for example, wooden balcony mounting is prohibited .",
    "modality": "statement",
    "markers": [
@@ -3527,7 +3527,7 @@
    ]
   },
   {
-   "page": "/solar-panels-and-batteries-for-flats/",
+   "page": "/solar-and-batteries-for-flats-renters/",
    "text": "The Smart Export Guarantee requires MCS-certified installation and metered export, so a plug-in kit is typically not eligible .",
    "modality": "reported_fact",
    "markers": [
@@ -3550,7 +3550,7 @@
    ]
   },
   {
-   "page": "/solar-panels-and-batteries-for-flats/",
+   "page": "/solar-and-batteries-for-flats-renters/",
    "text": "Grants usually target homeowners or buildings, and a tenant should not allow a grant to be netted off a quote before it is awarded .",
    "modality": "statement",
    "markers": [
@@ -3566,7 +3566,7 @@
    ]
   },
   {
-   "page": "/solar-panels-and-batteries-for-flats/",
+   "page": "/solar-and-batteries-for-flats-renters/",
    "text": "Second, do not let a short tenancy be used to sell you a large system: the economics of a plug-in kit work because the cost is low, not because the savings are large .",
    "modality": "statement",
    "markers": [
@@ -5452,7 +5452,7 @@
    ]
   },
   {
-   "page": "/the-big-picture-how-solar-panels/",
+   "page": "/the-big-picture-how-solar-and-batteries/",
    "text": "The average UK home solar installation is around \u00a37,600 with typical break-even around ten years, before any battery is added .",
    "modality": "statement",
    "markers": [
@@ -5468,7 +5468,7 @@
    ]
   },
   {
-   "page": "/the-big-picture-how-solar-panels/",
+   "page": "/the-big-picture-how-solar-and-batteries/",
    "text": "A typical UK household system is commonly described in kilowatt peak, or kWp \u2014 four is a usual size \u2014 which is the combined rated output of the panels under test conditions .",
    "modality": "statement",
    "markers": [
@@ -5484,7 +5484,7 @@
    ]
   },
   {
-   "page": "/the-big-picture-how-solar-panels/",
+   "page": "/the-big-picture-how-solar-and-batteries/",
    "text": "Individual panels are around 350W and roughly two metres by one , or around 1.7m by 1m depending on the model , which is why roof area rather than ambition tends to set system size.",
    "modality": "inference",
    "markers": [
@@ -5507,7 +5507,7 @@
    ]
   },
   {
-   "page": "/the-big-picture-how-solar-panels/",
+   "page": "/the-big-picture-how-solar-and-batteries/",
    "text": "Without storage, generation the household cannot use at that moment is exported, and paid for under a Smart Export Guarantee tariff .",
    "modality": "statement",
    "markers": [
@@ -5523,7 +5523,7 @@
    ]
   },
   {
-   "page": "/the-big-picture-how-solar-panels/",
+   "page": "/the-big-picture-how-solar-and-batteries/",
    "text": "With storage, some of that surplus is held and used later, and the battery can also be charged from the mains during a cheaper off-peak period on a time-of-use tariff .",
    "modality": "statement",
    "markers": [
@@ -5539,7 +5539,7 @@
    ]
   },
   {
-   "page": "/the-big-picture-how-solar-panels/",
+   "page": "/the-big-picture-how-solar-and-batteries/",
    "text": "The average is around \u00a37,600, with payback typically around ten years .",
    "modality": "statement",
    "markers": [
@@ -5555,7 +5555,7 @@
    ]
   },
   {
-   "page": "/the-big-picture-how-solar-panels/",
+   "page": "/the-big-picture-how-solar-and-batteries/",
    "text": "But the spread is wide and mostly legitimate: a quote of \u00a38,000 and one of \u00a311,000 are usually describing slightly different systems, installation profiles and warranty positions rather than one installer being 37% greedier .",
    "modality": "statement",
    "markers": [
@@ -5571,7 +5571,7 @@
    ]
   },
   {
-   "page": "/the-big-picture-how-solar-panels/",
+   "page": "/the-big-picture-how-solar-and-batteries/",
    "text": "Understanding which variables move the number matters more than the headline figure .",
    "modality": "statement",
    "markers": [
@@ -5587,7 +5587,7 @@
    ]
   },
   {
-   "page": "/the-big-picture-how-solar-panels/",
+   "page": "/the-big-picture-how-solar-and-batteries/",
    "text": "Battery costs have been falling, and households are installing batteries as part of package deals with rooftop solar .",
    "modality": "statement",
    "markers": [
@@ -5603,7 +5603,7 @@
    ]
   },
   {
-   "page": "/the-big-picture-how-solar-panels/",
+   "page": "/the-big-picture-how-solar-and-batteries/",
    "text": "Even there, 26 GW of small-scale rooftop capacity produced about 4 GW of power on average between January and March 2026, equivalent to around 16% of demand, and the grid remained essential .",
    "modality": "inference",
    "markers": [
@@ -5619,7 +5619,7 @@
    ]
   },
   {
-   "page": "/the-big-picture-how-solar-panels/",
+   "page": "/the-big-picture-how-solar-and-batteries/",
    "text": "Two quotes with the same panel count and a similar battery size can differ in how the system is designed for your home, how realistic the savings estimate is, and what warranties actually cover .",
    "modality": "statement",
    "markers": [
@@ -5635,7 +5635,7 @@
    ]
   },
   {
-   "page": "/the-big-picture-how-solar-panels/",
+   "page": "/the-big-picture-how-solar-and-batteries/",
    "text": "A battery is charged from surplus solar or cheap off-peak mains electricity and discharged into a more expensive period; without that spread it has little to do .",
    "modality": "statement",
    "markers": [
@@ -5651,7 +5651,7 @@
    ]
   },
   {
-   "page": "/the-big-picture-how-solar-panels/",
+   "page": "/the-big-picture-how-solar-and-batteries/",
    "text": "Plug-in solar went on sale in the UK in August 2026, with Argos first and Amazon, Currys, B&Q and Screwfix expected to follow, at prices from roughly \u00a3400 to \u00a3500 depending on capacity .",
    "modality": "inference",
    "markers": [
@@ -5667,7 +5667,7 @@
    ]
   },
   {
-   "page": "/the-big-picture-how-solar-panels/",
+   "page": "/the-big-picture-how-solar-and-batteries/",
    "text": "Rooftop solar and home batteries can displace a significant share of household demand, but not all of it, and not at all hours; the grid remains part of the system .",
    "modality": "statement",
    "markers": [

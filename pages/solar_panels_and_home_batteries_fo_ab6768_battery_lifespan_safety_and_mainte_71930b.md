@@ -27,16 +27,16 @@ show_ads: true
 description: An explainer page for UK homeowners that explains how long home batteries last, how LFP and NMC chemistries compare, and the safety, insurance, maintenance...
 hero_summary: An explainer page for UK homeowners that explains how long home batteries last, how LFP and NMC chemistries compare, and the safety, insurance, maintenance and recycling considerations in 2026. It includes a battery chemistry comparison table and a page-level decision summary.
 layout: default
-permalink: /home-battery-lifespan-degradation-safety/
+permalink: /home-battery-lifespan-degradation/
 sidebar_expanded_urls:
 - /solar-panels-and-home-batteries/
 nav_short_title: Battery lifespan and safety
-title: Home battery lifespan, degradation, safety and maintenance in 2026
-title_full: Home battery lifespan, degradation, safety and maintenance in 2026 | UK Solar & Battery Guide 2026
+title: Home battery lifespan, degradation and safety in 2026
+title_full: Home battery lifespan, degradation and safety in 2026 | UK Solar & Battery Guide 2026
 display_title_short: Battery lifespan and safety
 display_title: Battery lifespan and safety
-heading_title: Home battery lifespan, degradation, safety and maintenance in 2026
-page_heading_title: Home battery lifespan, degradation, safety and maintenance in 2026
+heading_title: Home battery lifespan, degradation and safety in 2026
+page_heading_title: Home battery lifespan, degradation and safety in 2026
 infographic_count: 3
 site_visual_identity: heritage-amber
 site_visual_identity_confidence: high
@@ -341,12 +341,12 @@ ui_strings:
   not_found_description: The page you were looking for does not exist or may have moved.
   not_found_home: Go to the homepage
   not_found_contents: Browse the full site index
-  home_stat_shape: Topics
-  home_stat_pages: Pages
-  home_stat_depth: Guides
-  home_stat_widest_layer: Sections
+  home_stat_shape: Coverage
+  home_stat_pages: Length
+  home_stat_depth: Reading guides
+  home_stat_widest_layer: Structure
   home_stat_main_branches: Main branches
-  home_stat_major_sections: Major sections
+  home_stat_major_sections: Structure
   topics_label: topics
   guides_label: guides
   levels_label: levels
@@ -415,88 +415,88 @@ last_modified_at: '2026-12-25 04:23:50'
 parent_title: UK Solar & Battery Guide 2026
 parent_permalink: /solar-panels-and-home-batteries/
 parent_nav_short_title: UK Solar & Battery Guide 2026
-parent_heading_title: Solar Panels and Home Batteries for a Typical UK Home in 2026
+parent_heading_title: Solar Panels and Home Batteries for UK Homes in 2026
 ancestor_links:
 - basename: solar_panels_and_home_batteries_fo_ab6768
   title: UK Solar & Battery Guide 2026
   permalink: /solar-panels-and-home-batteries/
   short_title: UK Solar & Battery Guide 2026
-  heading_title: Solar Panels and Home Batteries for a Typical UK Home in 2026
+  heading_title: Solar Panels and Home Batteries for UK Homes in 2026
 breadcrumb_links:
 - basename: solar_panels_and_home_batteries_fo_ab6768
   title: UK Solar & Battery Guide 2026
   permalink: /solar-panels-and-home-batteries/
   short_title: UK Solar & Battery Guide 2026
-  heading_title: Solar Panels and Home Batteries for a Typical UK Home in 2026
+  heading_title: Solar Panels and Home Batteries for UK Homes in 2026
 sibling_links:
 - basename: solar_panels_and_home_batteries_fo_ab6768_installers_mcs_and_scams_a9ca4f
-  title: Choosing an installer | Solar Panels and Home Batteries for a Typical UK Home in 2026
+  title: Choosing an installer | Solar Panels and Home Batteries for UK Homes in 2026
   permalink: /choosing-an-installer/
   short_title: Choosing an installer
-  heading_title: 'Choosing a solar installer: MCS certification, warranties and avoiding scams'
+  heading_title: 'Choosing a solar installer: MCS, warranties and scams'
 - basename: solar_panels_and_home_batteries_fo_ab6768_ev_owners_and_time_of_use_tariffs_4838dd
-  title: EV owners and smart tariffs | Solar Panels and Home Batteries for a Typical UK Home in 2026
+  title: EV owners and smart tariffs | Solar Panels and Home Batteries for UK Homes in 2026
   permalink: /ev-owners-and-smart-tariffs/
   short_title: EV owners and smart tariffs
-  heading_title: 'EV owners, time of use tariffs and home batteries: is solar worth it in 2026?'
+  heading_title: EV owners, time of use tariffs and home batteries
 - basename: solar_panels_and_home_batteries_fo_ab6768_faq_e75bc0
-  title: FAQ and myths | Solar Panels and Home Batteries for a Typical UK Home in 2026
+  title: FAQ and myths | Solar Panels and Home Batteries for UK Homes in 2026
   permalink: /faq-and-myths/
   short_title: FAQ and myths
-  heading_title: 'Solar panels and home batteries: common questions and myths'
+  heading_title: 'Solar panels and home batteries: questions and myths'
 - basename: solar_panels_and_home_batteries_fo_ab6768_flats_renters_and_leaseholders_99c8e7
-  title: Flats, renters and leaseholders | Solar Panels and Home Batteries for a Typical UK Home in 2026
-  permalink: /solar-panels-and-batteries-for-flats/
+  title: Flats, renters and leaseholders | Solar Panels and Home Batteries for UK Homes in 2026
+  permalink: /solar-and-batteries-for-flats-renters/
   short_title: Flats, renters and leaseholders
-  heading_title: Solar panels and batteries for flats, renters and leaseholders in the UK
+  heading_title: Solar and batteries for flats, renters, leaseholders
 - basename: solar_panels_and_home_batteries_fo_ab6768_grants_vat_and_export_payments_480d3b
-  title: Grants, VAT and export payments | Solar Panels and Home Batteries for a Typical UK Home in 2026
+  title: Grants, VAT and export payments | Solar Panels and Home Batteries for UK Homes in 2026
   permalink: /grants-vat-relief-and-export-payments/
   short_title: Grants, VAT and export payments
-  heading_title: Grants, VAT relief and export payments for solar and batteries in the UK in 2026
+  heading_title: Grants, VAT relief and export payments for solar 2026
 - basename: solar_panels_and_home_batteries_fo_ab6768_how_solar_and_batteries_work_43db30
-  title: How solar panels and home batteries work in a UK home | Solar Panels and Home Batteries for a Typical UK Home in 2026
+  title: How solar panels and home batteries work in a UK home | Solar Panels and Home Batteries for UK Homes in 2026
   permalink: /how-solar-panels-and-home-batteries-work/
   short_title: How solar panels and home batteries work in a UK home
   heading_title: How solar panels and home batteries work in a UK home
+- basename: solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4
+  title: Solar and battery costs, payback and savings in 2026 | Solar Panels and Home Batteries for UK Homes in 2026
+  permalink: /solar-and-battery-costs-payback/
+  short_title: Solar and battery costs, payback and savings in 2026
+  heading_title: Solar and battery costs, payback and savings in 2026
 - basename: solar_panels_and_home_batteries_fo_ab6768_glossary_407257
-  title: 'Solar and home battery glossary: key terms, units and standards | Solar Panels and Home Batteries for a Typical UK Home in 2026'
+  title: 'Solar and home battery glossary: key terms and units | Solar Panels and Home Batteries for UK Homes in 2026'
   permalink: /solar-and-home-battery-glossary-key/
-  short_title: 'Solar and home battery glossary: key terms, units and standards'
-  heading_title: 'Solar and home battery glossary: key terms, units and standards'
+  short_title: 'Solar and home battery glossary: key terms and units'
+  heading_title: 'Solar and home battery glossary: key terms and units'
 - basename: solar_panels_and_home_batteries_fo_ab6768_solar_vs_battery_vs_both_04688d
-  title: Solar only vs solar plus battery vs battery only | Solar Panels and Home Batteries for a Typical UK Home in 2026
+  title: Solar only vs solar plus battery vs battery only | Solar Panels and Home Batteries for UK Homes in 2026
   permalink: /solar-only-vs-solar-plus-battery-vs/
   short_title: Solar only vs solar plus battery vs battery only
-  heading_title: 'Solar only vs solar plus battery vs battery only: which is right for your home?'
-- basename: solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4
-  title: Solar panel and home battery costs, payback... | Solar Panels and Home Batteries for a Typical UK Home in 2026
-  permalink: /solar-panel-and-home-battery-costs/
-  short_title: Solar panel and home battery costs, payback...
-  heading_title: Solar panel and home battery costs, payback and savings in the UK in 2026
+  heading_title: Solar only vs solar plus battery vs battery only
 - basename: solar_panels_and_home_batteries_fo_ab6768_sources_bce16d
-  title: Sources and verification | Solar Panels and Home Batteries for a Typical UK Home in 2026
+  title: Sources and verification | Solar Panels and Home Batteries for UK Homes in 2026
   permalink: /sources-and-verification/
   short_title: Sources and verification
   heading_title: Sources, official data and how to verify claims
 - basename: solar_panels_and_home_batteries_fo_ab6768_the_big_picture_how_solar_panels_a_342c25
-  title: The big picture | Solar Panels and Home Batteries for a Typical UK Home in 2026
-  permalink: /the-big-picture-how-solar-panels/
-  short_title: The big picture
-  heading_title: 'The big picture: how solar panels and home batteries for a typical UK home in 2026 fits together'
+  title: 'The big picture: how solar and batteries fit together | Solar Panels and Home Batteries for UK Homes in 2026'
+  permalink: /the-big-picture-how-solar-and-batteries/
+  short_title: 'The big picture: how solar and batteries fit together'
+  heading_title: 'The big picture: how solar and batteries fit together'
 - basename: solar_panels_and_home_batteries_fo_ab6768_which_household_are_you_54f29f
-  title: Which household are you? | Solar Panels and Home Batteries for a Typical UK Home in 2026
+  title: Which household are you? | Solar Panels and Home Batteries for UK Homes in 2026
   permalink: /which-solar-and-battery-setup-suits/
   short_title: Which household are you?
-  heading_title: Which solar and battery setup suits your household? Recommendations by home type and usage
+  heading_title: Which solar and battery setup suits your household?
 branch_preview_limit: 8
-parent_contents_permalink: /solar-panels-and-home-batteries/contents/
+parent_contents_permalink: /solar-panels-and-home-batteries-for-a-typical-uk-h/contents/
 up_link:
   basename: solar_panels_and_home_batteries_fo_ab6768
   title: solar panels and home batteries for a typical UK h
   permalink: /solar-panels-and-home-batteries/
   short_title: solar panels and home batteries for a typical UK h
-  heading_title: Solar Panels and Home Batteries for a Typical UK Home in 2026
+  heading_title: Solar Panels and Home Batteries for UK Homes in 2026
 toc_items:
 - level: 2
   text: Introduction
@@ -526,24 +526,31 @@ has_inline_related_reports_panel: true
 branch_nav_suppressed: false
 next_link:
   basename: solar_panels_and_home_batteries_fo_ab6768_installers_mcs_and_scams_a9ca4f
-  title: Choosing an installer | Solar Panels and Home Batteries for a Typical UK Home in 2026
+  title: Choosing an installer | Solar Panels and Home Batteries for UK Homes in 2026
   permalink: /choosing-an-installer/
   short_title: Choosing an installer
-  heading_title: 'Choosing a solar installer: MCS certification, warranties and avoiding scams'
+  heading_title: 'Choosing a solar installer: MCS, warranties and scams'
 header:
-  og_image: /assets/images/solar_panels_and_home_batteries_fo_ab6768_battery_lifespan_safety_and_mainte_71930b-overview-social-b22066b4da.jpg
+  og_image: /assets/images/solar_panels_and_home_batteries_fo_ab6768_battery_lifespan_safety_and_mainte_71930b-overview-social-02b2c2826b.jpg
   preview_image: /assets/images/solar_panels_and_home_batteries_fo_ab6768_battery_lifespan_safety_and_mainte_71930b-overview.webp
   preview_image_width: 1344
   preview_image_height: 768
   hero_media_suppressed: true
-image: /assets/images/solar_panels_and_home_batteries_fo_ab6768_battery_lifespan_safety_and_mainte_71930b-overview-social-b22066b4da.jpg
+image: /assets/images/solar_panels_and_home_batteries_fo_ab6768_battery_lifespan_safety_and_mainte_71930b-overview-social-02b2c2826b.jpg
 share_hook: LFP vs NMC chemistries compared
 social_card_layout: image
-social_image_alt: Preview card for "Home battery lifespan, degradation, safety and maintenance in 2026", with the selected article image beside the title.
+social_image_alt: Preview card for "Home battery lifespan, degradation and safety in 2026", with the selected article image beside the title.
 overview_data:
+  key_facts:
+  - A home battery in 2026 is usually specified to keep roughly 70% of its original usable capacity for around a decade.
+  - 'That headline hides the parts that actually decide whether you get value: how hard it is cycled, how warm it runs, which chemistry it uses, and what the warranty promise is worth if the installer disappears.'
+  - Degradation is not a straight line — research on lithium-ion cells shows the rate and mechanism can change abruptly at change-points, so a battery that performs well for three years can decline faster afterwards.
+  - That matters because the battery is the part of a solar installation most likely to need replacing inside the payback period, and the part whose failure carries the highest safety stakes.
+  - '{"verdict":"Choose a battery for its warranty terms and chemistry fit rather than its headline capacity, and treat safety, siting and recycling as part of the purchase decision, not afterthoughts.","recommendation":"Ask for the…'
+  - Two numbers define a home battery purchase.
   summary: 'A home battery in 2026 is usually specified to keep roughly 70% of its original usable capacity for around a decade. That headline hides the parts that actually decide whether you get value: how hard it is cycled, how warm it runs, which chemistry it uses, and what the warranty promise is worth if the installer disappears. Degradation is not a straight line — research on lithium-ion cells shows the rate and…'
   intro: 'A home battery in 2026 is usually specified to keep roughly 70% of its original usable capacity for around a decade. That headline hides the parts that actually decide whether you get value: how hard it is cycled, how warm it runs, which chemistry it uses, and what the warranty promise is worth if the installer disappears. Degradation is not a straight line — research on lithium-ion cells shows the rate and…'
-  heading: Home battery lifespan, degradation, safety and maintenance in 2026
+  heading: Home battery lifespan, degradation and safety in 2026
 source_count: 21
 decision_summary:
   verdict: Choose a battery for its warranty terms and chemistry fit rather than its headline capacity, and treat safety, siting and recycling as part of the purchase decision, not afterthoughts.
@@ -562,9 +569,9 @@ decision_summary:
 
 <!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search retrieval=enabled sources=8 grounding=retrieved citations=from-retrieved-sources -->
 
-For the wider context, see [Solar panels and home batteries: common questions and myths]({{ 'faq-and-myths/' | relative_url }}), and [Sources, official data and how to verify claims]({{ 'sources-and-verification/' | relative_url }}) for a related branch.
+For the wider context, see [Solar panels and home batteries: questions and myths]({{ 'faq-and-myths/' | relative_url }}), and [Sources, official data and how to verify claims]({{ 'sources-and-verification/' | relative_url }}) for a related branch.
 
-Related page in this guide: [Glossary]({{ 'solar-and-home-battery-glossary-key/' | relative_url }}).
+Related pages in this guide: [Costs and payback 2026]({{ 'solar-and-battery-costs-payback/' | relative_url }}) and [Glossary]({{ 'solar-and-home-battery-glossary-key/' | relative_url }}).
 
 
 
@@ -580,11 +587,11 @@ Related page in this guide: [Glossary]({{ 'solar-and-home-battery-glossary-key/'
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this section</h3>
 <ul>
-<li><a href="{{ '/solar-panel-and-home-battery-costs/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar panel and home battery costs, payback and savings in the UK...</span><span class="article-branch-link-heading">Solar panel and home battery costs, payback and savings in the UK in 2026</span></a></li>
-<li><a href="{{ '/solar-panels-and-batteries-for-flats/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Flats, renters and leaseholders</span><span class="article-branch-link-heading">Solar panels and batteries for flats, renters and leaseholders in the UK</span></a></li>
-<li><a href="{{ '/choosing-an-installer/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Choosing an installer</span><span class="article-branch-link-heading">Choosing a solar installer: MCS certification, warranties and avoiding scams</span></a></li>
-<li><a href="{{ '/faq-and-myths/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">FAQ and myths</span><span class="article-branch-link-heading">Solar panels and home batteries: common questions and myths</span></a></li>
-<li><a href="{{ '/solar-only-vs-solar-plus-battery-vs/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar only vs solar plus battery vs battery only</span><span class="article-branch-link-heading">Solar only vs solar plus battery vs battery only: which is right for your home?</span></a></li>
+<li><a href="{{ '/solar-and-home-battery-glossary-key/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar and home battery glossary: key terms and units</span></a></li>
+<li><a href="{{ '/solar-and-batteries-for-flats-renters/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Flats, renters and leaseholders</span><span class="article-branch-link-heading">Solar and batteries for flats, renters, leaseholders</span></a></li>
+<li><a href="{{ '/choosing-an-installer/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Choosing an installer</span><span class="article-branch-link-heading">Choosing a solar installer: MCS, warranties and scams</span></a></li>
+<li><a href="{{ '/solar-only-vs-solar-plus-battery-vs/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar only vs solar plus battery vs battery only</span></a></li>
+<li><a href="{{ '/which-solar-and-battery-setup-suits/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Which household are you?</span><span class="article-branch-link-heading">Which solar and battery setup suits your household?</span></a></li>
 </ul>
 </section>
 </div>
@@ -732,7 +739,7 @@ The warranty is where the battery decision is actually made, because it defines 
 
 Two further checks are specific to the way the battery will be used. If you intend to charge from cheap off-peak mains electricity as well as from solar, confirm the warranty permits mains charging and does not restrict it. A battery sold as "solar storage" may have terms written around solar cycling<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.which.co.uk/reviews/solar-panels/article/solar-panels/solar-panel-battery-storage-a2AfJ0s5tCyT" target="_blank" rel="noopener noreferrer nofollow" aria-label="[9] View source: Which?, “Solar panel battery storage”, https://www.which.co.uk/reviews/solar-panels/article/solar-panels/solar-panel-battery-storage-a2AfJ0s5tCyT. Published 2026. Accessed 23 December 2026">[9]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Which?, “Solar panel battery storage”, https://www.which.co.uk/reviews/solar-panels/article/solar-panels/solar-panel-battery-storage-a2AfJ0s5tCyT. Published 2026. Accessed 23 December 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. And if the battery is part of a solar-plus-battery purchase, confirm the installer's MCS certificate will list the battery, since certification underpins both export registration and the complaint route<span class="citation-chip-wrap"><a class="citation-chip" href="https://mcscertified.com/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[10] View source: MCS, “MCS certified”, https://mcscertified.com/. Copyright 2026. Accessed 23 December 2026">[10]</a><span class="citation-popover" role="note"><span class="citation-popover-source">MCS, “MCS certified”, https://mcscertified.com/. Copyright 2026. Accessed 23 December 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.ofgem.gov.uk/environmental-and-social-schemes/smart-export-guarantee-seg" target="_blank" rel="noopener noreferrer nofollow" aria-label="[11] View source: Ofgem, “Smart Export Guarantee (SEG)”, https://www.ofgem.gov.uk/environmental-and-social-schemes/smart-export-guarantee-seg. Accessed 23 December 2026">[11]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Ofgem, “Smart Export Guarantee (SEG)”, https://www.ofgem.gov.uk/environmental-and-social-schemes/smart-export-guarantee-seg. Accessed 23 December 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>.
 
-For the surrounding decisions — whether solar alone, solar plus battery or no solar is right for your home — see the UK Solar & Battery Guide 2026, the [solar vs battery vs both comparison]({{ 'solar-only-vs-solar-plus-battery-vs/' | relative_url }}), and [costs and payback 2026]({{ 'solar-panel-and-home-battery-costs/' | relative_url }}). Those pages set out the UK average solar installation of around £7,600 and the typical ten-year break-even<span class="citation-chip-wrap"><a class="citation-chip" href="https://energysavingtrust.org.uk/advice/solar-panels/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[12] View source: Energy Saving Trust, “Solar panels: costs, savings and benefits explained”, https://energysavingtrust.org.uk/advice/solar-panels/. Published 2026. Accessed 23 December 2026">[12]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Energy Saving Trust, “Solar panels: costs, savings and benefits explained”, https://energysavingtrust.org.uk/advice/solar-panels/. Published 2026. Accessed 23 December 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.moneysavingexpert.com/utilities/solar-panels/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[16] View source: MoneySavingExpert, “Solar panels: Are they worth it?”, https://www.moneysavingexpert.com/utilities/solar-panels/. Published 2025. Accessed 23 December 2026">[16]</a><span class="citation-popover" role="note"><span class="citation-popover-source">MoneySavingExpert, “Solar panels: Are they worth it?”, https://www.moneysavingexpert.com/utilities/solar-panels/. Published 2025. Accessed 23 December 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. For EV-specific tariff modelling, read [EV owners and smart tariffs]({{ 'ev-owners-and-smart-tariffs/' | relative_url }}); for terminology, the [glossary]({{ 'solar-and-home-battery-glossary-key/' | relative_url }}); and for household-type recommendations, [which household are you?]({{ 'which-solar-and-battery-setup-suits/' | relative_url }}).
+For the surrounding decisions — whether solar alone, solar plus battery or no solar is right for your home — see the UK Solar & Battery Guide 2026, the [solar vs battery vs both comparison]({{ 'solar-only-vs-solar-plus-battery-vs/' | relative_url }}), and [costs and payback 2026]({{ 'solar-and-battery-costs-payback/' | relative_url }}). Those pages set out the UK average solar installation of around £7,600 and the typical ten-year break-even<span class="citation-chip-wrap"><a class="citation-chip" href="https://energysavingtrust.org.uk/advice/solar-panels/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[12] View source: Energy Saving Trust, “Solar panels: costs, savings and benefits explained”, https://energysavingtrust.org.uk/advice/solar-panels/. Published 2026. Accessed 23 December 2026">[12]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Energy Saving Trust, “Solar panels: costs, savings and benefits explained”, https://energysavingtrust.org.uk/advice/solar-panels/. Published 2026. Accessed 23 December 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://www.moneysavingexpert.com/utilities/solar-panels/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[16] View source: MoneySavingExpert, “Solar panels: Are they worth it?”, https://www.moneysavingexpert.com/utilities/solar-panels/. Published 2025. Accessed 23 December 2026">[16]</a><span class="citation-popover" role="note"><span class="citation-popover-source">MoneySavingExpert, “Solar panels: Are they worth it?”, https://www.moneysavingexpert.com/utilities/solar-panels/. Published 2025. Accessed 23 December 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. For EV-specific tariff modelling, read [EV owners and smart tariffs]({{ 'ev-owners-and-smart-tariffs/' | relative_url }}); for terminology, the [glossary]({{ 'solar-and-home-battery-glossary-key/' | relative_url }}); and for household-type recommendations, [which household are you?]({{ 'which-solar-and-battery-setup-suits/' | relative_url }}).
 
 
 

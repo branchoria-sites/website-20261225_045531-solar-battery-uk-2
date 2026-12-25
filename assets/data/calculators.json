@@ -2,7 +2,7 @@
  {
   "id": "payback",
   "kind": "payback",
-  "page": "/solar-panel-and-home-battery-costs/",
+  "page": "/solar-and-battery-costs-payback/",
   "kicker": "Interactive calculator",
   "title": "Solar payback: what an annual saving buys you",
   "description": "Simple payback = net upfront cost divided by annual net benefit, as stated in this article. Move the inputs to see the payback year, the net position at the horizon and the share of capital recovered.",

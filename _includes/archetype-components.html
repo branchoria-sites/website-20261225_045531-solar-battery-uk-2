@@ -32,6 +32,19 @@ placeholders, and only filters the Jekyll 3.10 build supports.
 {%- assign archetype_role = page.page_role | default: '' -%}
 {%- assign role_data = page.role_data -%}
 {%- if archetype_role != '' and role_data -%}
+{%- if archetype_role != 'overview' and role_data.key_facts and role_data.key_facts.size > 0 -%}
+<section class="archetype-panel archetype-panel-at-a-glance" data-archetype="{{ page.archetype | default: 'generic' | escape }}" data-page-role="at-a-glance" aria-labelledby="at-a-glance-title">
+  <header class="archetype-panel-head">
+    <p class="archetype-panel-kicker">At a glance</p>
+    <h2 class="archetype-panel-title" id="at-a-glance-title">{{ page.title | escape }}</h2>
+  </header>
+  <ul class="archetype-facts">
+    {%- for fact in role_data.key_facts -%}
+    <li>{{ fact | escape }}</li>
+    {%- endfor -%}
+  </ul>
+</section>
+{%- endif -%}
 <section class="archetype-panel archetype-panel-{{ archetype_role | replace: '_', '-' }}" data-archetype="{{ page.archetype | default: 'generic' | escape }}" data-page-role="{{ archetype_role | replace: '_', '-' | escape }}" aria-labelledby="archetype-panel-title">
   <header class="archetype-panel-head">
     {%- if archetype_role == 'timeline' -%}
@@ -136,7 +149,7 @@ placeholders, and only filters the Jekyll 3.10 build supports.
     {%- for source in role_data.sources -%}
     <li class="archetype-source">
       <p class="archetype-source-kind">{{ source.kind | default: 'Source' | escape }}{% if source.date %} · {{ source.date | escape }}{% endif %}</p>
-      <h3 class="archetype-source-title">{% if source.url %}<a href="{{ source.url | escape }}">{{ source.title | escape }}</a>{% else %}{{ source.title | escape }}{% endif %}</h3>
+      <h3 class="archetype-source-title">{% if source.url %}<a href="{% if source.url contains '://' or source.url contains 'mailto:' or source.url contains 'tel:' or source.url contains '#' or source.url contains '//' %}{{ source.url | escape }}{% else %}{{ source.url | relative_url }}{% endif %}">{{ source.title | escape }}</a>{% else %}{{ source.title | escape }}{% endif %}</h3>
       {%- if source.author or source.archive -%}
       <p class="archetype-source-meta">{{ source.author | escape }}{% if source.author and source.archive %} · {% endif %}{{ source.archive | escape }}</p>
       {%- endif -%}
@@ -270,7 +283,7 @@ placeholders, and only filters the Jekyll 3.10 build supports.
     {%- for item in role_data.items -%}
     <li class="archetype-reading-item">
       <p class="archetype-reading-kind">{{ item.kind | default: 'Reading' | escape }}</p>
-      <h3>{% if item.url %}<a href="{{ item.url | escape }}">{{ item.title | escape }}</a>{% else %}{{ item.title | escape }}{% endif %}</h3>
+      <h3>{% if item.url %}<a href="{% if item.url contains '://' or item.url contains 'mailto:' or item.url contains 'tel:' or item.url contains '#' or item.url contains '//' %}{{ item.url | escape }}{% else %}{{ item.url | relative_url }}{% endif %}">{{ item.title | escape }}</a>{% else %}{{ item.title | escape }}{% endif %}</h3>
       {%- if item.author or item.year -%}
       <p class="archetype-reading-meta">{{ item.author | escape }}{% if item.author and item.year %} · {% endif %}{{ item.year | escape }}</p>
       {%- endif -%}

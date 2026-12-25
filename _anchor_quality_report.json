@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "links_scanned": 174,
-  "unreadable_destination_total": 141,
+  "links_scanned": 173,
+  "unreadable_destination_total": 148,
   "links": [
     {
       "page": "solar_panels_and_home_batteries_fo_ab6768.md",
@@ -721,13 +721,6 @@
       "page": "solar_panels_and_home_batteries_fo_ab6768_how_solar_and_batteries_work_43db30.md",
       "anchor": "https://energysavingtrust.org.uk/advice/solar-panels/",
       "target": "https://energysavingtrust.org.uk/advice/solar-panels/",
-      "generic": false,
-      "probable_mismatch": false
-    },
-    {
-      "page": "solar_panels_and_home_batteries_fo_ab6768_how_solar_and_batteries_work_43db30.md",
-      "anchor": "solar panel and",
-      "target": "/solar-panel-and-home-battery-costs/",
       "generic": false,
       "probable_mismatch": false
     },

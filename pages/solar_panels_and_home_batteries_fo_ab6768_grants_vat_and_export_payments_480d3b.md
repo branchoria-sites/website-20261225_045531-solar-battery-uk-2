@@ -29,12 +29,12 @@ permalink: /grants-vat-relief-and-export-payments/
 sidebar_expanded_urls:
 - /solar-panels-and-home-batteries/
 nav_short_title: Grants, VAT and export payments
-title: Grants, VAT relief and export payments for solar and batteries in the UK in 2026
-title_full: Grants, VAT relief and export payments for solar and batteries in the UK in 2026 | UK Solar & Battery Guide 2026
+title: Grants, VAT relief and export payments for solar 2026
+title_full: Grants, VAT relief and export payments for solar 2026 | UK Solar & Battery Guide 2026
 display_title_short: Grants, VAT and export payments
 display_title: Grants, VAT and export payments
-heading_title: Grants, VAT relief and export payments for solar and batteries in the UK in 2026
-page_heading_title: Grants, VAT relief and export payments for solar and batteries in the UK in 2026
+heading_title: Grants, VAT relief and export payments for solar 2026
+page_heading_title: Grants, VAT relief and export payments for solar 2026
 infographic_count: 3
 site_visual_identity: heritage-amber
 site_visual_identity_confidence: high
@@ -339,12 +339,12 @@ ui_strings:
   not_found_description: The page you were looking for does not exist or may have moved.
   not_found_home: Go to the homepage
   not_found_contents: Browse the full site index
-  home_stat_shape: Topics
-  home_stat_pages: Pages
-  home_stat_depth: Guides
-  home_stat_widest_layer: Sections
+  home_stat_shape: Coverage
+  home_stat_pages: Length
+  home_stat_depth: Reading guides
+  home_stat_widest_layer: Structure
   home_stat_main_branches: Main branches
-  home_stat_major_sections: Major sections
+  home_stat_major_sections: Structure
   topics_label: topics
   guides_label: guides
   levels_label: levels
@@ -413,88 +413,88 @@ last_modified_at: '2026-12-25 04:23:37'
 parent_title: UK Solar & Battery Guide 2026
 parent_permalink: /solar-panels-and-home-batteries/
 parent_nav_short_title: UK Solar & Battery Guide 2026
-parent_heading_title: Solar Panels and Home Batteries for a Typical UK Home in 2026
+parent_heading_title: Solar Panels and Home Batteries for UK Homes in 2026
 ancestor_links:
 - basename: solar_panels_and_home_batteries_fo_ab6768
   title: UK Solar & Battery Guide 2026
   permalink: /solar-panels-and-home-batteries/
   short_title: UK Solar & Battery Guide 2026
-  heading_title: Solar Panels and Home Batteries for a Typical UK Home in 2026
+  heading_title: Solar Panels and Home Batteries for UK Homes in 2026
 breadcrumb_links:
 - basename: solar_panels_and_home_batteries_fo_ab6768
   title: UK Solar & Battery Guide 2026
   permalink: /solar-panels-and-home-batteries/
   short_title: UK Solar & Battery Guide 2026
-  heading_title: Solar Panels and Home Batteries for a Typical UK Home in 2026
+  heading_title: Solar Panels and Home Batteries for UK Homes in 2026
 sibling_links:
 - basename: solar_panels_and_home_batteries_fo_ab6768_battery_lifespan_safety_and_mainte_71930b
-  title: Battery lifespan and safety | Solar Panels and Home Batteries for a Typical UK Home in 2026
-  permalink: /home-battery-lifespan-degradation-safety/
+  title: Battery lifespan and safety | Solar Panels and Home Batteries for UK Homes in 2026
+  permalink: /home-battery-lifespan-degradation/
   short_title: Battery lifespan and safety
-  heading_title: Home battery lifespan, degradation, safety and maintenance in 2026
+  heading_title: Home battery lifespan, degradation and safety in 2026
 - basename: solar_panels_and_home_batteries_fo_ab6768_installers_mcs_and_scams_a9ca4f
-  title: Choosing an installer | Solar Panels and Home Batteries for a Typical UK Home in 2026
+  title: Choosing an installer | Solar Panels and Home Batteries for UK Homes in 2026
   permalink: /choosing-an-installer/
   short_title: Choosing an installer
-  heading_title: 'Choosing a solar installer: MCS certification, warranties and avoiding scams'
+  heading_title: 'Choosing a solar installer: MCS, warranties and scams'
 - basename: solar_panels_and_home_batteries_fo_ab6768_ev_owners_and_time_of_use_tariffs_4838dd
-  title: EV owners and smart tariffs | Solar Panels and Home Batteries for a Typical UK Home in 2026
+  title: EV owners and smart tariffs | Solar Panels and Home Batteries for UK Homes in 2026
   permalink: /ev-owners-and-smart-tariffs/
   short_title: EV owners and smart tariffs
-  heading_title: 'EV owners, time of use tariffs and home batteries: is solar worth it in 2026?'
+  heading_title: EV owners, time of use tariffs and home batteries
 - basename: solar_panels_and_home_batteries_fo_ab6768_faq_e75bc0
-  title: FAQ and myths | Solar Panels and Home Batteries for a Typical UK Home in 2026
+  title: FAQ and myths | Solar Panels and Home Batteries for UK Homes in 2026
   permalink: /faq-and-myths/
   short_title: FAQ and myths
-  heading_title: 'Solar panels and home batteries: common questions and myths'
+  heading_title: 'Solar panels and home batteries: questions and myths'
 - basename: solar_panels_and_home_batteries_fo_ab6768_flats_renters_and_leaseholders_99c8e7
-  title: Flats, renters and leaseholders | Solar Panels and Home Batteries for a Typical UK Home in 2026
-  permalink: /solar-panels-and-batteries-for-flats/
+  title: Flats, renters and leaseholders | Solar Panels and Home Batteries for UK Homes in 2026
+  permalink: /solar-and-batteries-for-flats-renters/
   short_title: Flats, renters and leaseholders
-  heading_title: Solar panels and batteries for flats, renters and leaseholders in the UK
+  heading_title: Solar and batteries for flats, renters, leaseholders
 - basename: solar_panels_and_home_batteries_fo_ab6768_how_solar_and_batteries_work_43db30
-  title: How solar panels and home batteries work in a UK home | Solar Panels and Home Batteries for a Typical UK Home in 2026
+  title: How solar panels and home batteries work in a UK home | Solar Panels and Home Batteries for UK Homes in 2026
   permalink: /how-solar-panels-and-home-batteries-work/
   short_title: How solar panels and home batteries work in a UK home
   heading_title: How solar panels and home batteries work in a UK home
+- basename: solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4
+  title: Solar and battery costs, payback and savings in 2026 | Solar Panels and Home Batteries for UK Homes in 2026
+  permalink: /solar-and-battery-costs-payback/
+  short_title: Solar and battery costs, payback and savings in 2026
+  heading_title: Solar and battery costs, payback and savings in 2026
 - basename: solar_panels_and_home_batteries_fo_ab6768_glossary_407257
-  title: 'Solar and home battery glossary: key terms, units... | Solar Panels and Home Batteries for a Typical UK Home in 2026'
+  title: 'Solar and home battery glossary: key terms and units | Solar Panels and Home Batteries for UK Homes in 2026'
   permalink: /solar-and-home-battery-glossary-key/
-  short_title: 'Solar and home battery glossary: key terms, units...'
-  heading_title: 'Solar and home battery glossary: key terms, units and standards'
+  short_title: 'Solar and home battery glossary: key terms and units'
+  heading_title: 'Solar and home battery glossary: key terms and units'
 - basename: solar_panels_and_home_batteries_fo_ab6768_solar_vs_battery_vs_both_04688d
-  title: Solar only vs solar plus battery vs battery only | Solar Panels and Home Batteries for a Typical UK Home in 2026
+  title: Solar only vs solar plus battery vs battery only | Solar Panels and Home Batteries for UK Homes in 2026
   permalink: /solar-only-vs-solar-plus-battery-vs/
   short_title: Solar only vs solar plus battery vs battery only
-  heading_title: 'Solar only vs solar plus battery vs battery only: which is right for your home?'
-- basename: solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4
-  title: Solar panel and home battery costs, payback and savings in the UK... | Solar Panels and Home Batteries for a Typical UK Home in 2026
-  permalink: /solar-panel-and-home-battery-costs/
-  short_title: Solar panel and home battery costs, payback and savings in the UK...
-  heading_title: Solar panel and home battery costs, payback and savings in the UK in 2026
+  heading_title: Solar only vs solar plus battery vs battery only
 - basename: solar_panels_and_home_batteries_fo_ab6768_sources_bce16d
-  title: Sources and verification | Solar Panels and Home Batteries for a Typical UK Home in 2026
+  title: Sources and verification | Solar Panels and Home Batteries for UK Homes in 2026
   permalink: /sources-and-verification/
   short_title: Sources and verification
   heading_title: Sources, official data and how to verify claims
 - basename: solar_panels_and_home_batteries_fo_ab6768_the_big_picture_how_solar_panels_a_342c25
-  title: The big picture | Solar Panels and Home Batteries for a Typical UK Home in 2026
-  permalink: /the-big-picture-how-solar-panels/
-  short_title: The big picture
-  heading_title: 'The big picture: how solar panels and home batteries for a typical UK home in 2026 fits together'
+  title: 'The big picture: how solar and batteries fit together | Solar Panels and Home Batteries for UK Homes in 2026'
+  permalink: /the-big-picture-how-solar-and-batteries/
+  short_title: 'The big picture: how solar and batteries fit together'
+  heading_title: 'The big picture: how solar and batteries fit together'
 - basename: solar_panels_and_home_batteries_fo_ab6768_which_household_are_you_54f29f
-  title: Which household are you? | Solar Panels and Home Batteries for a Typical UK Home in 2026
+  title: Which household are you? | Solar Panels and Home Batteries for UK Homes in 2026
   permalink: /which-solar-and-battery-setup-suits/
   short_title: Which household are you?
-  heading_title: Which solar and battery setup suits your household? Recommendations by home type and usage
+  heading_title: Which solar and battery setup suits your household?
 branch_preview_limit: 8
-parent_contents_permalink: /solar-panels-and-home-batteries/contents/
+parent_contents_permalink: /solar-panels-and-home-batteries-for-a-typical-uk-h/contents/
 up_link:
   basename: solar_panels_and_home_batteries_fo_ab6768
-  title: Solar Panels and Home Batteries for a Typical UK Home...
+  title: solar panels and home batteries for a typical UK h
   permalink: /solar-panels-and-home-batteries/
-  short_title: Solar Panels and Home Batteries for a Typical UK Home...
-  heading_title: Solar Panels and Home Batteries for a Typical UK Home in 2026
+  short_title: solar panels and home batteries for a typical UK h
+  heading_title: Solar Panels and Home Batteries for UK Homes in 2026
 toc_items:
 - level: 2
   text: Introduction
@@ -524,32 +524,35 @@ has_inline_related_reports_panel: true
 branch_nav_suppressed: false
 prev_link:
   basename: solar_panels_and_home_batteries_fo_ab6768_flats_renters_and_leaseholders_99c8e7
-  title: Flats, renters and leaseholders | Solar Panels and Home Batteries for a Typical UK Home in 2026
-  permalink: /solar-panels-and-batteries-for-flats/
+  title: Flats, renters and leaseholders | Solar Panels and Home Batteries for UK Homes in 2026
+  permalink: /solar-and-batteries-for-flats-renters/
   short_title: Flats, renters and leaseholders
-  heading_title: Solar panels and batteries for flats, renters and leaseholders in the UK
+  heading_title: Solar and batteries for flats, renters, leaseholders
 next_link:
   basename: solar_panels_and_home_batteries_fo_ab6768_how_solar_and_batteries_work_43db30
-  title: How solar panels and home batteries work in a UK home | Solar Panels and Home Batteries for a Typical UK Home in 2026
+  title: How solar panels and home batteries work in a UK home | Solar Panels and Home Batteries for UK Homes in 2026
   permalink: /how-solar-panels-and-home-batteries-work/
   short_title: How solar panels and home batteries work in a UK home
   heading_title: How solar panels and home batteries work in a UK home
 header:
-  og_image: /assets/images/solar_panels_and_home_batteries_fo_ab6768_grants_vat_and_export_payments_480d3b-overview-social-83a4be7813.jpg
+  og_image: /assets/images/solar_panels_and_home_batteries_fo_ab6768_grants_vat_and_export_payments_480d3b-overview-social-cbe729b214.jpg
   preview_image: /assets/images/solar_panels_and_home_batteries_fo_ab6768_grants_vat_and_export_payments_480d3b-overview.webp
   preview_image_width: 1344
   preview_image_height: 768
   hero_media_suppressed: true
-image: /assets/images/solar_panels_and_home_batteries_fo_ab6768_grants_vat_and_export_payments_480d3b-overview-social-83a4be7813.jpg
+image: /assets/images/solar_panels_and_home_batteries_fo_ab6768_grants_vat_and_export_payments_480d3b-overview-social-cbe729b214.jpg
 share_hook: Grants and loans across the UK nations
 social_card_layout: image
-social_image_alt: Preview card for "Grants, VAT relief and export payments for solar and batteries in the UK in 2026", with the selected article image beside the title.
+social_image_alt: Preview card for "Grants, VAT relief and export payments for solar 2026", with the selected article image beside the title.
 overview_data:
   key_facts:
+  - Nation-specific energy schemes. Scotland, Wales and Northern Ireland each run their own domestic energy programmes, and eligibility differs by nation, tenure and sometimes household income. A scheme available to a homeowner in one nation…
+  - Local authority and area-based schemes. Some councils and regional programmes offer targeted support for insulation, heating and, in some cases, solar and batteries. These are typically limited by postcode and by places, so they open and…
+  - Loans and finance. Commercial solar loans exist, but at interest rates that can absorb most of the early bill savings. Guardian reporting in 2026 noted that high-rate loans can wipe out savings for the first decade, and that installation…
   - Schemes that are not for solar. The Boiler Upgrade Scheme is a heat pump scheme and should not be presented as a solar or battery grant, even where an installer also sells solar.
   summary: Support for solar panels and home batteries in the UK in 2026 comes through three separate mechanisms, not one. They are VAT relief on qualifying installations, grant or loan schemes that vary by nation and household, and export payments paid by your electricity supplier for electricity you send to the grid. Each has its own eligibility rules, paperwork and failure modes. Getting them straight matters because…
   intro: Support for solar panels and home batteries in the UK in 2026 comes through three separate mechanisms, not one. They are VAT relief on qualifying installations, grant or loan schemes that vary by nation and household, and export payments paid by your electricity supplier for electricity you send to the grid. Each has its own eligibility rules, paperwork and failure modes. Getting them straight matters because…
-  heading: Grants, VAT relief and export payments for solar and batteries in the UK in 2026
+  heading: Grants, VAT relief and export payments for solar 2026
 source_count: 9
 decision_summary:
   verdict: Treat VAT relief, grants and export payments as three separate claims to verify, not one discount. Export income is the most reliably available of the three; grants are nation- and household-specific; VAT relief is time-limited and must be confirmed on the invoice.
@@ -568,13 +571,15 @@ decision_summary:
 
 <!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search retrieval=enabled sources=14 grounding=retrieved citations=from-retrieved-sources -->
 
-For the wider context, see [Solar panels and home batteries: common questions and myths]({{ 'faq-and-myths/' | relative_url }}).
-
-Related page in this guide: [Glossary]({{ 'solar-and-home-battery-glossary-key/' | relative_url }}).
+Related pages in this guide: [Costs and payback 2026]({{ 'solar-and-battery-costs-payback/' | relative_url }}) and [Glossary]({{ 'solar-and-home-battery-glossary-key/' | relative_url }}).
 
 
 
 <figure class="article-media-figure article-media-figure-overview"><img src="{{ "/assets/images/solar_panels_and_home_batteries_fo_ab6768_grants_vat_and_export_payments_480d3b-overview.webp" | relative_url }}" alt="Overview image for Grants, VAT and export payments" width="1344" height="768" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustrative overview</span></figcaption></figure>
+
+## Introduction {#introduction}
+
+Support for solar panels and home batteries in the UK in 2026 comes through three separate mechanisms, not one. They are VAT relief on qualifying installations, grant or loan schemes that vary by nation and household, and export payments paid by your electricity supplier for electricity you send to the grid. Each has its own eligibility rules, paperwork and failure modes. Getting them straight matters because installers often quote a single “net” price that blends relief you may not qualify for with an export rate that may not last. This page explains how each mechanism works, what the available evidence does and does not establish for 2026, and what to check before you sign.
 
 
 
@@ -586,20 +591,16 @@ Related page in this guide: [Glossary]({{ 'solar-and-home-battery-glossary-key/'
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this section</h3>
 <ul>
-<li><a href="{{ '/solar-only-vs-solar-plus-battery-vs/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar only vs solar plus battery vs battery only</span><span class="article-branch-link-heading">Solar only vs solar plus battery vs battery only: which is right for your home?</span></a></li>
-<li><a href="{{ '/solar-and-home-battery-glossary-key/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar and home battery glossary: key terms, units and standards</span></a></li>
-<li><a href="{{ '/solar-panels-and-home-batteries/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">solar panels and home batteries for a typical UK h</span><span class="article-branch-link-heading">Solar Panels and Home Batteries for a Typical UK Home in 2026</span></a></li>
-<li><a href="{{ '/which-solar-and-battery-setup-suits/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Which household are you?</span><span class="article-branch-link-heading">Which solar and battery setup suits your household? Recommendations by home type and usage</span></a></li>
-<li><a href="{{ '/solar-panel-and-home-battery-costs/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar panel and home battery costs, payback and savings in the UK...</span><span class="article-branch-link-heading">Solar panel and home battery costs, payback and savings in the UK in 2026</span></a></li>
+<li><a href="{{ '/solar-only-vs-solar-plus-battery-vs/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar only vs solar plus battery vs battery only</span></a></li>
+<li><a href="{{ '/solar-and-battery-costs-payback/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar and battery costs, payback and savings in 2026</span></a></li>
+<li><a href="{{ '/faq-and-myths/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">FAQ and myths</span><span class="article-branch-link-heading">Solar panels and home batteries: questions and myths</span></a></li>
+<li><a href="{{ '/which-solar-and-battery-setup-suits/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Which household are you?</span><span class="article-branch-link-heading">Which solar and battery setup suits your household?</span></a></li>
+<li><a href="{{ '/how-solar-panels-and-home-batteries-work/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How solar panels and home batteries work in a UK home</span></a></li>
 </ul>
 </section>
 </div>
 </aside>
 <!-- HIERARCHY_NAV_END -->
-
-## Introduction {#introduction}
-
-Support for solar panels and home batteries in the UK in 2026 comes through three separate mechanisms, not one. They are VAT relief on qualifying installations, grant or loan schemes that vary by nation and household, and export payments paid by your electricity supplier for electricity you send to the grid. Each has its own eligibility rules, paperwork and failure modes. Getting them straight matters because installers often quote a single “net” price that blends relief you may not qualify for with an export rate that may not last. This page explains how each mechanism works, what the available evidence does and does not establish for 2026, and what to check before you sign.
 
 
 ## The short answer: three mechanisms, three checks {#the-short-answer-three-mechanisms-three-checks}
@@ -632,7 +633,7 @@ The supplied evidence for this page supports one firm structural point. The UK g
 The schemes that do exist tend to fall into four categories.
 
 - **Nation-specific energy schemes.** Scotland, Wales and Northern Ireland each run their own domestic energy programmes, and eligibility differs by nation, tenure and sometimes household income. A scheme available to a homeowner in one nation does not transfer.
-- **Local authority and area-based schemes.** Some councils and regional programmes offer targeted support for insulation, heating and, in some cases, solar and batteries. These are typically limited by postcode and by places, so they open and close.
+- **Local authority and area-based schemes.** Some councils and regional programmes offer targeted support for insulation, heating and, in some cases, [solar and batteries]({{ 'solar-and-batteries-for-flats-renters/' | relative_url }}). These are typically limited by postcode and by places, so they open and close.
 - **Loans and finance.** Commercial solar loans exist, but at interest rates that can absorb most of the early bill savings. Guardian reporting in 2026 noted that high-rate loans can wipe out savings for the first decade, and that installation costs of roughly £5,000 to £10,000 put solar beyond many households<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.theguardian.com/environment/2026/aug/21/cut-cost-of-loans-for-solar-panels-on-uk-homes-ministers-urged" target="_blank" rel="noopener noreferrer nofollow" aria-label="[7] View source: The Guardian, “Cut cost of loans for solar panels on UK homes, ministers urged”, https://www.theguardian.com/environment/2026/aug/21/cut-cost-of-loans-for-solar-panels-on-uk-homes-ministers-urged. Published 2026. Accessed 23 December 2026">[7]</a><span class="citation-popover" role="note"><span class="citation-popover-source">The Guardian, “Cut cost of loans for solar panels on UK homes, ministers urged”, https://www.theguardian.com/environment/2026/aug/21/cut-cost-of-loans-for-solar-panels-on-uk-homes-ministers-urged. Published 2026. Accessed 23 December 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. Resolution Foundation analysis found that solar could cut fuel-poor households' bills by around 24%, but that upfront cost blocks the households who would benefit most<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.theguardian.com/environment/2025/feb/13/solar-panels-could-cut-energy-bills-by-quarter-fuel-poor-uk-families-study" target="_blank" rel="noopener noreferrer nofollow" aria-label="[8] View source: The Guardian, “Solar panels could cut fuel-poor UK families’ energy bills by 24%, says study”, https://www.theguardian.com/environment/2025/feb/13/solar-panels-could-cut-energy-bills-by-quarter-fuel-poor-uk-families-study. Published 2025. Accessed 23 December 2026">[8]</a><span class="citation-popover" role="note"><span class="citation-popover-source">The Guardian, “Solar panels could cut fuel-poor UK families’ energy bills by 24%, says study”, https://www.theguardian.com/environment/2025/feb/13/solar-panels-could-cut-energy-bills-by-quarter-fuel-poor-uk-families-study. Published 2025. Accessed 23 December 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>.
 - **Schemes that are not for solar.** The Boiler Upgrade Scheme is a heat pump scheme and should not be presented as a solar or battery grant, even where an installer also sells solar<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.grantuk.com/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[4] View source: Grant UK, “Award-winning boilers, heat pumps &amp; renewable heating”, https://www.grantuk.com/. Published 2026. Accessed 23 December 2026">[4]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Grant UK, “Award-winning boilers, heat pumps &amp; renewable heating”, https://www.grantuk.com/. Published 2026. Accessed 23 December 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>.
 
@@ -729,7 +730,7 @@ Most failed claims come down to documentation rather than policy. The two things
 <ul class="decision-checklist-list">
 <li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">MCS certification for the installation<span class="decision-badge decision-badge-must">Must-have</span></p><p class="decision-checklist-why">Export payments require an MCS-certified installation. The certificate identifies your system for the supplier.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Ask for the installer&#x27;s MCS number and the MCS certificate reference, and check the certificate will be issued in your name for your address.</p></div></li>
 <li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Itemised VAT invoice<span class="decision-badge decision-badge-must">Must-have</span></p><p class="decision-checklist-why">VAT relief must be shown correctly on qualifying equipment and installation.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Ask for the VAT rate to be stated separately on the invoice, with qualifying and non-qualifying lines split.</p></div></li>
-<li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Smart meter able to record export<span class="decision-badge decision-badge-must">Must-have</span></p><p class="decision-checklist-why">Export payments are based on metered export; a meter that cannot record export creates a payment problem.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Confirm your meter type with your supplier, and ask the installer whether an export-capable smart meter is fitted or already present.</p></div></li>
+<li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Smart meter able to record export<span class="decision-badge decision-badge-must">Must-have</span></p><p class="decision-checklist-why">Export payments are based on metered export; a meter that cannot record export blocks payment.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Confirm your meter type with your supplier, and ask whether an export-capable smart meter is fitted or already present.</p></div></li>
 <li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">SEG tariff agreed before export starts<span class="decision-badge decision-badge-must">Must-have</span></p><p class="decision-checklist-why">Export without a registered tariff earns nothing.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Apply to the supplier and get written confirmation of rate, term, notice period and start date.</p></div></li>
 <li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Written grant confirmation before deduction<span class="decision-badge decision-badge-must">Must-have</span></p><p class="decision-checklist-why">Installers sometimes deduct grants that have not been awarded.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Get the scheme name, application reference and award decision in writing before any grant is netted off the price.</p></div></li>
 <li class="decision-checklist-item"><span class="decision-checkbox" aria-hidden="true"></span><div class="decision-checklist-body"><p class="decision-checklist-criterion">Export readings and registration details<span class="decision-badge decision-badge-must">Must-have</span></p><p class="decision-checklist-why">You need the export meter point and your MCS certificate to complete SEG sign-up and to verify payments.</p><p class="decision-checklist-how"><span class="decision-inline-label">How to check:</span> Record the MPAN, meter serial number, MCS certificate number and the date export began.</p></div></li>
@@ -750,7 +751,7 @@ The second is the export contract. A SEG tariff is a supply contract, not a long
 
 The third is the tariff landscape more broadly. Time-of-use export tariffs reward households that can shift or export at peak times, which is where a battery can add value<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.which.co.uk/reviews/solar-panels/article/solar-panels/solar-panel-battery-storage-a2AfJ0s5tCyT" target="_blank" rel="noopener noreferrer nofollow" aria-label="[6] View source: Which?, “Solar panel battery storage”, https://www.which.co.uk/reviews/solar-panels/article/solar-panels/solar-panel-battery-storage-a2AfJ0s5tCyT. Published 2026. Accessed 23 December 2026">[6]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Which?, “Solar panel battery storage”, https://www.which.co.uk/reviews/solar-panels/article/solar-panels/solar-panel-battery-storage-a2AfJ0s5tCyT. Published 2026. Accessed 23 December 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>, but they also add complexity and depend on equipment compatibility. If you are buying a battery and choosing a tariff at the same time, decide the tariff first and then size the battery to it, rather than the other way round.
 
-For the cost arithmetic behind these choices, see [costs and payback 2026]({{ 'solar-panel-and-home-battery-costs/' | relative_url }}). For whether a battery is worth adding at all, see [solar vs battery vs both]({{ 'solar-only-vs-solar-plus-battery-vs/' | relative_url }}). For EV-specific tariff modelling, see [EV owners and smart tariffs]({{ 'ev-owners-and-smart-tariffs/' | relative_url }}). For units, acronyms and standards, see the [glossary]({{ 'solar-and-home-battery-glossary-key/' | relative_url }}), and for the wider guide return to the UK Solar & Battery Guide 2026.
+For the cost arithmetic behind these choices, see [costs and payback 2026]({{ 'solar-and-battery-costs-payback/' | relative_url }}). For whether a battery is worth adding at all, see [solar vs battery vs both]({{ 'solar-only-vs-solar-plus-battery-vs/' | relative_url }}). For EV-specific tariff modelling, see [EV owners and smart tariffs]({{ 'ev-owners-and-smart-tariffs/' | relative_url }}). For units, acronyms and standards, see the [glossary]({{ 'solar-and-home-battery-glossary-key/' | relative_url }}), and for the wider guide return to the UK Solar & Battery Guide 2026.
 
 
 

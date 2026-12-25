@@ -23,8 +23,8 @@
       "0": 1,
       "1": 13
     },
-    "p90_card_title_length": 50,
-    "p90_page_title_length": 61,
+    "p90_card_title_length": 52,
+    "p90_page_title_length": 52,
     "root_density_tier": "balanced",
     "top_branch_density_counts": {
       "sparse": 0,
@@ -33,11 +33,11 @@
       "very-dense": 0
     },
     "long_card_title_branch_count": 0,
-    "p90_title_length": 50,
+    "p90_title_length": 52,
     "long_title_branch_count": 0,
     "single_root_tree": true,
     "topic_labels": [
-      "Solar Panels and Home Batteries for a Typical UK Home in 2026"
+      "Solar Panels and Home Batteries for UK Homes in 2026"
     ]
   },
   "selected": {
