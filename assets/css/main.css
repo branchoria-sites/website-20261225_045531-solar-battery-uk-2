@@ -2059,6 +2059,10 @@ body.left-sidebar-collapsed.right-sidebar-collapsed {
   min-width: 0;
 }
 
+.article-content > * {
+  min-width: 0;
+}
+
 .article-breadcrumbs {
   display: flex;
   flex-wrap: wrap;
@@ -2774,6 +2778,7 @@ body.page-article .page-tools,
   color: var(--text);
   text-decoration: none;
   display: block;
+  padding: 0.12rem 0;
 }
 
 .article-branch-more a {
@@ -3478,7 +3483,7 @@ body.page-article .article-body thead th {
   padding: 0.55rem 0.75rem;
   text-align: left;
   font-weight: 650;
-  white-space: nowrap;
+  white-space: normal;
   color: var(--text);
   background: var(--article-quiet-bg);
   border-bottom: 2px solid var(--border);
@@ -5182,6 +5187,7 @@ a.citation-chip:hover {
   font-weight: 600;
   line-height: 1.24;
   text-decoration: none;
+  padding: 0.16rem 0;
 }
 
 .youtube-embed-link-panel a:hover {

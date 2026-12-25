@@ -549,6 +549,10 @@ image: /assets/images/solar_panels_and_home_batteries_fo_ab6768_ev_owners_and_ti
 share_hook: How much an EV adds to household demand
 social_card_layout: image
 social_image_alt: 'Preview card for "EV owners, time of use tariffs and home batteries: is solar worth it in 2026?", with the selected article image beside the title.'
+overview_data:
+  summary: For most EV owners in 2026, solar is still worth pricing, but a home battery is a much closer call than the sales pitch suggests. An electric car roughly doubles a typical household's electricity demand, which makes the combination of solar and a time-of-use tariff genuinely powerful — you can charge the car on cheap overnight power and use solar by day. Yet if you already charge cheaply overnight and pay little at…
+  intro: For most EV owners in 2026, solar is still worth pricing, but a home battery is a much closer call than the sales pitch suggests. An electric car roughly doubles a typical household's electricity demand, which makes the combination of solar and a time-of-use tariff genuinely powerful — you can charge the car on cheap overnight power and use solar by day. Yet if you already charge cheaply overnight and pay little at…
+  heading: 'EV owners, time of use tariffs and home batteries: is solar worth it in 2026?'
 source_count: 7
 decision_summary:
   verdict: Solar is usually worth pricing for an EV household because daytime generation can charge the car directly, but a home battery only pays when the tariff spread and your evening demand are large enough to cycle it — an EV alone does not justify one.
@@ -684,7 +688,6 @@ Avoiding the obvious trap matters more than picking the cheapest headline number
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame youtube-embed-consent-gated" data-phoenix-embed="youtube" data-video-id="J6Q1F2peyag" data-embed-src="https://www.youtube-nocookie.com/embed/J6Q1F2peyag" data-embed-title="Duracell Battery for Solar Panels &amp; Inverter Review | Full Duracell Energy Ecosystem Upvolt Energy"><button type="button" class="youtube-embed-consent-play" data-phoenix-embed-play><span class="visually-hidden">Play video: Duracell Battery for Solar Panels &amp; Inverter Review | Full Duracell Energy Ecosystem Upvolt Energy</span><span class="youtube-embed-link-kicker">YouTube</span><span class="youtube-embed-title">Duracell Battery for Solar Panels &amp; Inverter Review | Full Duracell Energy Ecosystem Upvolt Energy</span><span class="youtube-embed-consent-note">Play loads YouTube only after you consent.</span></button><noscript><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=J6Q1F2peyag" target="_blank" rel="noopener noreferrer">Open on YouTube</a></noscript></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=J6Q1F2peyag" target="_blank" rel="noopener noreferrer">Duracell Battery for Solar Panels &amp; Inverter Review | Full Duracell Energy Ecosystem Upvolt Energy</a></p><p class="youtube-embed-meta">Channel: Upvolt Energy</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=J6Q1F2peyag" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=J6Q1F2peyag">Open on YouTube</a></p></div></div></div>
 
 ## Solar, battery and EV charging together {#solar-battery-and-ev-charging-together}
 
@@ -791,7 +794,6 @@ For the broader picture, see the UK Solar & Battery Guide 2026. For how the hard
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame youtube-embed-consent-gated" data-phoenix-embed="youtube" data-video-id="6cIfWXPoN4I" data-embed-src="https://www.youtube-nocookie.com/embed/6cIfWXPoN4I" data-embed-title="My parents’ house now decides when to buy electricity"><button type="button" class="youtube-embed-consent-play" data-phoenix-embed-play><span class="visually-hidden">Play video: My parents’ house now decides when to buy electricity</span><span class="youtube-embed-link-kicker">YouTube</span><span class="youtube-embed-title">My parents’ house now decides when to buy electricity</span><span class="youtube-embed-consent-note">Play loads YouTube only after you consent.</span></button><noscript><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=6cIfWXPoN4I" target="_blank" rel="noopener noreferrer">Open on YouTube</a></noscript></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=6cIfWXPoN4I" target="_blank" rel="noopener noreferrer">My parents’ house now decides when to buy electricity</a></p><p class="youtube-embed-meta">Channel: Battery Man</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=6cIfWXPoN4I" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=6cIfWXPoN4I">Open on YouTube</a></p></div></div></div>
 
 ## Endnotes {#endnotes}
 

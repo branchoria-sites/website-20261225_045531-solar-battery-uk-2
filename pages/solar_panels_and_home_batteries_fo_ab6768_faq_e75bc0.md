@@ -537,6 +537,17 @@ image: /assets/images/solar_panels_and_home_batteries_fo_ab6768_faq_e75bc0-overv
 share_hook: Grants, VAT and export payments
 social_card_layout: image
 social_image_alt: 'Preview card for "Solar panels and home batteries: common questions and myths", with the selected article image beside the title.'
+overview_data:
+  key_facts:
+  - 'Energy Saving Trust, “Solar panels: costs, savings and benefits explained”, https://energysavingtrust.org.uk/advice/solar-panels/. Published 2026. Accessed 23 December 2026.'
+  - 'MoneySavingExpert, “Solar panels: Are they worth it?”, https://www.moneysavingexpert.com/utilities/solar-panels/. Published 2025. Accessed 23 December 2026.'
+  - Which?, “Buying advice for solar panels”, https://www.which.co.uk/reviews/solar-panels/article/solar-panels/buying-advice-for-solar-panels-avuN96O3Tapz. Published 2026. Accessed 23 December 2026.
+  - 'Daily Express, “Solar power: 5 common myths debunked by experts ‘little to no maintenance’”, https://www.express.co.uk/finance/personalfinance/1662109/solar-panels-price-myths-debunked-uk. Published 2022. Accessed 23 December 2026.'
+  - IntechOpen, “Maximum Power Point Tracker Applied to Charging Batteries with PV Panels”, https://www.intechopen.com/chapters/12226. Published 2010. Accessed 23 December 2026.
+  - Wikipedia, “Energy storage”, https://en.wikipedia.org/wiki/Energy_storage. Updated 2026. Accessed 23 December 2026.
+  summary: 'Most solar questions in 2026 come down to four things: what it costs, whether it works in British weather, how you get paid for exported electricity, and whether an installer can be trusted. The short answers are that a typical home system costs around £7,600 and may take about ten years to break even; panels generate on cloudy days but produce less; and export payments are separate from grants and VAT. This FAQ…'
+  intro: 'Most solar questions in 2026 come down to four things: what it costs, whether it works in British weather, how you get paid for exported electricity, and whether an installer can be trusted. The short answers are that a typical home system costs around £7,600 and may take about ten years to break even; panels generate on cloudy days but produce less; and export payments are separate from grants and VAT. This FAQ…'
+  heading: 'Solar panels and home batteries: common questions and myths'
 source_count: 9
 decision_summary:
   verdict: Solar can be a sound long-term purchase for a suitable home, but common myths about weather, roof damage, maintenance and guaranteed payback lead households to misjudge both the value and the risks.
@@ -632,11 +643,7 @@ Most solar questions in 2026 come down to four things: what it costs, whether it
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame youtube-embed-consent-gated" data-phoenix-embed="youtube" data-video-id="HLsz18oXEgo" data-embed-src="https://www.youtube-nocookie.com/embed/HLsz18oXEgo" data-embed-title="100W Flexible Vs 100W Rigid Solar Panels | Don&#x27;t Buy Until You Watch!"><button type="button" class="youtube-embed-consent-play" data-phoenix-embed-play><span class="visually-hidden">Play video: 100W Flexible Vs 100W Rigid Solar Panels | Don&#x27;t Buy Until You Watch!</span><span class="youtube-embed-link-kicker">YouTube</span><span class="youtube-embed-title">100W Flexible Vs 100W Rigid Solar Panels | Don&#x27;t Buy Until You Watch!</span><span class="youtube-embed-consent-note">Play loads YouTube only after you consent.</span></button><noscript><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=HLsz18oXEgo" target="_blank" rel="noopener noreferrer">Open on YouTube</a></noscript></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=HLsz18oXEgo" target="_blank" rel="noopener noreferrer">100W Flexible Vs 100W Rigid Solar Panels | Don&#x27;t Buy Until You Watch!</a></p><p class="youtube-embed-meta">Channel: Everyday Solar</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=HLsz18oXEgo" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=HLsz18oXEgo">Open on YouTube</a></p></div></div></div>
-
-
-
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame youtube-embed-consent-gated" data-phoenix-embed="youtube" data-video-id="PwJsmmt4cdo" data-embed-src="https://www.youtube-nocookie.com/embed/PwJsmmt4cdo" data-embed-title="Can Plug-in Solar Work With Existing Solar &amp; Batteries?"><button type="button" class="youtube-embed-consent-play" data-phoenix-embed-play><span class="visually-hidden">Play video: Can Plug-in Solar Work With Existing Solar &amp; Batteries?</span><span class="youtube-embed-link-kicker">YouTube</span><span class="youtube-embed-title">Can Plug-in Solar Work With Existing Solar &amp; Batteries?</span><span class="youtube-embed-consent-note">Play loads YouTube only after you consent.</span></button><noscript><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=PwJsmmt4cdo" target="_blank" rel="noopener noreferrer">Open on YouTube</a></noscript></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=PwJsmmt4cdo" target="_blank" rel="noopener noreferrer">Can Plug-in Solar Work With Existing Solar &amp; Batteries?</a></p><p class="youtube-embed-meta">Channel: Jonathan Tracey</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=PwJsmmt4cdo" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=PwJsmmt4cdo">Open on YouTube</a></p></div></div></div>
+<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/solar_panels_and_home_batteries_fo_ab6768_faq_e75bc0-Illustration-3-dark.svg" | relative_url }}" alt="Solar Performance Realities" data-theme-src-dark="{{ "/assets/images/solar_panels_and_home_batteries_fo_ab6768_faq_e75bc0-Illustration-3-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/solar_panels_and_home_batteries_fo_ab6768_faq_e75bc0-Illustration-3-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 3</span><span class="article-media-caption-text">Solar Performance Realities</span></figcaption></figure>
 
 ## Installation, maintenance and myths {#installation-maintenance-and-myths}
 
@@ -654,7 +661,6 @@ For the surrounding decisions, use the UK Solar & Battery Guide 2026, the [gloss
 
 
 
-<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/solar_panels_and_home_batteries_fo_ab6768_faq_e75bc0-Illustration-3-dark.svg" | relative_url }}" alt="Solar Performance Realities" data-theme-src-dark="{{ "/assets/images/solar_panels_and_home_batteries_fo_ab6768_faq_e75bc0-Illustration-3-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/solar_panels_and_home_batteries_fo_ab6768_faq_e75bc0-Illustration-3-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 3</span><span class="article-media-caption-text">Solar Performance Realities</span></figcaption></figure>
 
 ## Endnotes {#endnotes}
 

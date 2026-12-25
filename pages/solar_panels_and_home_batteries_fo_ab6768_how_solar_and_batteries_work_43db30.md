@@ -546,6 +546,10 @@ image: /assets/images/solar_panels_and_home_batteries_fo_ab6768_how_solar_and_ba
 share_hook: How much a typical UK system generates
 social_card_layout: image
 social_image_alt: Preview card for "How solar panels and home batteries work in a UK home", with the selected article image beside the title.
+overview_data:
+  summary: A typical UK rooftop solar system turns daylight into direct-current electricity, uses an inverter to convert it into alternating current for household appliances, and sends any surplus either to the grid or into a home battery. The battery does not generate electricity; it shifts it in time, usually from sunny midday to evening or from a cheap off-peak tariff window to a peak period. That distinction is the single…
+  intro: A typical UK rooftop solar system turns daylight into direct-current electricity, uses an inverter to convert it into alternating current for household appliances, and sends any surplus either to the grid or into a home battery. The battery does not generate electricity; it shifts it in time, usually from sunny midday to evening or from a cheap off-peak tariff window to a peak period. That distinction is the single…
+  heading: How solar panels and home batteries work in a UK home
 source_count: 14
 decision_summary:
   verdict: A rooftop solar PV system is the core generator; a home battery is an optional time-shifting device, not a second source of electricity.

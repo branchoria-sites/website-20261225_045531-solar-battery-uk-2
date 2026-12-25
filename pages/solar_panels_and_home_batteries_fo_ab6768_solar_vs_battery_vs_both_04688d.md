@@ -465,14 +465,14 @@ sibling_links:
   short_title: How solar panels and home batteries work in a UK home
   heading_title: How solar panels and home batteries work in a UK home
 - basename: solar_panels_and_home_batteries_fo_ab6768_glossary_407257
-  title: 'Solar and home battery glossary: key terms, units and standards | Solar Panels and Home Batteries for a Typical UK Home in 2026'
+  title: 'Solar and home battery glossary: key terms, units... | Solar Panels and Home Batteries for a Typical UK Home in 2026'
   permalink: /solar-and-home-battery-glossary-key/
-  short_title: 'Solar and home battery glossary: key terms, units and standards'
+  short_title: 'Solar and home battery glossary: key terms, units...'
   heading_title: 'Solar and home battery glossary: key terms, units and standards'
 - basename: solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4
-  title: Solar panel and home battery costs, payback... | Solar Panels and Home Batteries for a Typical UK Home in 2026
+  title: Solar panel and home battery costs, payback and savings in the UK... | Solar Panels and Home Batteries for a Typical UK Home in 2026
   permalink: /solar-panel-and-home-battery-costs/
-  short_title: Solar panel and home battery costs, payback...
+  short_title: Solar panel and home battery costs, payback and savings in the UK...
   heading_title: Solar panel and home battery costs, payback and savings in the UK in 2026
 - basename: solar_panels_and_home_batteries_fo_ab6768_sources_bce16d
   title: Sources and verification | Solar Panels and Home Batteries for a Typical UK Home in 2026
@@ -493,9 +493,9 @@ branch_preview_limit: 8
 parent_contents_permalink: /solar-panels-and-home-batteries/contents/
 up_link:
   basename: solar_panels_and_home_batteries_fo_ab6768
-  title: solar panels and home batteries for a typical UK h
+  title: Solar Panels and Home Batteries for a Typical UK Home...
   permalink: /solar-panels-and-home-batteries/
-  short_title: solar panels and home batteries for a typical UK h
+  short_title: Solar Panels and Home Batteries for a Typical UK Home...
   heading_title: Solar Panels and Home Batteries for a Typical UK Home in 2026
 toc_items:
 - level: 2
@@ -526,15 +526,15 @@ has_inline_related_reports_panel: true
 branch_nav_suppressed: false
 prev_link:
   basename: solar_panels_and_home_batteries_fo_ab6768_glossary_407257
-  title: 'Solar and home battery glossary: key terms, units and standards | Solar Panels and Home Batteries for a Typical UK Home in 2026'
+  title: 'Solar and home battery glossary: key terms, units... | Solar Panels and Home Batteries for a Typical UK Home in 2026'
   permalink: /solar-and-home-battery-glossary-key/
-  short_title: 'Solar and home battery glossary: key terms, units and standards'
+  short_title: 'Solar and home battery glossary: key terms, units...'
   heading_title: 'Solar and home battery glossary: key terms, units and standards'
 next_link:
   basename: solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4
-  title: Solar panel and home battery costs, payback... | Solar Panels and Home Batteries for a Typical UK Home in 2026
+  title: Solar panel and home battery costs, payback and savings in the UK... | Solar Panels and Home Batteries for a Typical UK Home in 2026
   permalink: /solar-panel-and-home-battery-costs/
-  short_title: Solar panel and home battery costs, payback...
+  short_title: Solar panel and home battery costs, payback and savings in the UK...
   heading_title: Solar panel and home battery costs, payback and savings in the UK in 2026
 header:
   og_image: /assets/images/solar_panels_and_home_batteries_fo_ab6768_solar_vs_battery_vs_both_04688d-overview-social-9e7eb05f79.jpg
@@ -546,6 +546,10 @@ image: /assets/images/solar_panels_and_home_batteries_fo_ab6768_solar_vs_battery
 share_hook: Upfront cost, running cost and payback
 social_card_layout: image
 social_image_alt: 'Preview card for "Solar only vs solar plus battery vs battery only: which is right for your home?", with the selected article image beside the title.'
+overview_data:
+  summary: For most typical UK homes in 2026, the default comparison is solar only first, solar plus battery second. Solar only generates electricity, and its upfront cost is lower because it does not include a battery. A battery adds the ability to store midday surplus or cheap off-peak power for later, but that extra flexibility is not automatically worth the extra cost. Battery only is a niche option for homes with a…
+  intro: For most typical UK homes in 2026, the default comparison is solar only first, solar plus battery second. Solar only generates electricity, and its upfront cost is lower because it does not include a battery. A battery adds the ability to store midday surplus or cheap off-peak power for later, but that extra flexibility is not automatically worth the extra cost. Battery only is a niche option for homes with a…
+  heading: 'Solar only vs solar plus battery vs battery only: which is right for your home?'
 source_count: 5
 decision_summary:
   verdict: Solar only is the default choice for a typical UK home with a suitable roof; add a battery only when your tariff and usage create a clear time-shifting benefit; battery-only is a niche tariff play, and no solar is right when roof or tenure blocks it.
@@ -582,9 +586,9 @@ Related page in this guide: [Glossary]({{ 'solar-and-home-battery-glossary-key/'
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this section</h3>
 <ul>
-<li><a href="{{ '/solar-panel-and-home-battery-costs/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar panel and home battery costs, payback and savings in the UK...</span><span class="article-branch-link-heading">Solar panel and home battery costs, payback and savings in the UK in 2026</span></a></li>
-<li><a href="{{ '/faq-and-myths/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">FAQ and myths</span><span class="article-branch-link-heading">Solar panels and home batteries: common questions and myths</span></a></li>
 <li><a href="{{ '/solar-and-home-battery-glossary-key/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar and home battery glossary: key terms, units and standards</span></a></li>
+<li><a href="{{ '/solar-panels-and-home-batteries/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">solar panels and home batteries for a typical UK h</span><span class="article-branch-link-heading">Solar Panels and Home Batteries for a Typical UK Home in 2026</span></a></li>
+<li><a href="{{ '/solar-panel-and-home-battery-costs/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar panel and home battery costs, payback and savings in the UK...</span><span class="article-branch-link-heading">Solar panel and home battery costs, payback and savings in the UK in 2026</span></a></li>
 <li><a href="{{ '/how-solar-panels-and-home-batteries-work/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How solar panels and home batteries work in a UK home</span></a></li>
 <li><a href="{{ '/home-battery-lifespan-degradation-safety/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Battery lifespan and safety</span><span class="article-branch-link-heading">Home battery lifespan, degradation, safety and maintenance in 2026</span></a></li>
 </ul>

@@ -348,11 +348,6 @@
   },
   {
    "source": "/home-battery-lifespan-degradation-safety/",
-   "target": "/solar-panels-and-home-batteries/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/home-battery-lifespan-degradation-safety/",
    "target": "/sources-and-verification/",
    "kind": "links_to"
   },
@@ -1078,7 +1073,7 @@
   },
   {
    "source": "/solar-panels-and-batteries-for-flats/",
-   "target": "/solar-panels-and-home-batteries/",
+   "target": "/solar-panel-and-home-battery-costs/",
    "kind": "links_to"
   },
   {
@@ -1433,6 +1428,11 @@
   },
   {
    "source": "/grants-vat-relief-and-export-payments/",
+   "target": "/solar-panels-and-home-batteries/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/grants-vat-relief-and-export-payments/",
    "target": "/which-solar-and-battery-setup-suits/",
    "kind": "links_to"
   },
@@ -1673,6 +1673,11 @@
   },
   {
    "source": "/choosing-an-installer/",
+   "target": "/faq-and-myths/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/choosing-an-installer/",
    "target": "/grants-vat-relief-and-export-payments/",
    "kind": "links_to"
   },
@@ -1689,11 +1694,6 @@
   {
    "source": "/choosing-an-installer/",
    "target": "/solar-panel-and-home-battery-costs/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/choosing-an-installer/",
-   "target": "/solar-panels-and-home-batteries/",
    "kind": "links_to"
   },
   {
@@ -1879,6 +1879,11 @@
   {
    "source": "/solar-only-vs-solar-plus-battery-vs/",
    "target": "/solar-panel-and-home-battery-costs/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/solar-only-vs-solar-plus-battery-vs/",
+   "target": "/solar-panels-and-home-batteries/",
    "kind": "links_to"
   },
   {
@@ -2098,11 +2103,6 @@
   },
   {
    "source": "/the-big-picture-how-solar-panels/",
-   "target": "/faq-and-myths/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/the-big-picture-how-solar-panels/",
    "target": "/grants-vat-relief-and-export-payments/",
    "kind": "links_to"
   },
@@ -2124,6 +2124,11 @@
   {
    "source": "/the-big-picture-how-solar-panels/",
    "target": "/solar-panel-and-home-battery-costs/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-big-picture-how-solar-panels/",
+   "target": "/solar-panels-and-home-batteries/",
    "kind": "links_to"
   },
   {

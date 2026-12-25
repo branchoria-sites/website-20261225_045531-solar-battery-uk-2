@@ -726,13 +726,6 @@
       }
       var delta = (linkRect.top - hostRect.top) - Math.round(scrollHost.clientHeight * 0.32);
       scrollHost.scrollTop = Math.max(0, scrollHost.scrollTop + delta);
-      if (typeof currentLink.scrollIntoView === "function") {
-        try {
-          currentLink.scrollIntoView({ block: "center", inline: "nearest" });
-        } catch (err) {
-          // Ignore unsupported scrollIntoView options.
-        }
-      }
     };
 
     var expandLevelTwoWhenTopLevelSparse = function () {

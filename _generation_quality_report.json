@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-25T08:18:58.074011Z",
+  "generated_at_utc": "2026-12-25T12:02:27.482953Z",
   "report_schema_version": 1,
   "commerce_render_census": {
     "schema_version": 1,
@@ -71,11 +71,11 @@
     "total_uncertainty_hedges_outside_conflict_sentences": 4,
     "total_unattributed_conflict_sentences": 1,
     "total_attributed_conflict_sentences": 7,
-    "total_sentences_below_floor": 68,
+    "total_sentences_below_floor": 67,
     "total_conflict_signals_below_floor": 0,
-    "total_markup_spans_removed": 6204,
-    "total_markup_chars_removed": 276187,
-    "total_surface_chars_removed": 407427,
+    "total_markup_spans_removed": 6177,
+    "total_markup_chars_removed": 275022,
+    "total_surface_chars_removed": 405563,
     "total_reference_block_sentences_removed": 672,
     "total_reference_block_source_labels_removed": 3,
     "total_source_labels_outside_conflict_sentences": 26,
@@ -227,8 +227,8 @@
     "pages_failed": 0,
     "total_entity_encoded_liquid_hits": 0,
     "pages_hidden_from_navigation": 0,
-    "average_word_count": 3746,
-    "median_readability_grade": 19.993909460119248,
+    "average_word_count": 3743,
+    "median_readability_grade": 19.907554374987825,
     "pages_with_endnotes_heading": 14,
     "pages_with_structured_content_panels": 4,
     "total_content_enhancement_panels": 4,
@@ -272,7 +272,7 @@
     "total_doi_destinations_skipped": 0,
     "pages_with_doi_destination_defects": 0,
     "doi_destinations_checked": 0,
-    "total_selected_youtube_videos": 42,
+    "total_selected_youtube_videos": 41,
     "total_youtube_fallbacks": 0,
     "pages_with_youtube_fallbacks": 0,
     "total_duplicate_parent_content_hits": 0
@@ -282,11 +282,11 @@
       "basename": "solar_panels_and_home_batteries_fo_ab6768",
       "title": "Solar Panels and Home Batteries for a Typical UK Home in 2026",
       "permalink": "/solar-panels-and-home-batteries/",
-      "word_count": 4554,
+      "word_count": 4550,
       "word_count_source": "joined_page_body_lines_visible_text",
-      "word_count_input_sha256": "41e332aade5c3af02e4bb9c766f51665e1ebe42990b18fa86806ae8a4e705e37",
-      "char_count": 58067,
-      "readability_grade": 19.27169410954561,
+      "word_count_input_sha256": "1959acb40f66381d2711055162c3aceab7a6072473ae5078b2ed8250ade16a3b",
+      "char_count": 58069,
+      "readability_grade": 19.283109390847077,
       "line_count": 111,
       "heading_count": 12,
       "h2_count": 12,
@@ -324,10 +324,10 @@
       "source_conflict_conflict_signals_below_floor": 0,
       "source_labels_outside_conflict_sentences": 3,
       "markup_spans_removed": 521,
-      "markup_chars_removed": 24501,
+      "markup_chars_removed": 24504,
       "source_conflict_uncertainty_marked_count": 0,
       "source_conflict_uncertainty_hedges_outside_count": 0,
-      "surface_chars_removed": 35575,
+      "surface_chars_removed": 35577,
       "reference_block_sentences_removed": 52,
       "reference_block_source_labels_removed": 0,
       "doi_destinations_checked": 0,
@@ -341,13 +341,13 @@
       "commercial_landing_marker": false,
       "commercial_unit_count": 0,
       "commercial_unit_density_per_1k": 0.0,
-      "commercial_word_count": 4554,
+      "commercial_word_count": 4550,
       "measurement": "measured_clear",
       "measurement_reason": "",
       "density_word_count_basis": {
         "field": "commercial_word_count",
         "source": "count_visible_words",
-        "raw_word_count": 4554
+        "raw_word_count": 4550
       },
       "density_unit_count_basis": {
         "field": "commercial_unit_count",
@@ -358,7 +358,7 @@
       "selected_youtube_video_ids": [
         "EYeHB3CC9L8",
         "7_1zQWJO_so",
-        "8dAACZJvvTM"
+        "e3QvXI9s-Rg"
       ],
       "selected_youtube_videos": [
         {
@@ -420,8 +420,8 @@
           "region_restricted_us_uk": false
         },
         {
-          "vid_id": "8dAACZJvvTM",
-          "title": "How much money could these plug-in solar panels save you?",
+          "vid_id": "e3QvXI9s-Rg",
+          "title": "Home Battery Storage - What They Don't Want You to Know",
           "source_kind": "panel_main",
           "origin": "public_youtube_search_fallback",
           "selection_score": 1.95,
@@ -442,10 +442,10 @@
             "partial_focus_title_match"
           ],
           "editorial_quality_flags": [],
-          "exact_focus_title_overlap": 2,
+          "exact_focus_title_overlap": 1,
           "exact_focus_token_count": 8,
-          "focus_overlap": 2,
-          "article_overlap": 11,
+          "focus_overlap": 1,
+          "article_overlap": 15,
           "fallback_reason": "",
           "fallback_display_mode": "",
           "region_restricted_us_uk": false
@@ -538,13 +538,13 @@
       },
       "citation_balance_grants_authority": false,
       "content_distinctiveness": {
-        "tokens": 4921,
-        "type_token_ratio": 0.1742,
-        "prose_sentences": 133,
-        "distinct_prose_sentences": 133,
+        "tokens": 4923,
+        "type_token_ratio": 0.1753,
+        "prose_sentences": 131,
+        "distinct_prose_sentences": 131,
         "worst_repeated_sentence": "where allowed  a small plug in system may cut bills without roof work  but electrical safety and lease terms must be checked   best for   renters and leaseholde",
         "worst_repeat_count": 1,
-        "repeated_span_token_share": 0.1116,
+        "repeated_span_token_share": 0.1115,
         "judged": true,
         "filler_suspect": false
       },
@@ -555,11 +555,11 @@
       "basename": "solar_panels_and_home_batteries_fo_ab6768_battery_lifespan_safety_and_mainte_71930b",
       "title": "Home battery lifespan, degradation, safety and maintenance in 2026",
       "permalink": "/home-battery-lifespan-degradation-safety/",
-      "word_count": 4440,
+      "word_count": 4445,
       "word_count_source": "joined_page_body_lines_visible_text",
-      "word_count_input_sha256": "48df633872b73e8afa6a33df97a26c8612c46d512e652d2f0f8106b44f8496bb",
-      "char_count": 56692,
-      "readability_grade": 19.622129784114467,
+      "word_count_input_sha256": "c4b6f6ed8f8113d23263144d4cd1ab39f10d8303e36e4beedc1482e69037108a",
+      "char_count": 56716,
+      "readability_grade": 19.54858968542045,
       "line_count": 109,
       "heading_count": 8,
       "h2_count": 8,
@@ -596,11 +596,11 @@
       "source_conflict_sentences_below_floor": 8,
       "source_conflict_conflict_signals_below_floor": 0,
       "source_labels_outside_conflict_sentences": 2,
-      "markup_spans_removed": 501,
-      "markup_chars_removed": 22012,
+      "markup_spans_removed": 503,
+      "markup_chars_removed": 22033,
       "source_conflict_uncertainty_marked_count": 1,
       "source_conflict_uncertainty_hedges_outside_count": 1,
-      "surface_chars_removed": 32237,
+      "surface_chars_removed": 32261,
       "reference_block_sentences_removed": 82,
       "reference_block_source_labels_removed": 0,
       "doi_destinations_checked": 0,
@@ -614,13 +614,13 @@
       "commercial_landing_marker": false,
       "commercial_unit_count": 0,
       "commercial_unit_density_per_1k": 0.0,
-      "commercial_word_count": 4440,
+      "commercial_word_count": 4445,
       "measurement": "measured_clear",
       "measurement_reason": "",
       "density_word_count_basis": {
         "field": "commercial_word_count",
         "source": "count_visible_words",
-        "raw_word_count": 4440
+        "raw_word_count": 4445
       },
       "density_unit_count_basis": {
         "field": "commercial_unit_count",
@@ -629,40 +629,11 @@
       },
       "selected_youtube_video_count": 3,
       "selected_youtube_video_ids": [
-        "J6Q1F2peyag",
         "EYeHB3CC9L8",
-        "6cIfWXPoN4I"
+        "e3QvXI9s-Rg",
+        "C5uTWDH4bb8"
       ],
       "selected_youtube_videos": [
-        {
-          "vid_id": "J6Q1F2peyag",
-          "title": "Duracell Battery for Solar Panels & Inverter Review | Full Duracell Energy Ecosystem Upvolt Energy",
-          "source_kind": "panel_main",
-          "origin": "public_youtube_search_fallback",
-          "selection_score": 5.4,
-          "selection_adjusted_score": 5.4,
-          "selection_score_breakdown": {
-            "source": 1.8,
-            "relevance": 3.6,
-            "relevance_floor": 0.0,
-            "popularity": 0.0,
-            "channel": 0.0,
-            "age": 0.0,
-            "duration": 0.0,
-            "language": 0.0,
-            "editorial_quality": 0.0,
-            "traction_floor": 0.0
-          },
-          "relevance_floor_flags": [],
-          "editorial_quality_flags": [],
-          "exact_focus_title_overlap": 4,
-          "exact_focus_token_count": 13,
-          "focus_overlap": 4,
-          "article_overlap": 14,
-          "fallback_reason": "",
-          "fallback_display_mode": "",
-          "region_restricted_us_uk": false
-        },
         {
           "vid_id": "EYeHB3CC9L8",
           "title": "Basic Solar Components & How They Work - Solar Panels, Inverter, Batteries, & More Explained (Ep. 2)",
@@ -693,16 +664,16 @@
           "region_restricted_us_uk": false
         },
         {
-          "vid_id": "6cIfWXPoN4I",
-          "title": "My parents\u2019 house now decides when to buy electricity",
+          "vid_id": "e3QvXI9s-Rg",
+          "title": "Home Battery Storage - What They Don't Want You to Know",
           "source_kind": "panel_main",
           "origin": "public_youtube_search_fallback",
-          "selection_score": 4.47,
-          "selection_adjusted_score": 4.47,
+          "selection_score": 1.95,
+          "selection_adjusted_score": 1.95,
           "selection_score_breakdown": {
             "source": 1.8,
-            "relevance": 3.42,
-            "relevance_floor": -0.75,
+            "relevance": 3.6,
+            "relevance_floor": -3.45,
             "popularity": 0.0,
             "channel": 0.0,
             "age": 0.0,
@@ -712,13 +683,44 @@
             "traction_floor": 0.0
           },
           "relevance_floor_flags": [
-            "no_focus_title_match"
+            "partial_focus_title_match"
           ],
           "editorial_quality_flags": [],
-          "exact_focus_title_overlap": 0,
+          "exact_focus_title_overlap": 2,
           "exact_focus_token_count": 13,
-          "focus_overlap": 0,
-          "article_overlap": 9,
+          "focus_overlap": 2,
+          "article_overlap": 7,
+          "fallback_reason": "",
+          "fallback_display_mode": "",
+          "region_restricted_us_uk": false
+        },
+        {
+          "vid_id": "C5uTWDH4bb8",
+          "title": "STOP Buying HUGE Home Batteries Until You Watch This | Sigenergy SigenStor Review 2026",
+          "source_kind": "panel_main",
+          "origin": "public_youtube_search_fallback",
+          "selection_score": 1.95,
+          "selection_adjusted_score": 1.95,
+          "selection_score_breakdown": {
+            "source": 1.8,
+            "relevance": 3.6,
+            "relevance_floor": -3.45,
+            "popularity": 0.0,
+            "channel": 0.0,
+            "age": 0.0,
+            "duration": 0.0,
+            "language": 0.0,
+            "editorial_quality": 0.0,
+            "traction_floor": 0.0
+          },
+          "relevance_floor_flags": [
+            "partial_focus_title_match"
+          ],
+          "editorial_quality_flags": [],
+          "exact_focus_title_overlap": 2,
+          "exact_focus_token_count": 13,
+          "focus_overlap": 2,
+          "article_overlap": 8,
           "fallback_reason": "",
           "fallback_display_mode": "",
           "region_restricted_us_uk": false
@@ -795,13 +797,13 @@
       },
       "citation_balance_grants_authority": false,
       "content_distinctiveness": {
-        "tokens": 4792,
-        "type_token_ratio": 0.2152,
-        "prose_sentences": 120,
-        "distinct_prose_sentences": 118,
+        "tokens": 4803,
+        "type_token_ratio": 0.2149,
+        "prose_sentences": 121,
+        "distinct_prose_sentences": 119,
         "worst_repeated_sentence": "values describe general characteristics  the specific warranty  cycle count and safety documents must come from the individual product datasheet highlight lfp  ",
         "worst_repeat_count": 1,
-        "repeated_span_token_share": 0.115,
+        "repeated_span_token_share": 0.1147,
         "judged": true,
         "filler_suspect": false
       },
@@ -812,11 +814,11 @@
       "basename": "solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4",
       "title": "Solar panel and home battery costs, payback and savings in the UK in 2026",
       "permalink": "/solar-panel-and-home-battery-costs/",
-      "word_count": 4734,
+      "word_count": 4733,
       "word_count_source": "joined_page_body_lines_visible_text",
-      "word_count_input_sha256": "8527d9a218d711dbb5874efaed2ac5b3721adfc065142eb18ff46ab20dc92a8d",
-      "char_count": 62094,
-      "readability_grade": 19.099319065490864,
+      "word_count_input_sha256": "d3c3e059f0e19aa03e2b50d73abd30599fcfef636f426615cb7cc98f4f6f5578",
+      "char_count": 62049,
+      "readability_grade": 19.041746189752974,
       "line_count": 109,
       "heading_count": 8,
       "h2_count": 8,
@@ -854,10 +856,10 @@
       "source_conflict_conflict_signals_below_floor": 0,
       "source_labels_outside_conflict_sentences": 1,
       "markup_spans_removed": 551,
-      "markup_chars_removed": 26506,
+      "markup_chars_removed": 26497,
       "source_conflict_uncertainty_marked_count": 0,
       "source_conflict_uncertainty_hedges_outside_count": 1,
-      "surface_chars_removed": 38898,
+      "surface_chars_removed": 38853,
       "reference_block_sentences_removed": 48,
       "reference_block_source_labels_removed": 1,
       "doi_destinations_checked": 0,
@@ -871,13 +873,13 @@
       "commercial_landing_marker": false,
       "commercial_unit_count": 0,
       "commercial_unit_density_per_1k": 0.0,
-      "commercial_word_count": 4734,
+      "commercial_word_count": 4733,
       "measurement": "measured_clear",
       "measurement_reason": "",
       "density_word_count_basis": {
         "field": "commercial_word_count",
         "source": "count_visible_words",
-        "raw_word_count": 4734
+        "raw_word_count": 4733
       },
       "density_unit_count_basis": {
         "field": "commercial_unit_count",
@@ -886,40 +888,11 @@
       },
       "selected_youtube_video_count": 3,
       "selected_youtube_video_ids": [
-        "J6Q1F2peyag",
         "EYeHB3CC9L8",
-        "6cIfWXPoN4I"
+        "e3QvXI9s-Rg",
+        "C5uTWDH4bb8"
       ],
       "selected_youtube_videos": [
-        {
-          "vid_id": "J6Q1F2peyag",
-          "title": "Duracell Battery for Solar Panels & Inverter Review | Full Duracell Energy Ecosystem Upvolt Energy",
-          "source_kind": "panel_main",
-          "origin": "public_youtube_search_fallback",
-          "selection_score": 5.4,
-          "selection_adjusted_score": 5.4,
-          "selection_score_breakdown": {
-            "source": 1.8,
-            "relevance": 3.6,
-            "relevance_floor": 0.0,
-            "popularity": 0.0,
-            "channel": 0.0,
-            "age": 0.0,
-            "duration": 0.0,
-            "language": 0.0,
-            "editorial_quality": 0.0,
-            "traction_floor": 0.0
-          },
-          "relevance_floor_flags": [],
-          "editorial_quality_flags": [],
-          "exact_focus_title_overlap": 3,
-          "exact_focus_token_count": 11,
-          "focus_overlap": 3,
-          "article_overlap": 21,
-          "fallback_reason": "",
-          "fallback_display_mode": "",
-          "region_restricted_us_uk": false
-        },
         {
           "vid_id": "EYeHB3CC9L8",
           "title": "Basic Solar Components & How They Work - Solar Panels, Inverter, Batteries, & More Explained (Ep. 2)",
@@ -950,16 +923,16 @@
           "region_restricted_us_uk": false
         },
         {
-          "vid_id": "6cIfWXPoN4I",
-          "title": "My parents\u2019 house now decides when to buy electricity",
+          "vid_id": "e3QvXI9s-Rg",
+          "title": "Home Battery Storage - What They Don't Want You to Know",
           "source_kind": "panel_main",
           "origin": "public_youtube_search_fallback",
-          "selection_score": 4.65,
-          "selection_adjusted_score": 4.65,
+          "selection_score": 1.95,
+          "selection_adjusted_score": 1.95,
           "selection_score_breakdown": {
             "source": 1.8,
             "relevance": 3.6,
-            "relevance_floor": -0.75,
+            "relevance_floor": -3.45,
             "popularity": 0.0,
             "channel": 0.0,
             "age": 0.0,
@@ -969,13 +942,44 @@
             "traction_floor": 0.0
           },
           "relevance_floor_flags": [
-            "no_focus_title_match"
+            "partial_focus_title_match"
           ],
           "editorial_quality_flags": [],
-          "exact_focus_title_overlap": 0,
+          "exact_focus_title_overlap": 1,
           "exact_focus_token_count": 11,
-          "focus_overlap": 0,
-          "article_overlap": 16,
+          "focus_overlap": 1,
+          "article_overlap": 9,
+          "fallback_reason": "",
+          "fallback_display_mode": "",
+          "region_restricted_us_uk": false
+        },
+        {
+          "vid_id": "C5uTWDH4bb8",
+          "title": "STOP Buying HUGE Home Batteries Until You Watch This | Sigenergy SigenStor Review 2026",
+          "source_kind": "panel_main",
+          "origin": "public_youtube_search_fallback",
+          "selection_score": 1.95,
+          "selection_adjusted_score": 1.95,
+          "selection_score_breakdown": {
+            "source": 1.8,
+            "relevance": 3.6,
+            "relevance_floor": -3.45,
+            "popularity": 0.0,
+            "channel": 0.0,
+            "age": 0.0,
+            "duration": 0.0,
+            "language": 0.0,
+            "editorial_quality": 0.0,
+            "traction_floor": 0.0
+          },
+          "relevance_floor_flags": [
+            "partial_focus_title_match"
+          ],
+          "editorial_quality_flags": [],
+          "exact_focus_title_overlap": 2,
+          "exact_focus_token_count": 11,
+          "focus_overlap": 2,
+          "article_overlap": 17,
           "fallback_reason": "",
           "fallback_display_mode": "",
           "region_restricted_us_uk": false
@@ -1070,13 +1074,13 @@
       },
       "citation_balance_grants_authority": false,
       "content_distinctiveness": {
-        "tokens": 5318,
-        "type_token_ratio": 0.1527,
+        "tokens": 5323,
+        "type_token_ratio": 0.1535,
         "prose_sentences": 140,
         "distinct_prose_sentences": 139,
         "worst_repeated_sentence": "solar costs use the  7 600 uk average and the reported  5 000 10 000 range  battery additions are illustrative because no single uk 2026 battery price is in the",
         "worst_repeat_count": 1,
-        "repeated_span_token_share": 0.1025,
+        "repeated_span_token_share": 0.1024,
         "judged": true,
         "filler_suspect": false
       },
@@ -1087,11 +1091,11 @@
       "basename": "solar_panels_and_home_batteries_fo_ab6768_ev_owners_and_time_of_use_tariffs_4838dd",
       "title": "EV owners, time of use tariffs and home batteries: is solar worth it in 2026?",
       "permalink": "/ev-owners-and-smart-tariffs/",
-      "word_count": 3938,
+      "word_count": 3937,
       "word_count_source": "joined_page_body_lines_visible_text",
-      "word_count_input_sha256": "3a3b3ec2eb32a4139fd172fcf069d1ac6e49e284d3f1c6a83b4d8cdf367aca5e",
-      "char_count": 46124,
-      "readability_grade": 22.50981620048567,
+      "word_count_input_sha256": "216ba1ce868ff0b3bdc5aa1ebf031080ef95b28335441fa1aa2d809507aa6fbc",
+      "char_count": 46079,
+      "readability_grade": 22.43680726488117,
       "line_count": 102,
       "heading_count": 9,
       "h2_count": 9,
@@ -1129,10 +1133,10 @@
       "source_conflict_conflict_signals_below_floor": 0,
       "source_labels_outside_conflict_sentences": 2,
       "markup_spans_removed": 381,
-      "markup_chars_removed": 17372,
+      "markup_chars_removed": 17363,
       "source_conflict_uncertainty_marked_count": 0,
       "source_conflict_uncertainty_hedges_outside_count": 0,
-      "surface_chars_removed": 26032,
+      "surface_chars_removed": 25987,
       "reference_block_sentences_removed": 27,
       "reference_block_source_labels_removed": 0,
       "doi_destinations_checked": 0,
@@ -1146,13 +1150,13 @@
       "commercial_landing_marker": false,
       "commercial_unit_count": 0,
       "commercial_unit_density_per_1k": 0.0,
-      "commercial_word_count": 3938,
+      "commercial_word_count": 3937,
       "measurement": "measured_clear",
       "measurement_reason": "",
       "density_word_count_basis": {
         "field": "commercial_word_count",
         "source": "count_visible_words",
-        "raw_word_count": 3938
+        "raw_word_count": 3937
       },
       "density_unit_count_basis": {
         "field": "commercial_unit_count",
@@ -1161,40 +1165,11 @@
       },
       "selected_youtube_video_count": 3,
       "selected_youtube_video_ids": [
-        "J6Q1F2peyag",
         "EYeHB3CC9L8",
-        "6cIfWXPoN4I"
+        "e3QvXI9s-Rg",
+        "C5uTWDH4bb8"
       ],
       "selected_youtube_videos": [
-        {
-          "vid_id": "J6Q1F2peyag",
-          "title": "Duracell Battery for Solar Panels & Inverter Review | Full Duracell Energy Ecosystem Upvolt Energy",
-          "source_kind": "panel_main",
-          "origin": "public_youtube_search_fallback",
-          "selection_score": 5.4,
-          "selection_adjusted_score": 5.4,
-          "selection_score_breakdown": {
-            "source": 1.8,
-            "relevance": 3.6,
-            "relevance_floor": 0.0,
-            "popularity": 0.0,
-            "channel": 0.0,
-            "age": 0.0,
-            "duration": 0.0,
-            "language": 0.0,
-            "editorial_quality": 0.0,
-            "traction_floor": 0.0
-          },
-          "relevance_floor_flags": [],
-          "editorial_quality_flags": [],
-          "exact_focus_title_overlap": 3,
-          "exact_focus_token_count": 13,
-          "focus_overlap": 3,
-          "article_overlap": 13,
-          "fallback_reason": "",
-          "fallback_display_mode": "",
-          "region_restricted_us_uk": false
-        },
         {
           "vid_id": "EYeHB3CC9L8",
           "title": "Basic Solar Components & How They Work - Solar Panels, Inverter, Batteries, & More Explained (Ep. 2)",
@@ -1225,16 +1200,16 @@
           "region_restricted_us_uk": false
         },
         {
-          "vid_id": "6cIfWXPoN4I",
-          "title": "My parents\u2019 house now decides when to buy electricity",
+          "vid_id": "e3QvXI9s-Rg",
+          "title": "Home Battery Storage - What They Don't Want You to Know",
           "source_kind": "panel_main",
           "origin": "public_youtube_search_fallback",
-          "selection_score": 4.65,
-          "selection_adjusted_score": 4.65,
+          "selection_score": 1.95,
+          "selection_adjusted_score": 1.95,
           "selection_score_breakdown": {
             "source": 1.8,
             "relevance": 3.6,
-            "relevance_floor": -0.75,
+            "relevance_floor": -3.45,
             "popularity": 0.0,
             "channel": 0.0,
             "age": 0.0,
@@ -1244,13 +1219,44 @@
             "traction_floor": 0.0
           },
           "relevance_floor_flags": [
-            "no_focus_title_match"
+            "partial_focus_title_match"
           ],
           "editorial_quality_flags": [],
-          "exact_focus_title_overlap": 0,
+          "exact_focus_title_overlap": 1,
           "exact_focus_token_count": 13,
-          "focus_overlap": 0,
-          "article_overlap": 12,
+          "focus_overlap": 1,
+          "article_overlap": 8,
+          "fallback_reason": "",
+          "fallback_display_mode": "",
+          "region_restricted_us_uk": false
+        },
+        {
+          "vid_id": "C5uTWDH4bb8",
+          "title": "STOP Buying HUGE Home Batteries Until You Watch This | Sigenergy SigenStor Review 2026",
+          "source_kind": "panel_main",
+          "origin": "public_youtube_search_fallback",
+          "selection_score": 1.95,
+          "selection_adjusted_score": 1.95,
+          "selection_score_breakdown": {
+            "source": 1.8,
+            "relevance": 3.6,
+            "relevance_floor": -3.45,
+            "popularity": 0.0,
+            "channel": 0.0,
+            "age": 0.0,
+            "duration": 0.0,
+            "language": 0.0,
+            "editorial_quality": 0.0,
+            "traction_floor": 0.0
+          },
+          "relevance_floor_flags": [
+            "partial_focus_title_match"
+          ],
+          "editorial_quality_flags": [],
+          "exact_focus_title_overlap": 2,
+          "exact_focus_token_count": 13,
+          "focus_overlap": 2,
+          "article_overlap": 10,
           "fallback_reason": "",
           "fallback_display_mode": "",
           "region_restricted_us_uk": false
@@ -1346,13 +1352,13 @@
       },
       "citation_balance_grants_authority": false,
       "content_distinctiveness": {
-        "tokens": 4141,
-        "type_token_ratio": 0.1838,
+        "tokens": 4146,
+        "type_token_ratio": 0.1855,
         "prose_sentences": 107,
         "distinct_prose_sentences": 101,
         "worst_repeated_sentence": "the evidence available for this page did not verify 2026 per kwh rates  confirm off peak windows  rates  export terms and eligibility with the supplier before s",
         "worst_repeat_count": 1,
-        "repeated_span_token_share": 0.1666,
+        "repeated_span_token_share": 0.1664,
         "judged": true,
         "filler_suspect": false
       },
@@ -1363,20 +1369,20 @@
       "basename": "solar_panels_and_home_batteries_fo_ab6768_faq_e75bc0",
       "title": "Solar panels and home batteries: common questions and myths",
       "permalink": "/faq-and-myths/",
-      "word_count": 3094,
+      "word_count": 3042,
       "word_count_source": "joined_page_body_lines_visible_text",
-      "word_count_input_sha256": "1710785f27c0220844d4346104e05e785a74c83223978bfb3beddbc29f7acf46",
-      "char_count": 48173,
-      "readability_grade": 19.557450311146336,
-      "line_count": 78,
+      "word_count_input_sha256": "4d8ace965a46c08aa568a85994fb8733fe86e96e00aa1a1a8ae954dfe07f914d",
+      "char_count": 46591,
+      "readability_grade": 19.14405856316944,
+      "line_count": 77,
       "heading_count": 6,
       "h2_count": 6,
       "h3_count": 0,
       "endnote_heading_count": 1,
       "footnote_definition_count": 0,
       "numbered_endnote_count": 9,
-      "url_count": 120,
-      "youtube_embed_count": 3,
+      "url_count": 115,
+      "youtube_embed_count": 2,
       "content_enhancement_panel_count": 0,
       "content_callout_panel_count": 0,
       "takeaway_panel_count": 0,
@@ -1401,14 +1407,14 @@
       "source_conflict_status": "no_conflict_signals",
       "source_conflict_signal_count": 0,
       "source_conflict_unattributed_count": 0,
-      "source_conflict_sentences_below_floor": 2,
+      "source_conflict_sentences_below_floor": 1,
       "source_conflict_conflict_signals_below_floor": 0,
       "source_labels_outside_conflict_sentences": 2,
-      "markup_spans_removed": 513,
-      "markup_chars_removed": 24208,
+      "markup_spans_removed": 482,
+      "markup_chars_removed": 23052,
       "source_conflict_uncertainty_marked_count": 0,
       "source_conflict_uncertainty_hedges_outside_count": 0,
-      "surface_chars_removed": 35097,
+      "surface_chars_removed": 33519,
       "reference_block_sentences_removed": 36,
       "reference_block_source_labels_removed": 0,
       "doi_destinations_checked": 0,
@@ -1422,24 +1428,23 @@
       "commercial_landing_marker": false,
       "commercial_unit_count": 0,
       "commercial_unit_density_per_1k": 0.0,
-      "commercial_word_count": 3094,
+      "commercial_word_count": 3042,
       "measurement": "measured_clear",
       "measurement_reason": "",
       "density_word_count_basis": {
         "field": "commercial_word_count",
         "source": "count_visible_words",
-        "raw_word_count": 3094
+        "raw_word_count": 3042
       },
       "density_unit_count_basis": {
         "field": "commercial_unit_count",
         "source": "count_commercial_units",
         "definition": "marked_elements"
       },
-      "selected_youtube_video_count": 3,
+      "selected_youtube_video_count": 2,
       "selected_youtube_video_ids": [
         "EYeHB3CC9L8",
-        "PwJsmmt4cdo",
-        "HLsz18oXEgo"
+        "e3QvXI9s-Rg"
       ],
       "selected_youtube_videos": [
         {
@@ -1472,15 +1477,15 @@
           "region_restricted_us_uk": false
         },
         {
-          "vid_id": "PwJsmmt4cdo",
-          "title": "Can Plug-in Solar Work With Existing Solar & Batteries?",
+          "vid_id": "e3QvXI9s-Rg",
+          "title": "Home Battery Storage - What They Don't Want You to Know",
           "source_kind": "panel_main",
           "origin": "public_youtube_search_fallback",
-          "selection_score": 1.95,
-          "selection_adjusted_score": 1.95,
+          "selection_score": 1.12,
+          "selection_adjusted_score": 1.12,
           "selection_score_breakdown": {
             "source": 1.8,
-            "relevance": 3.6,
+            "relevance": 2.77,
             "relevance_floor": -3.45,
             "popularity": 0.0,
             "channel": 0.0,
@@ -1494,41 +1499,10 @@
             "partial_focus_title_match"
           ],
           "editorial_quality_flags": [],
-          "exact_focus_title_overlap": 2,
+          "exact_focus_title_overlap": 1,
           "exact_focus_token_count": 10,
-          "focus_overlap": 2,
-          "article_overlap": 7,
-          "fallback_reason": "",
-          "fallback_display_mode": "",
-          "region_restricted_us_uk": false
-        },
-        {
-          "vid_id": "HLsz18oXEgo",
-          "title": "100W Flexible Vs 100W Rigid Solar Panels | Don't Buy Until You Watch!",
-          "source_kind": "panel_main",
-          "origin": "public_youtube_search_fallback",
-          "selection_score": 1.95,
-          "selection_adjusted_score": 1.95,
-          "selection_score_breakdown": {
-            "source": 1.8,
-            "relevance": 3.6,
-            "relevance_floor": -3.45,
-            "popularity": 0.0,
-            "channel": 0.0,
-            "age": 0.0,
-            "duration": 0.0,
-            "language": 0.0,
-            "editorial_quality": 0.0,
-            "traction_floor": 0.0
-          },
-          "relevance_floor_flags": [
-            "partial_focus_title_match"
-          ],
-          "editorial_quality_flags": [],
-          "exact_focus_title_overlap": 2,
-          "exact_focus_token_count": 10,
-          "focus_overlap": 2,
-          "article_overlap": 6,
+          "focus_overlap": 1,
+          "article_overlap": 4,
           "fallback_reason": "",
           "fallback_display_mode": "",
           "region_restricted_us_uk": false
@@ -1617,13 +1591,13 @@
       },
       "citation_balance_grants_authority": false,
       "content_distinctiveness": {
-        "tokens": 3305,
-        "type_token_ratio": 0.1837,
-        "prose_sentences": 91,
-        "distinct_prose_sentences": 90,
+        "tokens": 3250,
+        "type_token_ratio": 0.1843,
+        "prose_sentences": 86,
+        "distinct_prose_sentences": 86,
         "worst_repeated_sentence": "verdict solar can be a sound long term purchase for a suitable home  but common myths about weather  roof damage  maintenance and guaranteed payback lead househ",
         "worst_repeat_count": 1,
-        "repeated_span_token_share": 0.0651,
+        "repeated_span_token_share": 0.0662,
         "judged": true,
         "filler_suspect": false
       },
@@ -1634,11 +1608,11 @@
       "basename": "solar_panels_and_home_batteries_fo_ab6768_flats_renters_and_leaseholders_99c8e7",
       "title": "Solar panels and batteries for flats, renters and leaseholders in the UK",
       "permalink": "/solar-panels-and-batteries-for-flats/",
-      "word_count": 4146,
+      "word_count": 4151,
       "word_count_source": "joined_page_body_lines_visible_text",
-      "word_count_input_sha256": "31428ff62a3926e73a067753916d74c29db6934ab36c134a0e82d12dd2bf9f14",
-      "char_count": 54128,
-      "readability_grade": 19.5187493275868,
+      "word_count_input_sha256": "eb927200675c968a19eef56961710c427672ec4c333e1c3701ef446a8dafff2d",
+      "char_count": 54152,
+      "readability_grade": 19.452757757118828,
       "line_count": 104,
       "heading_count": 9,
       "h2_count": 9,
@@ -1675,11 +1649,11 @@
       "source_conflict_sentences_below_floor": 4,
       "source_conflict_conflict_signals_below_floor": 0,
       "source_labels_outside_conflict_sentences": 2,
-      "markup_spans_removed": 493,
-      "markup_chars_removed": 23362,
+      "markup_spans_removed": 495,
+      "markup_chars_removed": 23383,
       "source_conflict_uncertainty_marked_count": 0,
       "source_conflict_uncertainty_hedges_outside_count": 1,
-      "surface_chars_removed": 34487,
+      "surface_chars_removed": 34511,
       "reference_block_sentences_removed": 51,
       "reference_block_source_labels_removed": 0,
       "doi_destinations_checked": 0,
@@ -1693,13 +1667,13 @@
       "commercial_landing_marker": false,
       "commercial_unit_count": 0,
       "commercial_unit_density_per_1k": 0.0,
-      "commercial_word_count": 4146,
+      "commercial_word_count": 4151,
       "measurement": "measured_clear",
       "measurement_reason": "",
       "density_word_count_basis": {
         "field": "commercial_word_count",
         "source": "count_visible_words",
-        "raw_word_count": 4146
+        "raw_word_count": 4151
       },
       "density_unit_count_basis": {
         "field": "commercial_unit_count",
@@ -1708,40 +1682,11 @@
       },
       "selected_youtube_video_count": 3,
       "selected_youtube_video_ids": [
-        "J6Q1F2peyag",
         "EYeHB3CC9L8",
-        "6cIfWXPoN4I"
+        "C5uTWDH4bb8",
+        "e3QvXI9s-Rg"
       ],
       "selected_youtube_videos": [
-        {
-          "vid_id": "J6Q1F2peyag",
-          "title": "Duracell Battery for Solar Panels & Inverter Review | Full Duracell Energy Ecosystem Upvolt Energy",
-          "source_kind": "panel_main",
-          "origin": "public_youtube_search_fallback",
-          "selection_score": 5.4,
-          "selection_adjusted_score": 5.4,
-          "selection_score_breakdown": {
-            "source": 1.8,
-            "relevance": 3.6,
-            "relevance_floor": 0.0,
-            "popularity": 0.0,
-            "channel": 0.0,
-            "age": 0.0,
-            "duration": 0.0,
-            "language": 0.0,
-            "editorial_quality": 0.0,
-            "traction_floor": 0.0
-          },
-          "relevance_floor_flags": [],
-          "editorial_quality_flags": [],
-          "exact_focus_title_overlap": 3,
-          "exact_focus_token_count": 12,
-          "focus_overlap": 3,
-          "article_overlap": 12,
-          "fallback_reason": "",
-          "fallback_display_mode": "",
-          "region_restricted_us_uk": false
-        },
         {
           "vid_id": "EYeHB3CC9L8",
           "title": "Basic Solar Components & How They Work - Solar Panels, Inverter, Batteries, & More Explained (Ep. 2)",
@@ -1772,16 +1717,16 @@
           "region_restricted_us_uk": false
         },
         {
-          "vid_id": "6cIfWXPoN4I",
-          "title": "My parents\u2019 house now decides when to buy electricity",
+          "vid_id": "C5uTWDH4bb8",
+          "title": "STOP Buying HUGE Home Batteries Until You Watch This | Sigenergy SigenStor Review 2026",
           "source_kind": "panel_main",
           "origin": "public_youtube_search_fallback",
-          "selection_score": 4.47,
-          "selection_adjusted_score": 4.47,
+          "selection_score": 1.95,
+          "selection_adjusted_score": 1.95,
           "selection_score_breakdown": {
             "source": 1.8,
-            "relevance": 3.42,
-            "relevance_floor": -0.75,
+            "relevance": 3.6,
+            "relevance_floor": -3.45,
             "popularity": 0.0,
             "channel": 0.0,
             "age": 0.0,
@@ -1791,13 +1736,44 @@
             "traction_floor": 0.0
           },
           "relevance_floor_flags": [
-            "no_focus_title_match"
+            "partial_focus_title_match"
           ],
           "editorial_quality_flags": [],
-          "exact_focus_title_overlap": 0,
+          "exact_focus_title_overlap": 2,
           "exact_focus_token_count": 12,
-          "focus_overlap": 0,
+          "focus_overlap": 2,
           "article_overlap": 9,
+          "fallback_reason": "",
+          "fallback_display_mode": "",
+          "region_restricted_us_uk": false
+        },
+        {
+          "vid_id": "e3QvXI9s-Rg",
+          "title": "Home Battery Storage - What They Don't Want You to Know",
+          "source_kind": "panel_main",
+          "origin": "public_youtube_search_fallback",
+          "selection_score": 1.88,
+          "selection_adjusted_score": 1.88,
+          "selection_score_breakdown": {
+            "source": 1.8,
+            "relevance": 3.53,
+            "relevance_floor": -3.45,
+            "popularity": 0.0,
+            "channel": 0.0,
+            "age": 0.0,
+            "duration": 0.0,
+            "language": 0.0,
+            "editorial_quality": 0.0,
+            "traction_floor": 0.0
+          },
+          "relevance_floor_flags": [
+            "partial_focus_title_match"
+          ],
+          "editorial_quality_flags": [],
+          "exact_focus_title_overlap": 1,
+          "exact_focus_token_count": 12,
+          "focus_overlap": 1,
+          "article_overlap": 6,
           "fallback_reason": "",
           "fallback_display_mode": "",
           "region_restricted_us_uk": false
@@ -1882,13 +1858,13 @@
       },
       "citation_balance_grants_authority": false,
       "content_distinctiveness": {
-        "tokens": 4445,
-        "type_token_ratio": 0.1807,
-        "prose_sentences": 105,
-        "distinct_prose_sentences": 105,
+        "tokens": 4456,
+        "type_token_ratio": 0.1811,
+        "prose_sentences": 106,
+        "distinct_prose_sentences": 106,
         "worst_repeated_sentence": "only pursue rooftop solar if the freeholder or landlord leads it and shared metering and export arrangements are settled best for flat owners and renters with a",
         "worst_repeat_count": 1,
-        "repeated_span_token_share": 0.0517,
+        "repeated_span_token_share": 0.0516,
         "judged": true,
         "filler_suspect": false
       },
@@ -1899,11 +1875,11 @@
       "basename": "solar_panels_and_home_batteries_fo_ab6768_glossary_407257",
       "title": "Solar and home battery glossary: key terms, units and standards",
       "permalink": "/solar-and-home-battery-glossary-key/",
-      "word_count": 2577,
+      "word_count": 2576,
       "word_count_source": "joined_page_body_lines_visible_text",
-      "word_count_input_sha256": "ff2a7f1af0214060464e9dfe695c5f6772db3275a3f7ec5e36a6947318b2f547",
-      "char_count": 40431,
-      "readability_grade": 19.607438984620604,
+      "word_count_input_sha256": "ea8b0f0bdddc7d95ea21cbd82b41447424dafc22ae32edaaa4ffc9bb5c1ecb6c",
+      "char_count": 40386,
+      "readability_grade": 19.51008590394377,
       "line_count": 113,
       "heading_count": 6,
       "h2_count": 6,
@@ -1941,10 +1917,10 @@
       "source_conflict_conflict_signals_below_floor": 0,
       "source_labels_outside_conflict_sentences": 2,
       "markup_spans_removed": 473,
-      "markup_chars_removed": 19551,
+      "markup_chars_removed": 19542,
       "source_conflict_uncertainty_marked_count": 0,
       "source_conflict_uncertainty_hedges_outside_count": 0,
-      "surface_chars_removed": 28178,
+      "surface_chars_removed": 28133,
       "reference_block_sentences_removed": 45,
       "reference_block_source_labels_removed": 0,
       "doi_destinations_checked": 0,
@@ -1958,13 +1934,13 @@
       "commercial_landing_marker": false,
       "commercial_unit_count": 0,
       "commercial_unit_density_per_1k": 0.0,
-      "commercial_word_count": 2577,
+      "commercial_word_count": 2576,
       "measurement": "measured_clear",
       "measurement_reason": "",
       "density_word_count_basis": {
         "field": "commercial_word_count",
         "source": "count_visible_words",
-        "raw_word_count": 2577
+        "raw_word_count": 2576
       },
       "density_unit_count_basis": {
         "field": "commercial_unit_count",
@@ -1973,40 +1949,11 @@
       },
       "selected_youtube_video_count": 3,
       "selected_youtube_video_ids": [
-        "J6Q1F2peyag",
         "EYeHB3CC9L8",
-        "6cIfWXPoN4I"
+        "C5uTWDH4bb8",
+        "e3QvXI9s-Rg"
       ],
       "selected_youtube_videos": [
-        {
-          "vid_id": "J6Q1F2peyag",
-          "title": "Duracell Battery for Solar Panels & Inverter Review | Full Duracell Energy Ecosystem Upvolt Energy",
-          "source_kind": "panel_main",
-          "origin": "public_youtube_search_fallback",
-          "selection_score": 5.4,
-          "selection_adjusted_score": 5.4,
-          "selection_score_breakdown": {
-            "source": 1.8,
-            "relevance": 3.6,
-            "relevance_floor": 0.0,
-            "popularity": 0.0,
-            "channel": 0.0,
-            "age": 0.0,
-            "duration": 0.0,
-            "language": 0.0,
-            "editorial_quality": 0.0,
-            "traction_floor": 0.0
-          },
-          "relevance_floor_flags": [],
-          "editorial_quality_flags": [],
-          "exact_focus_title_overlap": 3,
-          "exact_focus_token_count": 9,
-          "focus_overlap": 3,
-          "article_overlap": 13,
-          "fallback_reason": "",
-          "fallback_display_mode": "",
-          "region_restricted_us_uk": false
-        },
         {
           "vid_id": "EYeHB3CC9L8",
           "title": "Basic Solar Components & How They Work - Solar Panels, Inverter, Batteries, & More Explained (Ep. 2)",
@@ -2037,16 +1984,16 @@
           "region_restricted_us_uk": false
         },
         {
-          "vid_id": "6cIfWXPoN4I",
-          "title": "My parents\u2019 house now decides when to buy electricity",
+          "vid_id": "C5uTWDH4bb8",
+          "title": "STOP Buying HUGE Home Batteries Until You Watch This | Sigenergy SigenStor Review 2026",
           "source_kind": "panel_main",
           "origin": "public_youtube_search_fallback",
-          "selection_score": 3.71,
-          "selection_adjusted_score": 3.71,
+          "selection_score": 1.95,
+          "selection_adjusted_score": 1.95,
           "selection_score_breakdown": {
             "source": 1.8,
-            "relevance": 2.66,
-            "relevance_floor": -0.75,
+            "relevance": 3.6,
+            "relevance_floor": -3.45,
             "popularity": 0.0,
             "channel": 0.0,
             "age": 0.0,
@@ -2056,13 +2003,44 @@
             "traction_floor": 0.0
           },
           "relevance_floor_flags": [
-            "no_focus_title_match"
+            "partial_focus_title_match"
           ],
           "editorial_quality_flags": [],
-          "exact_focus_title_overlap": 0,
+          "exact_focus_title_overlap": 2,
           "exact_focus_token_count": 9,
-          "focus_overlap": 0,
-          "article_overlap": 7,
+          "focus_overlap": 2,
+          "article_overlap": 11,
+          "fallback_reason": "",
+          "fallback_display_mode": "",
+          "region_restricted_us_uk": false
+        },
+        {
+          "vid_id": "e3QvXI9s-Rg",
+          "title": "Home Battery Storage - What They Don't Want You to Know",
+          "source_kind": "panel_main",
+          "origin": "public_youtube_search_fallback",
+          "selection_score": 1.88,
+          "selection_adjusted_score": 1.88,
+          "selection_score_breakdown": {
+            "source": 1.8,
+            "relevance": 3.53,
+            "relevance_floor": -3.45,
+            "popularity": 0.0,
+            "channel": 0.0,
+            "age": 0.0,
+            "duration": 0.0,
+            "language": 0.0,
+            "editorial_quality": 0.0,
+            "traction_floor": 0.0
+          },
+          "relevance_floor_flags": [
+            "partial_focus_title_match"
+          ],
+          "editorial_quality_flags": [],
+          "exact_focus_title_overlap": 1,
+          "exact_focus_token_count": 9,
+          "focus_overlap": 1,
+          "article_overlap": 6,
           "fallback_reason": "",
           "fallback_display_mode": "",
           "region_restricted_us_uk": false
@@ -2151,8 +2129,8 @@
       },
       "citation_balance_grants_authority": false,
       "content_distinctiveness": {
-        "tokens": 2749,
-        "type_token_ratio": 0.235,
+        "tokens": 2754,
+        "type_token_ratio": 0.2364,
         "prose_sentences": 95,
         "distinct_prose_sentences": 95,
         "worst_repeated_sentence": "verdict most quote errors and misunderstandings come down to a handful of unit and term confusions  kw versus kwh  nameplate versus usable capacity  generation ",
@@ -2168,11 +2146,11 @@
       "basename": "solar_panels_and_home_batteries_fo_ab6768_grants_vat_and_export_payments_480d3b",
       "title": "Grants, VAT relief and export payments for solar and batteries in the UK in 2026",
       "permalink": "/grants-vat-relief-and-export-payments/",
-      "word_count": 3791,
+      "word_count": 3799,
       "word_count_source": "joined_page_body_lines_visible_text",
-      "word_count_input_sha256": "7afefd2bed293d2e5dd10e94d59ad9cc909a8a0282dba26f2567ad12a6657fe9",
-      "char_count": 40389,
-      "readability_grade": 21.688264639039307,
+      "word_count_input_sha256": "42f6b58f540b14b209bdfb315e703a5e55a212f867af44d413130a5e0294cee4",
+      "char_count": 40401,
+      "readability_grade": 21.642741295478682,
       "line_count": 95,
       "heading_count": 8,
       "h2_count": 8,
@@ -2210,10 +2188,10 @@
       "source_conflict_conflict_signals_below_floor": 0,
       "source_labels_outside_conflict_sentences": 2,
       "markup_spans_removed": 315,
-      "markup_chars_removed": 12390,
+      "markup_chars_removed": 12399,
       "source_conflict_uncertainty_marked_count": 0,
       "source_conflict_uncertainty_hedges_outside_count": 0,
-      "surface_chars_removed": 18999,
+      "surface_chars_removed": 19011,
       "reference_block_sentences_removed": 36,
       "reference_block_source_labels_removed": 0,
       "doi_destinations_checked": 0,
@@ -2227,13 +2205,13 @@
       "commercial_landing_marker": false,
       "commercial_unit_count": 0,
       "commercial_unit_density_per_1k": 0.0,
-      "commercial_word_count": 3791,
+      "commercial_word_count": 3799,
       "measurement": "measured_clear",
       "measurement_reason": "",
       "density_word_count_basis": {
         "field": "commercial_word_count",
         "source": "count_visible_words",
-        "raw_word_count": 3791
+        "raw_word_count": 3799
       },
       "density_unit_count_basis": {
         "field": "commercial_unit_count",
@@ -2242,40 +2220,11 @@
       },
       "selected_youtube_video_count": 3,
       "selected_youtube_video_ids": [
-        "J6Q1F2peyag",
         "EYeHB3CC9L8",
-        "6cIfWXPoN4I"
+        "C5uTWDH4bb8",
+        "e3QvXI9s-Rg"
       ],
       "selected_youtube_videos": [
-        {
-          "vid_id": "J6Q1F2peyag",
-          "title": "Duracell Battery for Solar Panels & Inverter Review | Full Duracell Energy Ecosystem Upvolt Energy",
-          "source_kind": "panel_main",
-          "origin": "public_youtube_search_fallback",
-          "selection_score": 5.4,
-          "selection_adjusted_score": 5.4,
-          "selection_score_breakdown": {
-            "source": 1.8,
-            "relevance": 3.6,
-            "relevance_floor": 0.0,
-            "popularity": 0.0,
-            "channel": 0.0,
-            "age": 0.0,
-            "duration": 0.0,
-            "language": 0.0,
-            "editorial_quality": 0.0,
-            "traction_floor": 0.0
-          },
-          "relevance_floor_flags": [],
-          "editorial_quality_flags": [],
-          "exact_focus_title_overlap": 3,
-          "exact_focus_token_count": 13,
-          "focus_overlap": 3,
-          "article_overlap": 11,
-          "fallback_reason": "",
-          "fallback_display_mode": "",
-          "region_restricted_us_uk": false
-        },
         {
           "vid_id": "EYeHB3CC9L8",
           "title": "Basic Solar Components & How They Work - Solar Panels, Inverter, Batteries, & More Explained (Ep. 2)",
@@ -2306,16 +2255,16 @@
           "region_restricted_us_uk": false
         },
         {
-          "vid_id": "6cIfWXPoN4I",
-          "title": "My parents\u2019 house now decides when to buy electricity",
+          "vid_id": "C5uTWDH4bb8",
+          "title": "STOP Buying HUGE Home Batteries Until You Watch This | Sigenergy SigenStor Review 2026",
           "source_kind": "panel_main",
           "origin": "public_youtube_search_fallback",
-          "selection_score": 4.65,
-          "selection_adjusted_score": 4.65,
+          "selection_score": 1.95,
+          "selection_adjusted_score": 1.95,
           "selection_score_breakdown": {
             "source": 1.8,
             "relevance": 3.6,
-            "relevance_floor": -0.75,
+            "relevance_floor": -3.45,
             "popularity": 0.0,
             "channel": 0.0,
             "age": 0.0,
@@ -2325,13 +2274,44 @@
             "traction_floor": 0.0
           },
           "relevance_floor_flags": [
-            "no_focus_title_match"
+            "partial_focus_title_match"
           ],
           "editorial_quality_flags": [],
-          "exact_focus_title_overlap": 0,
+          "exact_focus_title_overlap": 2,
           "exact_focus_token_count": 13,
-          "focus_overlap": 0,
-          "article_overlap": 10,
+          "focus_overlap": 2,
+          "article_overlap": 9,
+          "fallback_reason": "",
+          "fallback_display_mode": "",
+          "region_restricted_us_uk": false
+        },
+        {
+          "vid_id": "e3QvXI9s-Rg",
+          "title": "Home Battery Storage - What They Don't Want You to Know",
+          "source_kind": "panel_main",
+          "origin": "public_youtube_search_fallback",
+          "selection_score": 1.88,
+          "selection_adjusted_score": 1.88,
+          "selection_score_breakdown": {
+            "source": 1.8,
+            "relevance": 3.53,
+            "relevance_floor": -3.45,
+            "popularity": 0.0,
+            "channel": 0.0,
+            "age": 0.0,
+            "duration": 0.0,
+            "language": 0.0,
+            "editorial_quality": 0.0,
+            "traction_floor": 0.0
+          },
+          "relevance_floor_flags": [
+            "partial_focus_title_match"
+          ],
+          "editorial_quality_flags": [],
+          "exact_focus_title_overlap": 1,
+          "exact_focus_token_count": 13,
+          "focus_overlap": 1,
+          "article_overlap": 6,
           "fallback_reason": "",
           "fallback_display_mode": "",
           "region_restricted_us_uk": false
@@ -2428,13 +2408,13 @@
       },
       "citation_balance_grants_authority": false,
       "content_distinctiveness": {
-        "tokens": 3953,
+        "tokens": 3968,
         "type_token_ratio": 0.2029,
         "prose_sentences": 101,
         "distinct_prose_sentences": 100,
         "worst_repeated_sentence": "rates vary by supplier and change over time  the evidence available for this page did not verify current per kwh figures  so confirm rates  contract length and ",
         "worst_repeat_count": 1,
-        "repeated_span_token_share": 0.1776,
+        "repeated_span_token_share": 0.1769,
         "judged": true,
         "filler_suspect": false
       },
@@ -2445,11 +2425,11 @@
       "basename": "solar_panels_and_home_batteries_fo_ab6768_how_solar_and_batteries_work_43db30",
       "title": "How solar panels and home batteries work in a UK home",
       "permalink": "/how-solar-panels-and-home-batteries-work/",
-      "word_count": 3641,
+      "word_count": 3640,
       "word_count_source": "joined_page_body_lines_visible_text",
-      "word_count_input_sha256": "6b20e5f20b8e967ae1ec4ee52b76033a1ae03ec0da761330008e6853918a98a1",
-      "char_count": 48235,
-      "readability_grade": 18.8261335531126,
+      "word_count_input_sha256": "a706082a58e86ee94ae7d1ca9761efab0f02bf81da0c8e778206d5720c8cdf76",
+      "char_count": 48190,
+      "readability_grade": 18.749310687232725,
       "line_count": 85,
       "heading_count": 8,
       "h2_count": 8,
@@ -2487,10 +2467,10 @@
       "source_conflict_conflict_signals_below_floor": 0,
       "source_labels_outside_conflict_sentences": 2,
       "markup_spans_removed": 477,
-      "markup_chars_removed": 21195,
+      "markup_chars_removed": 21186,
       "source_conflict_uncertainty_marked_count": 0,
       "source_conflict_uncertainty_hedges_outside_count": 0,
-      "surface_chars_removed": 31202,
+      "surface_chars_removed": 31157,
       "reference_block_sentences_removed": 56,
       "reference_block_source_labels_removed": 0,
       "doi_destinations_checked": 0,
@@ -2504,13 +2484,13 @@
       "commercial_landing_marker": false,
       "commercial_unit_count": 0,
       "commercial_unit_density_per_1k": 0.0,
-      "commercial_word_count": 3641,
+      "commercial_word_count": 3640,
       "measurement": "measured_clear",
       "measurement_reason": "",
       "density_word_count_basis": {
         "field": "commercial_word_count",
         "source": "count_visible_words",
-        "raw_word_count": 3641
+        "raw_word_count": 3640
       },
       "density_unit_count_basis": {
         "field": "commercial_unit_count",
@@ -2519,40 +2499,11 @@
       },
       "selected_youtube_video_count": 3,
       "selected_youtube_video_ids": [
-        "J6Q1F2peyag",
         "EYeHB3CC9L8",
-        "6cIfWXPoN4I"
+        "e3QvXI9s-Rg",
+        "C5uTWDH4bb8"
       ],
       "selected_youtube_videos": [
-        {
-          "vid_id": "J6Q1F2peyag",
-          "title": "Duracell Battery for Solar Panels & Inverter Review | Full Duracell Energy Ecosystem Upvolt Energy",
-          "source_kind": "panel_main",
-          "origin": "public_youtube_search_fallback",
-          "selection_score": 5.4,
-          "selection_adjusted_score": 5.4,
-          "selection_score_breakdown": {
-            "source": 1.8,
-            "relevance": 3.6,
-            "relevance_floor": 0.0,
-            "popularity": 0.0,
-            "channel": 0.0,
-            "age": 0.0,
-            "duration": 0.0,
-            "language": 0.0,
-            "editorial_quality": 0.0,
-            "traction_floor": 0.0
-          },
-          "relevance_floor_flags": [],
-          "editorial_quality_flags": [],
-          "exact_focus_title_overlap": 3,
-          "exact_focus_token_count": 11,
-          "focus_overlap": 3,
-          "article_overlap": 14,
-          "fallback_reason": "",
-          "fallback_display_mode": "",
-          "region_restricted_us_uk": false
-        },
         {
           "vid_id": "EYeHB3CC9L8",
           "title": "Basic Solar Components & How They Work - Solar Panels, Inverter, Batteries, & More Explained (Ep. 2)",
@@ -2583,16 +2534,16 @@
           "region_restricted_us_uk": false
         },
         {
-          "vid_id": "6cIfWXPoN4I",
-          "title": "My parents\u2019 house now decides when to buy electricity",
+          "vid_id": "e3QvXI9s-Rg",
+          "title": "Home Battery Storage - What They Don't Want You to Know",
           "source_kind": "panel_main",
           "origin": "public_youtube_search_fallback",
-          "selection_score": 4.65,
-          "selection_adjusted_score": 4.65,
+          "selection_score": 1.95,
+          "selection_adjusted_score": 1.95,
           "selection_score_breakdown": {
             "source": 1.8,
             "relevance": 3.6,
-            "relevance_floor": -0.75,
+            "relevance_floor": -3.45,
             "popularity": 0.0,
             "channel": 0.0,
             "age": 0.0,
@@ -2602,13 +2553,44 @@
             "traction_floor": 0.0
           },
           "relevance_floor_flags": [
-            "no_focus_title_match"
+            "partial_focus_title_match"
           ],
           "editorial_quality_flags": [],
-          "exact_focus_title_overlap": 0,
+          "exact_focus_title_overlap": 1,
           "exact_focus_token_count": 11,
-          "focus_overlap": 0,
-          "article_overlap": 18,
+          "focus_overlap": 1,
+          "article_overlap": 10,
+          "fallback_reason": "",
+          "fallback_display_mode": "",
+          "region_restricted_us_uk": false
+        },
+        {
+          "vid_id": "C5uTWDH4bb8",
+          "title": "STOP Buying HUGE Home Batteries Until You Watch This | Sigenergy SigenStor Review 2026",
+          "source_kind": "panel_main",
+          "origin": "public_youtube_search_fallback",
+          "selection_score": 1.95,
+          "selection_adjusted_score": 1.95,
+          "selection_score_breakdown": {
+            "source": 1.8,
+            "relevance": 3.6,
+            "relevance_floor": -3.45,
+            "popularity": 0.0,
+            "channel": 0.0,
+            "age": 0.0,
+            "duration": 0.0,
+            "language": 0.0,
+            "editorial_quality": 0.0,
+            "traction_floor": 0.0
+          },
+          "relevance_floor_flags": [
+            "partial_focus_title_match"
+          ],
+          "editorial_quality_flags": [],
+          "exact_focus_title_overlap": 2,
+          "exact_focus_token_count": 11,
+          "focus_overlap": 2,
+          "article_overlap": 10,
           "fallback_reason": "",
           "fallback_display_mode": "",
           "region_restricted_us_uk": false
@@ -2699,13 +2681,13 @@
       },
       "citation_balance_grants_authority": false,
       "content_distinctiveness": {
-        "tokens": 3930,
-        "type_token_ratio": 0.1941,
+        "tokens": 3935,
+        "type_token_ratio": 0.1959,
         "prose_sentences": 99,
         "distinct_prose_sentences": 98,
         "worst_repeated_sentence": "verdict a rooftop solar pv system is the core generator  a home battery is an optional time shifting device  not a second source of electricity recommendation s",
         "worst_repeat_count": 1,
-        "repeated_span_token_share": 0.0349,
+        "repeated_span_token_share": 0.0348,
         "judged": true,
         "filler_suspect": false
       },
@@ -2716,11 +2698,11 @@
       "basename": "solar_panels_and_home_batteries_fo_ab6768_installers_mcs_and_scams_a9ca4f",
       "title": "Choosing a solar installer: MCS certification, warranties and avoiding scams",
       "permalink": "/choosing-an-installer/",
-      "word_count": 3994,
+      "word_count": 3984,
       "word_count_source": "joined_page_body_lines_visible_text",
-      "word_count_input_sha256": "58952011933ba88a97a2765ab35f26e58451c648b2927b9e027b0e91aa78d598",
-      "char_count": 52311,
-      "readability_grade": 20.36568913612403,
+      "word_count_input_sha256": "72f03c42805a2a685c2cba6f70083ba063410825563d4e00407e5d58d09bcb8d",
+      "char_count": 52209,
+      "readability_grade": 20.2665190645552,
       "line_count": 117,
       "heading_count": 9,
       "h2_count": 9,
@@ -2758,10 +2740,10 @@
       "source_conflict_conflict_signals_below_floor": 0,
       "source_labels_outside_conflict_sentences": 0,
       "markup_spans_removed": 501,
-      "markup_chars_removed": 21607,
+      "markup_chars_removed": 21580,
       "source_conflict_uncertainty_marked_count": 0,
       "source_conflict_uncertainty_hedges_outside_count": 1,
-      "surface_chars_removed": 31412,
+      "surface_chars_removed": 31310,
       "reference_block_sentences_removed": 61,
       "reference_block_source_labels_removed": 0,
       "doi_destinations_checked": 0,
@@ -2775,13 +2757,13 @@
       "commercial_landing_marker": false,
       "commercial_unit_count": 0,
       "commercial_unit_density_per_1k": 0.0,
-      "commercial_word_count": 3994,
+      "commercial_word_count": 3984,
       "measurement": "measured_clear",
       "measurement_reason": "",
       "density_word_count_basis": {
         "field": "commercial_word_count",
         "source": "count_visible_words",
-        "raw_word_count": 3994
+        "raw_word_count": 3984
       },
       "density_unit_count_basis": {
         "field": "commercial_unit_count",
@@ -2790,40 +2772,11 @@
       },
       "selected_youtube_video_count": 3,
       "selected_youtube_video_ids": [
-        "J6Q1F2peyag",
         "EYeHB3CC9L8",
-        "6cIfWXPoN4I"
+        "e3QvXI9s-Rg",
+        "C5uTWDH4bb8"
       ],
       "selected_youtube_videos": [
-        {
-          "vid_id": "J6Q1F2peyag",
-          "title": "Duracell Battery for Solar Panels & Inverter Review | Full Duracell Energy Ecosystem Upvolt Energy",
-          "source_kind": "panel_main",
-          "origin": "public_youtube_search_fallback",
-          "selection_score": 5.4,
-          "selection_adjusted_score": 5.4,
-          "selection_score_breakdown": {
-            "source": 1.8,
-            "relevance": 3.6,
-            "relevance_floor": 0.0,
-            "popularity": 0.0,
-            "channel": 0.0,
-            "age": 0.0,
-            "duration": 0.0,
-            "language": 0.0,
-            "editorial_quality": 0.0,
-            "traction_floor": 0.0
-          },
-          "relevance_floor_flags": [],
-          "editorial_quality_flags": [],
-          "exact_focus_title_overlap": 3,
-          "exact_focus_token_count": 12,
-          "focus_overlap": 3,
-          "article_overlap": 14,
-          "fallback_reason": "",
-          "fallback_display_mode": "",
-          "region_restricted_us_uk": false
-        },
         {
           "vid_id": "EYeHB3CC9L8",
           "title": "Basic Solar Components & How They Work - Solar Panels, Inverter, Batteries, & More Explained (Ep. 2)",
@@ -2854,16 +2807,16 @@
           "region_restricted_us_uk": false
         },
         {
-          "vid_id": "6cIfWXPoN4I",
-          "title": "My parents\u2019 house now decides when to buy electricity",
+          "vid_id": "e3QvXI9s-Rg",
+          "title": "Home Battery Storage - What They Don't Want You to Know",
           "source_kind": "panel_main",
           "origin": "public_youtube_search_fallback",
-          "selection_score": 4.65,
-          "selection_adjusted_score": 4.65,
+          "selection_score": 1.95,
+          "selection_adjusted_score": 1.95,
           "selection_score_breakdown": {
             "source": 1.8,
             "relevance": 3.6,
-            "relevance_floor": -0.75,
+            "relevance_floor": -3.45,
             "popularity": 0.0,
             "channel": 0.0,
             "age": 0.0,
@@ -2873,13 +2826,44 @@
             "traction_floor": 0.0
           },
           "relevance_floor_flags": [
-            "no_focus_title_match"
+            "partial_focus_title_match"
           ],
           "editorial_quality_flags": [],
-          "exact_focus_title_overlap": 0,
+          "exact_focus_title_overlap": 1,
           "exact_focus_token_count": 12,
-          "focus_overlap": 0,
-          "article_overlap": 13,
+          "focus_overlap": 1,
+          "article_overlap": 9,
+          "fallback_reason": "",
+          "fallback_display_mode": "",
+          "region_restricted_us_uk": false
+        },
+        {
+          "vid_id": "C5uTWDH4bb8",
+          "title": "STOP Buying HUGE Home Batteries Until You Watch This | Sigenergy SigenStor Review 2026",
+          "source_kind": "panel_main",
+          "origin": "public_youtube_search_fallback",
+          "selection_score": 1.95,
+          "selection_adjusted_score": 1.95,
+          "selection_score_breakdown": {
+            "source": 1.8,
+            "relevance": 3.6,
+            "relevance_floor": -3.45,
+            "popularity": 0.0,
+            "channel": 0.0,
+            "age": 0.0,
+            "duration": 0.0,
+            "language": 0.0,
+            "editorial_quality": 0.0,
+            "traction_floor": 0.0
+          },
+          "relevance_floor_flags": [
+            "partial_focus_title_match"
+          ],
+          "editorial_quality_flags": [],
+          "exact_focus_title_overlap": 2,
+          "exact_focus_token_count": 12,
+          "focus_overlap": 2,
+          "article_overlap": 9,
           "fallback_reason": "",
           "fallback_display_mode": "",
           "region_restricted_us_uk": false
@@ -2972,13 +2956,13 @@
       },
       "citation_balance_grants_authority": false,
       "content_distinctiveness": {
-        "tokens": 4266,
-        "type_token_ratio": 0.2032,
+        "tokens": 4261,
+        "type_token_ratio": 0.2042,
         "prose_sentences": 108,
         "distinct_prose_sentences": 108,
         "worst_repeated_sentence": "an uncertified installer should be treated as a red flag must have true how to check ask for the registration number and company name  then search the scheme s ",
         "worst_repeat_count": 1,
-        "repeated_span_token_share": 0.1177,
+        "repeated_span_token_share": 0.1178,
         "judged": true,
         "filler_suspect": false
       },
@@ -2989,11 +2973,11 @@
       "basename": "solar_panels_and_home_batteries_fo_ab6768_solar_vs_battery_vs_both_04688d",
       "title": "Solar only vs solar plus battery vs battery only: which is right for your home?",
       "permalink": "/solar-only-vs-solar-plus-battery-vs/",
-      "word_count": 3453,
+      "word_count": 3461,
       "word_count_source": "joined_page_body_lines_visible_text",
-      "word_count_input_sha256": "26eed97c5fd4cbf5686adf435dd015412840fe8eac2e8f4e68b882e72ebc8c1c",
-      "char_count": 39195,
-      "readability_grade": 22.91202599944572,
+      "word_count_input_sha256": "aee8734e1d5bd04e1542784a631df1cabf6ec19f896ede2f42844e09b1752b74",
+      "char_count": 39207,
+      "readability_grade": 22.864164563948908,
       "line_count": 84,
       "heading_count": 8,
       "h2_count": 8,
@@ -3031,10 +3015,10 @@
       "source_conflict_conflict_signals_below_floor": 0,
       "source_labels_outside_conflict_sentences": 2,
       "markup_spans_removed": 315,
-      "markup_chars_removed": 13454,
+      "markup_chars_removed": 13463,
       "source_conflict_uncertainty_marked_count": 0,
       "source_conflict_uncertainty_hedges_outside_count": 0,
-      "surface_chars_removed": 20533,
+      "surface_chars_removed": 20545,
       "reference_block_sentences_removed": 21,
       "reference_block_source_labels_removed": 1,
       "doi_destinations_checked": 0,
@@ -3048,13 +3032,13 @@
       "commercial_landing_marker": false,
       "commercial_unit_count": 0,
       "commercial_unit_density_per_1k": 0.0,
-      "commercial_word_count": 3453,
+      "commercial_word_count": 3461,
       "measurement": "measured_clear",
       "measurement_reason": "",
       "density_word_count_basis": {
         "field": "commercial_word_count",
         "source": "count_visible_words",
-        "raw_word_count": 3453
+        "raw_word_count": 3461
       },
       "density_unit_count_basis": {
         "field": "commercial_unit_count",
@@ -3063,40 +3047,11 @@
       },
       "selected_youtube_video_count": 3,
       "selected_youtube_video_ids": [
-        "J6Q1F2peyag",
         "EYeHB3CC9L8",
-        "6cIfWXPoN4I"
+        "e3QvXI9s-Rg",
+        "C5uTWDH4bb8"
       ],
       "selected_youtube_videos": [
-        {
-          "vid_id": "J6Q1F2peyag",
-          "title": "Duracell Battery for Solar Panels & Inverter Review | Full Duracell Energy Ecosystem Upvolt Energy",
-          "source_kind": "panel_main",
-          "origin": "public_youtube_search_fallback",
-          "selection_score": 5.4,
-          "selection_adjusted_score": 5.4,
-          "selection_score_breakdown": {
-            "source": 1.8,
-            "relevance": 3.6,
-            "relevance_floor": 0.0,
-            "popularity": 0.0,
-            "channel": 0.0,
-            "age": 0.0,
-            "duration": 0.0,
-            "language": 0.0,
-            "editorial_quality": 0.0,
-            "traction_floor": 0.0
-          },
-          "relevance_floor_flags": [],
-          "editorial_quality_flags": [],
-          "exact_focus_title_overlap": 4,
-          "exact_focus_token_count": 10,
-          "focus_overlap": 4,
-          "article_overlap": 12,
-          "fallback_reason": "",
-          "fallback_display_mode": "",
-          "region_restricted_us_uk": false
-        },
         {
           "vid_id": "EYeHB3CC9L8",
           "title": "Basic Solar Components & How They Work - Solar Panels, Inverter, Batteries, & More Explained (Ep. 2)",
@@ -3127,16 +3082,16 @@
           "region_restricted_us_uk": false
         },
         {
-          "vid_id": "6cIfWXPoN4I",
-          "title": "My parents\u2019 house now decides when to buy electricity",
+          "vid_id": "e3QvXI9s-Rg",
+          "title": "Home Battery Storage - What They Don't Want You to Know",
           "source_kind": "panel_main",
           "origin": "public_youtube_search_fallback",
-          "selection_score": 4.47,
-          "selection_adjusted_score": 4.47,
+          "selection_score": 1.95,
+          "selection_adjusted_score": 1.95,
           "selection_score_breakdown": {
             "source": 1.8,
-            "relevance": 3.42,
-            "relevance_floor": -0.75,
+            "relevance": 3.6,
+            "relevance_floor": -3.45,
             "popularity": 0.0,
             "channel": 0.0,
             "age": 0.0,
@@ -3146,13 +3101,44 @@
             "traction_floor": 0.0
           },
           "relevance_floor_flags": [
-            "no_focus_title_match"
+            "partial_focus_title_match"
           ],
           "editorial_quality_flags": [],
-          "exact_focus_title_overlap": 0,
+          "exact_focus_title_overlap": 2,
           "exact_focus_token_count": 10,
-          "focus_overlap": 0,
-          "article_overlap": 9,
+          "focus_overlap": 2,
+          "article_overlap": 8,
+          "fallback_reason": "",
+          "fallback_display_mode": "",
+          "region_restricted_us_uk": false
+        },
+        {
+          "vid_id": "C5uTWDH4bb8",
+          "title": "STOP Buying HUGE Home Batteries Until You Watch This | Sigenergy SigenStor Review 2026",
+          "source_kind": "panel_main",
+          "origin": "public_youtube_search_fallback",
+          "selection_score": 1.95,
+          "selection_adjusted_score": 1.95,
+          "selection_score_breakdown": {
+            "source": 1.8,
+            "relevance": 3.6,
+            "relevance_floor": -3.45,
+            "popularity": 0.0,
+            "channel": 0.0,
+            "age": 0.0,
+            "duration": 0.0,
+            "language": 0.0,
+            "editorial_quality": 0.0,
+            "traction_floor": 0.0
+          },
+          "relevance_floor_flags": [
+            "partial_focus_title_match"
+          ],
+          "editorial_quality_flags": [],
+          "exact_focus_title_overlap": 2,
+          "exact_focus_token_count": 10,
+          "focus_overlap": 2,
+          "article_overlap": 11,
           "fallback_reason": "",
           "fallback_display_mode": "",
           "region_restricted_us_uk": false
@@ -3231,13 +3217,13 @@
       },
       "citation_balance_grants_authority": false,
       "content_distinctiveness": {
-        "tokens": 3582,
-        "type_token_ratio": 0.1845,
+        "tokens": 3597,
+        "type_token_ratio": 0.1849,
         "prose_sentences": 83,
         "distinct_prose_sentences": 83,
         "worst_repeated_sentence": "upfront costs and payback depend on system size  roof  tariff and installer quote  the table does not assume a universal battery price highlight solar only opti",
         "worst_repeat_count": 1,
-        "repeated_span_token_share": 0.1845,
+        "repeated_span_token_share": 0.1838,
         "judged": true,
         "filler_suspect": false
       },
@@ -3248,11 +3234,11 @@
       "basename": "solar_panels_and_home_batteries_fo_ab6768_sources_bce16d",
       "title": "Sources, official data and how to verify claims",
       "permalink": "/sources-and-verification/",
-      "word_count": 2812,
+      "word_count": 2811,
       "word_count_source": "joined_page_body_lines_visible_text",
-      "word_count_input_sha256": "85b923fb52478ff16e8c794fce33bbec2c23b09cd11a0508754e22ea78a7d1c0",
-      "char_count": 38821,
-      "readability_grade": 20.462817445636542,
+      "word_count_input_sha256": "4a96d00daa25f7c35154ec6cfed772caa4396a51141131d383840961c5847bb2",
+      "char_count": 38776,
+      "readability_grade": 20.365048481306413,
       "line_count": 93,
       "heading_count": 6,
       "h2_count": 6,
@@ -3290,10 +3276,10 @@
       "source_conflict_conflict_signals_below_floor": 0,
       "source_labels_outside_conflict_sentences": 1,
       "markup_spans_removed": 397,
-      "markup_chars_removed": 16138,
+      "markup_chars_removed": 16129,
       "source_conflict_uncertainty_marked_count": 0,
       "source_conflict_uncertainty_hedges_outside_count": 0,
-      "surface_chars_removed": 23750,
+      "surface_chars_removed": 23705,
       "reference_block_sentences_removed": 63,
       "reference_block_source_labels_removed": 0,
       "doi_destinations_checked": 0,
@@ -3307,13 +3293,13 @@
       "commercial_landing_marker": false,
       "commercial_unit_count": 0,
       "commercial_unit_density_per_1k": 0.0,
-      "commercial_word_count": 2812,
+      "commercial_word_count": 2811,
       "measurement": "measured_clear",
       "measurement_reason": "",
       "density_word_count_basis": {
         "field": "commercial_word_count",
         "source": "count_visible_words",
-        "raw_word_count": 2812
+        "raw_word_count": 2811
       },
       "density_unit_count_basis": {
         "field": "commercial_unit_count",
@@ -3322,40 +3308,11 @@
       },
       "selected_youtube_video_count": 3,
       "selected_youtube_video_ids": [
-        "J6Q1F2peyag",
         "EYeHB3CC9L8",
-        "6cIfWXPoN4I"
+        "C5uTWDH4bb8",
+        "e3QvXI9s-Rg"
       ],
       "selected_youtube_videos": [
-        {
-          "vid_id": "J6Q1F2peyag",
-          "title": "Duracell Battery for Solar Panels & Inverter Review | Full Duracell Energy Ecosystem Upvolt Energy",
-          "source_kind": "panel_main",
-          "origin": "public_youtube_search_fallback",
-          "selection_score": 5.4,
-          "selection_adjusted_score": 5.4,
-          "selection_score_breakdown": {
-            "source": 1.8,
-            "relevance": 3.6,
-            "relevance_floor": 0.0,
-            "popularity": 0.0,
-            "channel": 0.0,
-            "age": 0.0,
-            "duration": 0.0,
-            "language": 0.0,
-            "editorial_quality": 0.0,
-            "traction_floor": 0.0
-          },
-          "relevance_floor_flags": [],
-          "editorial_quality_flags": [],
-          "exact_focus_title_overlap": 3,
-          "exact_focus_token_count": 9,
-          "focus_overlap": 3,
-          "article_overlap": 11,
-          "fallback_reason": "",
-          "fallback_display_mode": "",
-          "region_restricted_us_uk": false
-        },
         {
           "vid_id": "EYeHB3CC9L8",
           "title": "Basic Solar Components & How They Work - Solar Panels, Inverter, Batteries, & More Explained (Ep. 2)",
@@ -3386,16 +3343,16 @@
           "region_restricted_us_uk": false
         },
         {
-          "vid_id": "6cIfWXPoN4I",
-          "title": "My parents\u2019 house now decides when to buy electricity",
+          "vid_id": "C5uTWDH4bb8",
+          "title": "STOP Buying HUGE Home Batteries Until You Watch This | Sigenergy SigenStor Review 2026",
           "source_kind": "panel_main",
           "origin": "public_youtube_search_fallback",
-          "selection_score": 4.09,
-          "selection_adjusted_score": 4.09,
+          "selection_score": 1.95,
+          "selection_adjusted_score": 1.95,
           "selection_score_breakdown": {
             "source": 1.8,
-            "relevance": 3.04,
-            "relevance_floor": -0.75,
+            "relevance": 3.6,
+            "relevance_floor": -3.45,
             "popularity": 0.0,
             "channel": 0.0,
             "age": 0.0,
@@ -3405,13 +3362,44 @@
             "traction_floor": 0.0
           },
           "relevance_floor_flags": [
-            "no_focus_title_match"
+            "partial_focus_title_match"
           ],
           "editorial_quality_flags": [],
-          "exact_focus_title_overlap": 0,
+          "exact_focus_title_overlap": 2,
           "exact_focus_token_count": 9,
-          "focus_overlap": 0,
+          "focus_overlap": 2,
           "article_overlap": 8,
+          "fallback_reason": "",
+          "fallback_display_mode": "",
+          "region_restricted_us_uk": false
+        },
+        {
+          "vid_id": "e3QvXI9s-Rg",
+          "title": "Home Battery Storage - What They Don't Want You to Know",
+          "source_kind": "panel_main",
+          "origin": "public_youtube_search_fallback",
+          "selection_score": 1.5,
+          "selection_adjusted_score": 1.5,
+          "selection_score_breakdown": {
+            "source": 1.8,
+            "relevance": 3.15,
+            "relevance_floor": -3.45,
+            "popularity": 0.0,
+            "channel": 0.0,
+            "age": 0.0,
+            "duration": 0.0,
+            "language": 0.0,
+            "editorial_quality": 0.0,
+            "traction_floor": 0.0
+          },
+          "relevance_floor_flags": [
+            "partial_focus_title_match"
+          ],
+          "editorial_quality_flags": [],
+          "exact_focus_title_overlap": 1,
+          "exact_focus_token_count": 9,
+          "focus_overlap": 1,
+          "article_overlap": 5,
           "fallback_reason": "",
           "fallback_display_mode": "",
           "region_restricted_us_uk": false
@@ -3505,13 +3493,13 @@
       },
       "citation_balance_grants_authority": false,
       "content_distinctiveness": {
-        "tokens": 3045,
+        "tokens": 3050,
         "type_token_ratio": 0.2256,
         "prose_sentences": 78,
         "distinct_prose_sentences": 77,
         "worst_repeated_sentence": "components type buying checklist title how to verify a claim before acting on it intro use this sequence whenever a figure  a scheme or an installer claim is lo",
         "worst_repeat_count": 1,
-        "repeated_span_token_share": 0.1054,
+        "repeated_span_token_share": 0.1052,
         "judged": true,
         "filler_suspect": false
       },
@@ -3522,11 +3510,11 @@
       "basename": "solar_panels_and_home_batteries_fo_ab6768_the_big_picture_how_solar_panels_a_342c25",
       "title": "The big picture: how solar panels and home batteries for a typical UK home in 2026 fits together",
       "permalink": "/the-big-picture-how-solar-panels/",
-      "word_count": 2788,
+      "word_count": 2796,
       "word_count_source": "joined_page_body_lines_visible_text",
-      "word_count_input_sha256": "a83c2cef1d44c54e6f28dc0ab64a8daf62fb0b6435986ea38dacaee2f40e8e12",
-      "char_count": 36041,
-      "readability_grade": 21.611509769094145,
+      "word_count_input_sha256": "7dc9c9ffc9a96c9f1a7007a6d96cdefbd814fad3e5dd0d1c0fa8f3e31635ad25",
+      "char_count": 36053,
+      "readability_grade": 21.565415561450042,
       "line_count": 83,
       "heading_count": 6,
       "h2_count": 6,
@@ -3564,10 +3552,10 @@
       "source_conflict_conflict_signals_below_floor": 0,
       "source_labels_outside_conflict_sentences": 2,
       "markup_spans_removed": 341,
-      "markup_chars_removed": 15112,
+      "markup_chars_removed": 15121,
       "source_conflict_uncertainty_marked_count": 0,
       "source_conflict_uncertainty_hedges_outside_count": 0,
-      "surface_chars_removed": 23069,
+      "surface_chars_removed": 23081,
       "reference_block_sentences_removed": 33,
       "reference_block_source_labels_removed": 0,
       "doi_destinations_checked": 0,
@@ -3581,13 +3569,13 @@
       "commercial_landing_marker": false,
       "commercial_unit_count": 0,
       "commercial_unit_density_per_1k": 0.0,
-      "commercial_word_count": 2788,
+      "commercial_word_count": 2796,
       "measurement": "measured_clear",
       "measurement_reason": "",
       "density_word_count_basis": {
         "field": "commercial_word_count",
         "source": "count_visible_words",
-        "raw_word_count": 2788
+        "raw_word_count": 2796
       },
       "density_unit_count_basis": {
         "field": "commercial_unit_count",
@@ -3596,40 +3584,11 @@
       },
       "selected_youtube_video_count": 3,
       "selected_youtube_video_ids": [
-        "J6Q1F2peyag",
         "EYeHB3CC9L8",
-        "6cIfWXPoN4I"
+        "e3QvXI9s-Rg",
+        "C5uTWDH4bb8"
       ],
       "selected_youtube_videos": [
-        {
-          "vid_id": "J6Q1F2peyag",
-          "title": "Duracell Battery for Solar Panels & Inverter Review | Full Duracell Energy Ecosystem Upvolt Energy",
-          "source_kind": "panel_main",
-          "origin": "public_youtube_search_fallback",
-          "selection_score": 5.4,
-          "selection_adjusted_score": 5.4,
-          "selection_score_breakdown": {
-            "source": 1.8,
-            "relevance": 3.6,
-            "relevance_floor": 0.0,
-            "popularity": 0.0,
-            "channel": 0.0,
-            "age": 0.0,
-            "duration": 0.0,
-            "language": 0.0,
-            "editorial_quality": 0.0,
-            "traction_floor": 0.0
-          },
-          "relevance_floor_flags": [],
-          "editorial_quality_flags": [],
-          "exact_focus_title_overlap": 3,
-          "exact_focus_token_count": 13,
-          "focus_overlap": 3,
-          "article_overlap": 12,
-          "fallback_reason": "",
-          "fallback_display_mode": "",
-          "region_restricted_us_uk": false
-        },
         {
           "vid_id": "EYeHB3CC9L8",
           "title": "Basic Solar Components & How They Work - Solar Panels, Inverter, Batteries, & More Explained (Ep. 2)",
@@ -3660,16 +3619,16 @@
           "region_restricted_us_uk": false
         },
         {
-          "vid_id": "6cIfWXPoN4I",
-          "title": "My parents\u2019 house now decides when to buy electricity",
+          "vid_id": "e3QvXI9s-Rg",
+          "title": "Home Battery Storage - What They Don't Want You to Know",
           "source_kind": "panel_main",
           "origin": "public_youtube_search_fallback",
-          "selection_score": 4.65,
-          "selection_adjusted_score": 4.65,
+          "selection_score": 1.95,
+          "selection_adjusted_score": 1.95,
           "selection_score_breakdown": {
             "source": 1.8,
             "relevance": 3.6,
-            "relevance_floor": -0.75,
+            "relevance_floor": -3.45,
             "popularity": 0.0,
             "channel": 0.0,
             "age": 0.0,
@@ -3679,13 +3638,44 @@
             "traction_floor": 0.0
           },
           "relevance_floor_flags": [
-            "no_focus_title_match"
+            "partial_focus_title_match"
           ],
           "editorial_quality_flags": [],
-          "exact_focus_title_overlap": 0,
+          "exact_focus_title_overlap": 1,
           "exact_focus_token_count": 13,
-          "focus_overlap": 0,
-          "article_overlap": 12,
+          "focus_overlap": 1,
+          "article_overlap": 8,
+          "fallback_reason": "",
+          "fallback_display_mode": "",
+          "region_restricted_us_uk": false
+        },
+        {
+          "vid_id": "C5uTWDH4bb8",
+          "title": "STOP Buying HUGE Home Batteries Until You Watch This | Sigenergy SigenStor Review 2026",
+          "source_kind": "panel_main",
+          "origin": "public_youtube_search_fallback",
+          "selection_score": 1.95,
+          "selection_adjusted_score": 1.95,
+          "selection_score_breakdown": {
+            "source": 1.8,
+            "relevance": 3.6,
+            "relevance_floor": -3.45,
+            "popularity": 0.0,
+            "channel": 0.0,
+            "age": 0.0,
+            "duration": 0.0,
+            "language": 0.0,
+            "editorial_quality": 0.0,
+            "traction_floor": 0.0
+          },
+          "relevance_floor_flags": [
+            "partial_focus_title_match"
+          ],
+          "editorial_quality_flags": [],
+          "exact_focus_title_overlap": 2,
+          "exact_focus_token_count": 13,
+          "focus_overlap": 2,
+          "article_overlap": 11,
           "fallback_reason": "",
           "fallback_display_mode": "",
           "region_restricted_us_uk": false
@@ -3784,13 +3774,13 @@
       },
       "citation_balance_grants_authority": false,
       "content_distinctiveness": {
-        "tokens": 2964,
-        "type_token_ratio": 0.2193,
+        "tokens": 2979,
+        "type_token_ratio": 0.2195,
         "prose_sentences": 76,
         "distinct_prose_sentences": 74,
         "worst_repeated_sentence": "verdict solar generation is the core decision for a typical uk home in 2026  a battery is an optional time shifting upgrade justified by tariff spread and eveni",
         "worst_repeat_count": 1,
-        "repeated_span_token_share": 0.0951,
+        "repeated_span_token_share": 0.0947,
         "judged": true,
         "filler_suspect": false
       },
@@ -3801,11 +3791,11 @@
       "basename": "solar_panels_and_home_batteries_fo_ab6768_which_household_are_you_54f29f",
       "title": "Which solar and battery setup suits your household? Recommendations by home type and usage",
       "permalink": "/which-solar-and-battery-setup-suits/",
-      "word_count": 4481,
+      "word_count": 4480,
       "word_count_source": "joined_page_body_lines_visible_text",
-      "word_count_input_sha256": "02a90a991ae0edfcfeb1d78ace92788ac1899e8003d88c73854e45626e317f87",
-      "char_count": 51832,
-      "readability_grade": 21.02028631361944,
+      "word_count_input_sha256": "8957a54c39672061999734a7aa6547ac4123e838a43c762f1c5aa36480daa7df",
+      "char_count": 51787,
+      "readability_grade": 20.952668033720666,
       "line_count": 100,
       "heading_count": 8,
       "h2_count": 8,
@@ -3843,10 +3833,10 @@
       "source_conflict_conflict_signals_below_floor": 0,
       "source_labels_outside_conflict_sentences": 3,
       "markup_spans_removed": 425,
-      "markup_chars_removed": 18779,
+      "markup_chars_removed": 18770,
       "source_conflict_uncertainty_marked_count": 0,
       "source_conflict_uncertainty_hedges_outside_count": 0,
-      "surface_chars_removed": 27958,
+      "surface_chars_removed": 27913,
       "reference_block_sentences_removed": 61,
       "reference_block_source_labels_removed": 1,
       "doi_destinations_checked": 0,
@@ -3860,13 +3850,13 @@
       "commercial_landing_marker": false,
       "commercial_unit_count": 0,
       "commercial_unit_density_per_1k": 0.0,
-      "commercial_word_count": 4481,
+      "commercial_word_count": 4480,
       "measurement": "measured_clear",
       "measurement_reason": "",
       "density_word_count_basis": {
         "field": "commercial_word_count",
         "source": "count_visible_words",
-        "raw_word_count": 4481
+        "raw_word_count": 4480
       },
       "density_unit_count_basis": {
         "field": "commercial_unit_count",
@@ -3875,40 +3865,11 @@
       },
       "selected_youtube_video_count": 3,
       "selected_youtube_video_ids": [
-        "J6Q1F2peyag",
         "EYeHB3CC9L8",
-        "6cIfWXPoN4I"
+        "C5uTWDH4bb8",
+        "e3QvXI9s-Rg"
       ],
       "selected_youtube_videos": [
-        {
-          "vid_id": "J6Q1F2peyag",
-          "title": "Duracell Battery for Solar Panels & Inverter Review | Full Duracell Energy Ecosystem Upvolt Energy",
-          "source_kind": "panel_main",
-          "origin": "public_youtube_search_fallback",
-          "selection_score": 5.4,
-          "selection_adjusted_score": 5.4,
-          "selection_score_breakdown": {
-            "source": 1.8,
-            "relevance": 3.6,
-            "relevance_floor": 0.0,
-            "popularity": 0.0,
-            "channel": 0.0,
-            "age": 0.0,
-            "duration": 0.0,
-            "language": 0.0,
-            "editorial_quality": 0.0,
-            "traction_floor": 0.0
-          },
-          "relevance_floor_flags": [],
-          "editorial_quality_flags": [],
-          "exact_focus_title_overlap": 3,
-          "exact_focus_token_count": 12,
-          "focus_overlap": 3,
-          "article_overlap": 14,
-          "fallback_reason": "",
-          "fallback_display_mode": "",
-          "region_restricted_us_uk": false
-        },
         {
           "vid_id": "EYeHB3CC9L8",
           "title": "Basic Solar Components & How They Work - Solar Panels, Inverter, Batteries, & More Explained (Ep. 2)",
@@ -3939,16 +3900,45 @@
           "region_restricted_us_uk": false
         },
         {
-          "vid_id": "6cIfWXPoN4I",
-          "title": "My parents\u2019 house now decides when to buy electricity",
+          "vid_id": "C5uTWDH4bb8",
+          "title": "STOP Buying HUGE Home Batteries Until You Watch This | Sigenergy SigenStor Review 2026",
           "source_kind": "panel_main",
           "origin": "public_youtube_search_fallback",
-          "selection_score": 4.65,
-          "selection_adjusted_score": 4.65,
+          "selection_score": 5.4,
+          "selection_adjusted_score": 5.4,
           "selection_score_breakdown": {
             "source": 1.8,
             "relevance": 3.6,
-            "relevance_floor": -0.75,
+            "relevance_floor": 0.0,
+            "popularity": 0.0,
+            "channel": 0.0,
+            "age": 0.0,
+            "duration": 0.0,
+            "language": 0.0,
+            "editorial_quality": 0.0,
+            "traction_floor": 0.0
+          },
+          "relevance_floor_flags": [],
+          "editorial_quality_flags": [],
+          "exact_focus_title_overlap": 3,
+          "exact_focus_token_count": 12,
+          "focus_overlap": 3,
+          "article_overlap": 13,
+          "fallback_reason": "",
+          "fallback_display_mode": "",
+          "region_restricted_us_uk": false
+        },
+        {
+          "vid_id": "e3QvXI9s-Rg",
+          "title": "Home Battery Storage - What They Don't Want You to Know",
+          "source_kind": "panel_main",
+          "origin": "public_youtube_search_fallback",
+          "selection_score": 1.95,
+          "selection_adjusted_score": 1.95,
+          "selection_score_breakdown": {
+            "source": 1.8,
+            "relevance": 3.6,
+            "relevance_floor": -3.45,
             "popularity": 0.0,
             "channel": 0.0,
             "age": 0.0,
@@ -3958,13 +3948,13 @@
             "traction_floor": 0.0
           },
           "relevance_floor_flags": [
-            "no_focus_title_match"
+            "partial_focus_title_match"
           ],
           "editorial_quality_flags": [],
-          "exact_focus_title_overlap": 0,
+          "exact_focus_title_overlap": 2,
           "exact_focus_token_count": 12,
-          "focus_overlap": 0,
-          "article_overlap": 15,
+          "focus_overlap": 2,
+          "article_overlap": 11,
           "fallback_reason": "",
           "fallback_display_mode": "",
           "region_restricted_us_uk": false
@@ -4058,13 +4048,13 @@
       },
       "citation_balance_grants_authority": false,
       "content_distinctiveness": {
-        "tokens": 4806,
-        "type_token_ratio": 0.1844,
+        "tokens": 4811,
+        "type_token_ratio": 0.1862,
         "prose_sentences": 102,
         "distinct_prose_sentences": 102,
         "worst_repeated_sentence": "where the building and electricity supply allow  a small compliant plug in system can cut daytime imports without roof work   best for   renters and leaseholder",
         "worst_repeat_count": 1,
-        "repeated_span_token_share": 0.0772,
+        "repeated_span_token_share": 0.0771,
         "judged": true,
         "filler_suspect": false
       },
@@ -4092,7 +4082,7 @@
   },
   "brand_coherence": {
     "schema_version": 2,
-    "generated_at": "2026-12-25T08:18:58",
+    "generated_at": "2026-12-25T12:02:27",
     "brand_name": "UK Solar & Battery Guide 2026",
     "brand_tokens_searched": [
       "uk",
@@ -4110,7 +4100,7 @@
     "verdict": "coherent",
     "warning": false,
     "brand_config_error": "",
-    "message": "Configured brand appears verbatim in page sources. evidence=index.md: \"...nd_home_batteries_fo_ab6768\", \"label\": \"uk solar & battery guide 2026\", \"display_label\": \"uk solar & battery...\"; pages/solar_panels_and_home_batteries_fo_ab6768_battery_lifespan_safety_and_mainte_71930b.md: \"...solar is right for your home \u2014 see the uk solar & battery guide 2026, the [solar vs battery vs both comparis...\"; pages/solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4.md: \"...e. for the wider context, return to the uk solar & battery guide 2026. <div class=\"youtube-embed-container...\"; pages/solar_panels_and_home_batteries_fo_ab6768_ev_owners_and_time_of_use_tariffs_4838dd.md: \"...pan>. for the broader picture, see the uk solar & battery guide 2026. for how the hardware works, read [how...\"; pages/solar_panels_and_home_batteries_fo_ab6768_faq_e75bc0.md: \"...for the surrounding decisions, use the uk solar & battery guide 2026, the [glossary]({{ 'solar-and-home-batt...\"; +9 more"
+    "message": "Configured brand appears verbatim in page sources. evidence=index.md: \"...nd_home_batteries_fo_ab6768\", \"label\": \"uk solar & battery guide 2026\", \"display_label\": \"uk solar & battery...\"; pages/solar_panels_and_home_batteries_fo_ab6768_battery_lifespan_safety_and_mainte_71930b.md: \"...solar is right for your home \u2014 see the uk solar & battery guide 2026, the [solar vs battery vs both comparis...\"; pages/solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4.md: \"...e. for the wider context, return to the uk solar & battery guide 2026. ## endnotes 1. <a id=\"endnote-1\">...\"; pages/solar_panels_and_home_batteries_fo_ab6768_ev_owners_and_time_of_use_tariffs_4838dd.md: \"...pan>. for the broader picture, see the uk solar & battery guide 2026. for how the hardware works, read [how...\"; pages/solar_panels_and_home_batteries_fo_ab6768_faq_e75bc0.md: \"...for the surrounding decisions, use the uk solar & battery guide 2026, the [glossary]({{ 'solar-and-home-batt...\"; +9 more"
   },
   "image_selection_relevance": {
     "schema_version": 1,

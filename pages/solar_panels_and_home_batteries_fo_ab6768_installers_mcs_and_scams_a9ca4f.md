@@ -460,9 +460,9 @@ sibling_links:
   short_title: How solar panels and home batteries work in a UK home
   heading_title: How solar panels and home batteries work in a UK home
 - basename: solar_panels_and_home_batteries_fo_ab6768_glossary_407257
-  title: 'Solar and home battery glossary: key terms, units... | Solar Panels and Home Batteries for a Typical UK Home in 2026'
+  title: 'Solar and home battery glossary: key terms, units and standards | Solar Panels and Home Batteries for a Typical UK Home in 2026'
   permalink: /solar-and-home-battery-glossary-key/
-  short_title: 'Solar and home battery glossary: key terms, units...'
+  short_title: 'Solar and home battery glossary: key terms, units and standards'
   heading_title: 'Solar and home battery glossary: key terms, units and standards'
 - basename: solar_panels_and_home_batteries_fo_ab6768_solar_vs_battery_vs_both_04688d
   title: Solar only vs solar plus battery vs battery only | Solar Panels and Home Batteries for a Typical UK Home in 2026
@@ -470,9 +470,9 @@ sibling_links:
   short_title: Solar only vs solar plus battery vs battery only
   heading_title: 'Solar only vs solar plus battery vs battery only: which is right for your home?'
 - basename: solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4
-  title: Solar panel and home battery costs, payback and savings in the UK... | Solar Panels and Home Batteries for a Typical UK Home in 2026
+  title: Solar panel and home battery costs, payback... | Solar Panels and Home Batteries for a Typical UK Home in 2026
   permalink: /solar-panel-and-home-battery-costs/
-  short_title: Solar panel and home battery costs, payback and savings in the UK...
+  short_title: Solar panel and home battery costs, payback...
   heading_title: Solar panel and home battery costs, payback and savings in the UK in 2026
 - basename: solar_panels_and_home_batteries_fo_ab6768_sources_bce16d
   title: Sources and verification | Solar Panels and Home Batteries for a Typical UK Home in 2026
@@ -493,9 +493,9 @@ branch_preview_limit: 8
 parent_contents_permalink: /solar-panels-and-home-batteries/contents/
 up_link:
   basename: solar_panels_and_home_batteries_fo_ab6768
-  title: Solar Panels and Home Batteries for a Typical UK Home...
+  title: solar panels and home batteries for a typical UK h
   permalink: /solar-panels-and-home-batteries/
-  short_title: Solar Panels and Home Batteries for a Typical UK Home...
+  short_title: solar panels and home batteries for a typical UK h
   heading_title: Solar Panels and Home Batteries for a Typical UK Home in 2026
 toc_items:
 - level: 2
@@ -549,6 +549,17 @@ image: /assets/images/solar_panels_and_home_batteries_fo_ab6768_installers_mcs_a
 share_hook: What a good quote and survey include
 social_card_layout: image
 social_image_alt: 'Preview card for "Choosing a solar installer: MCS certification, warranties and avoiding scams", with the selected article image beside the title.'
+overview_data:
+  key_facts:
+  - MCS / Flexi-Orb — certification of the installer and the installation against published standards, and the basis for the certificate used in export payment registration.
+  - TrustMark — a government-endorsed quality scheme covering a range of trades including renewable energy work; membership is a useful independent signal of process and dispute handling.
+  - RECC (Renewable Energy Consumer Code) — a consumer code for the renewable energy sector, covering how companies must sell and how complaints are handled.
+  - Product warranty on panels, inverter and battery — who provides it, for how long, and what it covers (output degradation, component failure, labour).
+  - Workmanship warranty from the installer — typically shorter than the product warranty, and worthless if the installer ceases trading.
+  - Insurance-backed guarantee where offered — check who underwrites it and whether the cover actually extends to your installation rather than the installer's membership.
+  summary: Choosing an installer is the part of the solar decision most likely to go wrong, and the part where certificates matter most. Before anything else, check that the company is accredited through a recognised scheme such as MCS or Flexi-Orb — an installer without proper certification is a major red flag. Certification is not a guarantee of good workmanship, but it is the gateway to export payments, to many warranty…
+  intro: Choosing an installer is the part of the solar decision most likely to go wrong, and the part where certificates matter most. Before anything else, check that the company is accredited through a recognised scheme such as MCS or Flexi-Orb — an installer without proper certification is a major red flag. Certification is not a guarantee of good workmanship, but it is the gateway to export payments, to many warranty…
+  heading: 'Choosing a solar installer: MCS certification, warranties and avoiding scams'
 source_count: 16
 decision_summary:
   verdict: Do not sign with any installer that cannot evidence MCS or equivalent certification, provide an itemised quote with stated assumptions, and put warranties and aftercare in writing.
@@ -587,11 +598,11 @@ Choosing an installer is the part of the solar decision most likely to go wrong,
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this section</h3>
 <ul>
-<li><a href="{{ '/solar-and-home-battery-glossary-key/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar and home battery glossary: key terms, units and standards</span></a></li>
-<li><a href="{{ '/solar-panels-and-home-batteries/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">solar panels and home batteries for a typical UK h</span><span class="article-branch-link-heading">Solar Panels and Home Batteries for a Typical UK Home in 2026</span></a></li>
+<li><a href="{{ '/solar-panel-and-home-battery-costs/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar panel and home battery costs, payback and savings in the UK...</span><span class="article-branch-link-heading">Solar panel and home battery costs, payback and savings in the UK in 2026</span></a></li>
+<li><a href="{{ '/faq-and-myths/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">FAQ and myths</span><span class="article-branch-link-heading">Solar panels and home batteries: common questions and myths</span></a></li>
 <li><a href="{{ '/solar-only-vs-solar-plus-battery-vs/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar only vs solar plus battery vs battery only</span><span class="article-branch-link-heading">Solar only vs solar plus battery vs battery only: which is right for your home?</span></a></li>
 <li><a href="{{ '/which-solar-and-battery-setup-suits/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Which household are you?</span><span class="article-branch-link-heading">Which solar and battery setup suits your household? Recommendations by home type and usage</span></a></li>
-<li><a href="{{ '/solar-panel-and-home-battery-costs/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar panel and home battery costs, payback and savings in the UK...</span><span class="article-branch-link-heading">Solar panel and home battery costs, payback and savings in the UK in 2026</span></a></li>
+<li><a href="{{ '/solar-and-home-battery-glossary-key/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar and home battery glossary: key terms, units and standards</span></a></li>
 </ul>
 </section>
 </div>

@@ -465,9 +465,9 @@ sibling_links:
   short_title: How solar panels and home batteries work in a UK home
   heading_title: How solar panels and home batteries work in a UK home
 - basename: solar_panels_and_home_batteries_fo_ab6768_glossary_407257
-  title: 'Solar and home battery glossary: key terms, units and standards | Solar Panels and Home Batteries for a Typical UK Home in 2026'
+  title: 'Solar and home battery glossary: key terms, units... | Solar Panels and Home Batteries for a Typical UK Home in 2026'
   permalink: /solar-and-home-battery-glossary-key/
-  short_title: 'Solar and home battery glossary: key terms, units and standards'
+  short_title: 'Solar and home battery glossary: key terms, units...'
   heading_title: 'Solar and home battery glossary: key terms, units and standards'
 - basename: solar_panels_and_home_batteries_fo_ab6768_solar_vs_battery_vs_both_04688d
   title: Solar only vs solar plus battery vs battery only | Solar Panels and Home Batteries for a Typical UK Home in 2026
@@ -475,9 +475,9 @@ sibling_links:
   short_title: Solar only vs solar plus battery vs battery only
   heading_title: 'Solar only vs solar plus battery vs battery only: which is right for your home?'
 - basename: solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4
-  title: Solar panel and home battery costs, payback... | Solar Panels and Home Batteries for a Typical UK Home in 2026
+  title: Solar panel and home battery costs, payback and savings in the UK... | Solar Panels and Home Batteries for a Typical UK Home in 2026
   permalink: /solar-panel-and-home-battery-costs/
-  short_title: Solar panel and home battery costs, payback...
+  short_title: Solar panel and home battery costs, payback and savings in the UK...
   heading_title: Solar panel and home battery costs, payback and savings in the UK in 2026
 - basename: solar_panels_and_home_batteries_fo_ab6768_sources_bce16d
   title: Sources and verification | Solar Panels and Home Batteries for a Typical UK Home in 2026
@@ -493,9 +493,9 @@ branch_preview_limit: 8
 parent_contents_permalink: /solar-panels-and-home-batteries/contents/
 up_link:
   basename: solar_panels_and_home_batteries_fo_ab6768
-  title: solar panels and home batteries for a typical UK h
+  title: Solar Panels and Home Batteries for a Typical UK Home...
   permalink: /solar-panels-and-home-batteries/
-  short_title: solar panels and home batteries for a typical UK h
+  short_title: Solar Panels and Home Batteries for a Typical UK Home...
   heading_title: Solar Panels and Home Batteries for a Typical UK Home in 2026
 toc_items:
 - level: 2
@@ -540,6 +540,17 @@ image: /assets/images/solar_panels_and_home_batteries_fo_ab6768_the_big_picture_
 share_hook: Key takeaways across the section
 social_card_layout: image
 social_image_alt: 'Preview card for "The big picture: how solar panels and home batteries for a typical UK home in 2026 fits together", with the selected article image beside the title.'
+overview_data:
+  key_facts:
+  - Generation first, storage second. Solar reduces imported electricity directly; a battery changes when electricity is used. Testing a battery on its own incremental saving over solar-only is the only reliable way to decide.
+  - Specification beats headline price. Two quotes with the same panel count and a similar battery size can differ in how the system is designed for your home, how realistic the savings estimate is, and what warranties actually cover.
+  - The tariff is half the battery case. A battery is charged from surplus solar or cheap off-peak mains electricity and discharged into a more expensive period; without that spread it has little to do.
+  - Self-sufficiency has limits. Rooftop solar and home batteries can displace a significant share of household demand, but not all of it, and not at all hours; the grid remains part of the system.
+  - Financial News, “What UK solar panels actually cost in 2026, and what moves the number”, https://www.financial-news.co.uk/what-uk-solar-panels-actually-cost-in-2026-and-what-moves-the-number/. Published 2026. Accessed 23 December 2026.
+  - The Guardian, “Plug-in balcony solar panels to go on sale in UK for first time”, https://www.theguardian.com/environment/2026/aug/26/plug-in-balcony-solar-panels-to-go-on-sale-in-uk-for-first-time. Published 2026. Accessed 23 December 2026.
+  summary: 'The guide that follows answers one question in many parts: does solar, a battery, or both make financial sense for a typical UK home in 2026? This page is the map. It sets out how the pieces fit together — generation, timing, tariffs, certification and support — then shows which page answers which part of the question and what the section concludes overall. The single most useful thing to carry away is that solar…'
+  intro: 'The guide that follows answers one question in many parts: does solar, a battery, or both make financial sense for a typical UK home in 2026? This page is the map. It sets out how the pieces fit together — generation, timing, tariffs, certification and support — then shows which page answers which part of the question and what the section concludes overall. The single most useful thing to carry away is that solar…'
+  heading: 'The big picture: how solar panels and home batteries for a typical UK home in 2026 fits together'
 source_count: 8
 decision_summary:
   verdict: Solar generation is the core decision for a typical UK home in 2026; a battery is an optional time-shifting upgrade justified by tariff spread and evening demand, and no purchase remains the right answer where permission, roof or tenure block it.
@@ -574,11 +585,11 @@ Related page in this guide: [Which household are you]({{ 'which-solar-and-batter
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this section</h3>
 <ul>
-<li><a href="{{ '/solar-panel-and-home-battery-costs/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar panel and home battery costs, payback and savings in the UK...</span><span class="article-branch-link-heading">Solar panel and home battery costs, payback and savings in the UK in 2026</span></a></li>
+<li><a href="{{ '/solar-and-home-battery-glossary-key/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar and home battery glossary: key terms, units and standards</span></a></li>
 <li><a href="{{ '/solar-only-vs-solar-plus-battery-vs/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar only vs solar plus battery vs battery only</span><span class="article-branch-link-heading">Solar only vs solar plus battery vs battery only: which is right for your home?</span></a></li>
 <li><a href="{{ '/grants-vat-relief-and-export-payments/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Grants, VAT and export payments</span><span class="article-branch-link-heading">Grants, VAT relief and export payments for solar and batteries in the UK in 2026</span></a></li>
-<li><a href="{{ '/faq-and-myths/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">FAQ and myths</span><span class="article-branch-link-heading">Solar panels and home batteries: common questions and myths</span></a></li>
-<li><a href="{{ '/solar-and-home-battery-glossary-key/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar and home battery glossary: key terms, units and standards</span></a></li>
+<li><a href="{{ '/solar-panels-and-home-batteries/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">solar panels and home batteries for a typical UK h</span><span class="article-branch-link-heading">Solar Panels and Home Batteries for a Typical UK Home in 2026</span></a></li>
+<li><a href="{{ '/solar-panel-and-home-battery-costs/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar panel and home battery costs, payback and savings in the UK...</span><span class="article-branch-link-heading">Solar panel and home battery costs, payback and savings in the UK in 2026</span></a></li>
 </ul>
 </section>
 </div>

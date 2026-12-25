@@ -1,14 +1,34 @@
 {%- comment -%}
 Page-type components for the site-archetype page-role contract.
 
-The generator writes `archetype`, `page_role` and `role_data` into a page's
-front matter (see scripts/site_archetypes.py).  This include renders the
-matching component above the article body.  Pages without a page_role render
-zero bytes, so existing generic pages are byte-identical.
+The generator writes `archetype`, `page_role`, `role_data` and `overview_data`
+into a page's front matter (see scripts/site_archetypes.py).  This include
+renders the matching component above the article body.  Pages with
+`overview_data` also render an At-a-glance panel; pages without either render
+zero bytes.
 
 Liquid 4.0.4 rules: no quoted brace literals, no inline defaults carrying
 placeholders, and only filters the Jekyll 3.10 build supports.
 {%- endcomment -%}
+{%- assign overview_data = page.overview_data -%}
+{%- if overview_data and page.page_role != 'overview' -%}
+<section class="archetype-panel archetype-panel-overview" data-archetype="{{ page.archetype | default: 'generic' | escape }}" data-page-role="overview" aria-labelledby="at-a-glance-title">
+  <header class="archetype-panel-head">
+    <p class="archetype-panel-kicker">At a glance</p>
+    <h2 class="archetype-panel-title" id="at-a-glance-title">{{ overview_data.heading | default: page.title | escape }}</h2>
+    {%- if overview_data.intro -%}
+    <p class="archetype-panel-intro">{{ overview_data.intro | escape }}</p>
+    {%- endif -%}
+  </header>
+  {%- if overview_data.key_facts and overview_data.key_facts.size > 0 -%}
+  <ul class="archetype-facts">
+    {%- for fact in overview_data.key_facts -%}
+    <li>{{ fact | escape }}</li>
+    {%- endfor -%}
+  </ul>
+  {%- endif -%}
+</section>
+{%- endif -%}
 {%- assign archetype_role = page.page_role | default: '' -%}
 {%- assign role_data = page.role_data -%}
 {%- if archetype_role != '' and role_data -%}

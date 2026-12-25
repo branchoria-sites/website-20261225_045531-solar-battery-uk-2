@@ -540,6 +540,17 @@ image: /assets/images/solar_panels_and_home_batteries_fo_ab6768_sources_bce16d-o
 share_hook: Independent research and consumer bodies
 social_card_layout: image
 social_image_alt: Preview card for "Sources, official data and how to verify claims", with the selected article image beside the title.
+overview_data:
+  key_facts:
+  - 'Energy Saving Trust, “Solar panels: costs, savings and benefits explained”, https://energysavingtrust.org.uk/advice/solar-panels/. Published 2026. Accessed 23 December 2026.'
+  - 'MoneySavingExpert, “Solar panels: Are they worth it?”, https://www.moneysavingexpert.com/utilities/solar-panels/. Published 2025. Accessed 23 December 2026.'
+  - Ofgem, “Smart Export Guarantee (SEG)”, https://www.ofgem.gov.uk/environmental-and-social-schemes/smart-export-guarantee-seg. Accessed 23 December 2026.
+  - 'XSCI, “Trust, But Verify: A Claim-Level Citation Audit of AI-Generated Strategic Research Briefs”, https://xsci.com/preprint/doi/10.66977/xsci.2611.006x. Published 2026. Accessed 23 December 2026.'
+  - GOV.UK, “Find government grants”, https://www.gov.uk/guidance/find-government-grants. Published 2026. Accessed 23 December 2026.
+  - MCS, “MCS certified”, https://mcscertified.com/. Copyright 2026. Accessed 23 December 2026.
+  summary: 'This page lists the sources behind the guide and explains how to check its claims yourself. The sourcing falls into three tiers: official data and regulations from government and regulators, independent research and consumer bodies, and industry and technical standards from certification and code organisations. Each tier answers a different kind of question. Official sources tell you what the rules are; independent…'
+  intro: 'This page lists the sources behind the guide and explains how to check its claims yourself. The sourcing falls into three tiers: official data and regulations from government and regulators, independent research and consumer bodies, and industry and technical standards from certification and code organisations. Each tier answers a different kind of question. Official sources tell you what the rules are; independent…'
+  heading: Sources, official data and how to verify claims
 source_count: 16
 decision_summary:
   verdict: A claim in this guide is only as good as the source behind it, so verify using the issuing body rather than a summary — especially for scheme rules, certification and tariffs.

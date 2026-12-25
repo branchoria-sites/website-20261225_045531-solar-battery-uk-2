@@ -13,8 +13,8 @@ description: Guide to sub-topic pages of Solar Panels And Home Batteries, coveri
   Battery lifespan and safety, Solar panel and home battery costs, payback and savings
   in the UK... and EV owners and smart tariffs and more.
 breadcrumb_title: 'Solar Panels And Home Batteries: All Topics'
-date: '2026-12-25 08:15:29'
-last_modified_at: '2026-12-25 08:15:29'
+date: '2026-12-25 11:58:46'
+last_modified_at: '2026-12-25 11:58:46'
 media_optional: true
 layout: default
 is_topic_index: true

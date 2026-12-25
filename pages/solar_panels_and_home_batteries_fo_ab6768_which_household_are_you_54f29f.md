@@ -538,6 +538,16 @@ image: /assets/images/solar_panels_and_home_batteries_fo_ab6768_which_household_
 share_hook: A decision guide for UK homeowners that gives a clear recommendation by household type (flat or leaseholder, house with low daytime use, house...
 social_card_layout: image
 social_image_alt: Preview card for "Which solar and battery setup suits your household? Recommendations by home type and usage", with the selected article image beside the title.
+overview_data:
+  key_facts:
+  - 'Flat or leaseholder: permission first, then a small compliant plug-in system if the building and supply allow it. Carbon Brief modelled an 800W plug-in system at around £500 with roughly £110 of annual savings and about a five-year payback.'
+  - 'House with low daytime use: solar only, modestly sized to actual annual consumption rather than to roof capacity. A battery is hard to justify if there is neither surplus to store nor evening load worth shifting.'
+  - 'House with high daytime use or home working: solar only first, then a battery if evening demand is also high. High daytime use raises self-consumption, which is the cheapest saving available.'
+  - 'EV owner: the most plausible battery case, provided off-street charging and a time-of-use tariff allow cheap overnight filling and expensive evening use.'
+  - 'High-electricity or off-gas home: solar only is usually the first step; a battery becomes more attractive where the evening load is large enough to cycle it daily.'
+  summary: Most households in 2026 should start with solar only. Add a battery if your tariff and daily pattern create a clear time-shifting benefit. Consider battery only in the narrow case of a wide time-of-use spread without solar, and choose no solar when permission, roof condition or a short expected stay rules it out. The strength of that assessment is uneven. The case for solar generation rests on settled UK cost…
+  intro: Most households in 2026 should start with solar only. Add a battery if your tariff and daily pattern create a clear time-shifting benefit. Consider battery only in the narrow case of a wide time-of-use spread without solar, and choose no solar when permission, roof condition or a short expected stay rules it out. The strength of that assessment is uneven. The case for solar generation rests on settled UK cost…
+  heading: Which solar and battery setup suits your household? Recommendations by home type and usage
 source_count: 15
 decision_summary:
   verdict: Solar only is the right default for a typical UK house with a suitable roof; a battery is a conditional upgrade for households with evening demand, an EV or a strong time-of-use tariff; battery-only is a niche tariff play; no solar is right when permission, roof or tenure blocks it.

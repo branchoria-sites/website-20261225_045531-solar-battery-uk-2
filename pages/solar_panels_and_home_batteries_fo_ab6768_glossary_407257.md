@@ -540,6 +540,17 @@ image: /assets/images/solar_panels_and_home_batteries_fo_ab6768_glossary_407257-
 share_hook: Units, standards and certifications
 social_card_layout: image
 social_image_alt: 'Preview card for "Solar and home battery glossary: key terms, units and standards", with the selected article image beside the title.'
+overview_data:
+  key_facts:
+  - kW vs kWh. The single most common error. A 4 kWp array is capacity; 3,000 kWh a year is generation.
+  - kWp vs actual output. kWp is a test-condition rating. Roof orientation, pitch, shading and temperature decide real output.
+  - Nameplate vs usable capacity. Quotes sometimes state the larger number; only usable capacity delivers savings.
+  - Generation vs savings. A generation estimate in kWh does not tell you what you will save. Savings depend on how much you use in real time, plus export income.
+  - Certification vs warranty. MCS certifies the work and installer; the product warranty covers the hardware. The workmanship warranty is a third thing again.
+  - SEG rate vs grant. Export income is paid per kWh of metered export by a supplier; a grant reduces upfront cost. They are not interchangeable.
+  summary: Solar quotes arrive full of abbreviations, and several of them look alike while meaning different things. The difference between a kilowatt and a kilowatt-hour, or between nameplate and usable battery capacity, decides whether a quote is describing the system you think you are buying. This glossary defines the terms a UK homeowner actually meets in 2026 — from kWp and kWh to MCS, SEG, round-trip efficiency and depth…
+  intro: Solar quotes arrive full of abbreviations, and several of them look alike while meaning different things. The difference between a kilowatt and a kilowatt-hour, or between nameplate and usable battery capacity, decides whether a quote is describing the system you think you are buying. This glossary defines the terms a UK homeowner actually meets in 2026 — from kWp and kWh to MCS, SEG, round-trip efficiency and depth…
+  heading: 'Solar and home battery glossary: key terms, units and standards'
 source_count: 12
 decision_summary:
   verdict: 'Most quote errors and misunderstandings come down to a handful of unit and term confusions: kW versus kWh, nameplate versus usable capacity, generation versus savings, and certification versus warranty.'

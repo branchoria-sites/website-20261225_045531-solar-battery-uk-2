@@ -546,6 +546,12 @@ image: /assets/images/solar_panels_and_home_batteries_fo_ab6768_costs_and_paybac
 share_hook: 'The short answer: what solar and batteries cost in 2026'
 social_card_layout: image
 social_image_alt: Preview card for "Solar panel and home battery costs, payback and savings in the UK in 2026", with the selected article image beside the title.
+overview_data:
+  key_facts:
+  - System size and roof. System size is the dominant cost variable, and a south-facing roof without shading performs better than a shaded or east-west roof. Oversizing the array to fill a battery can raise cost without raising savings.
+  summary: 'In 2026, a typical UK solar-only installation costs around £7,600, with a common quoted range of £5,000 to £10,000 and typical payback around ten years. A home battery adds cost and has a much less predictable payback: a 2026 review of PV-coupled storage found reported paybacks ranging from a few years to beyond the asset’s service life. That difference matters because solar is usually the core investment, while a…'
+  intro: 'In 2026, a typical UK solar-only installation costs around £7,600, with a common quoted range of £5,000 to £10,000 and typical payback around ten years. A home battery adds cost and has a much less predictable payback: a 2026 review of PV-coupled storage found reported paybacks ranging from a few years to beyond the asset’s service life. That difference matters because solar is usually the core investment, while a…'
+  heading: Solar panel and home battery costs, payback and savings in the UK in 2026
 source_count: 12
 decision_summary:
   verdict: Solar-only is the lower-risk purchase for most typical UK homes in 2026; a home battery should be justified by tariff spreads and actual shiftable demand, not treated as automatic.
@@ -675,7 +681,6 @@ For the comparison below, the solar-only upfront cost uses the £7,600 UK averag
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame youtube-embed-consent-gated" data-phoenix-embed="youtube" data-video-id="J6Q1F2peyag" data-embed-src="https://www.youtube-nocookie.com/embed/J6Q1F2peyag" data-embed-title="Duracell Battery for Solar Panels &amp; Inverter Review | Full Duracell Energy Ecosystem Upvolt Energy"><button type="button" class="youtube-embed-consent-play" data-phoenix-embed-play><span class="visually-hidden">Play video: Duracell Battery for Solar Panels &amp; Inverter Review | Full Duracell Energy Ecosystem Upvolt Energy</span><span class="youtube-embed-link-kicker">YouTube</span><span class="youtube-embed-title">Duracell Battery for Solar Panels &amp; Inverter Review | Full Duracell Energy Ecosystem Upvolt Energy</span><span class="youtube-embed-consent-note">Play loads YouTube only after you consent.</span></button><noscript><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=J6Q1F2peyag" target="_blank" rel="noopener noreferrer">Open on YouTube</a></noscript></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=J6Q1F2peyag" target="_blank" rel="noopener noreferrer">Duracell Battery for Solar Panels &amp; Inverter Review | Full Duracell Energy Ecosystem Upvolt Energy</a></p><p class="youtube-embed-meta">Channel: Upvolt Energy</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=J6Q1F2peyag" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=J6Q1F2peyag">Open on YouTube</a></p></div></div></div>
 
 ## Running costs, savings and payback {#running-costs-savings-and-payback}
 
@@ -758,7 +763,6 @@ That is the discipline the table is meant to enforce. If a 5 kWh battery adds £
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame youtube-embed-consent-gated" data-phoenix-embed="youtube" data-video-id="EYeHB3CC9L8" data-embed-src="https://www.youtube-nocookie.com/embed/EYeHB3CC9L8" data-embed-title="Basic Solar Components &amp; How They Work - Solar Panels, Inverter, Batteries, &amp; More Explained (Ep. 2)"><button type="button" class="youtube-embed-consent-play" data-phoenix-embed-play><span class="visually-hidden">Play video: Basic Solar Components &amp; How They Work - Solar Panels, Inverter, Batteries, &amp; More Explained (Ep. 2)</span><span class="youtube-embed-link-kicker">YouTube</span><span class="youtube-embed-title">Basic Solar Components &amp; How They Work - Solar Panels, Inverter, Batteries, &amp; More Explained (Ep. 2)</span><span class="youtube-embed-consent-note">Play loads YouTube only after you consent.</span></button><noscript><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=EYeHB3CC9L8" target="_blank" rel="noopener noreferrer">Open on YouTube</a></noscript></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=EYeHB3CC9L8" target="_blank" rel="noopener noreferrer">Basic Solar Components &amp; How They Work - Solar Panels, Inverter, Batteries, &amp; More Explained (Ep. 2)</a></p><p class="youtube-embed-meta">Channel: The Solar Lab</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=EYeHB3CC9L8" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=EYeHB3CC9L8">Open on YouTube</a></p></div></div></div>
 
 ## What changes the payback {#what-changes-the-payback}
 
@@ -799,7 +803,6 @@ If the installer cannot provide those assumptions, the payback figure is a sales
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame youtube-embed-consent-gated" data-phoenix-embed="youtube" data-video-id="6cIfWXPoN4I" data-embed-src="https://www.youtube-nocookie.com/embed/6cIfWXPoN4I" data-embed-title="My parents’ house now decides when to buy electricity"><button type="button" class="youtube-embed-consent-play" data-phoenix-embed-play><span class="visually-hidden">Play video: My parents’ house now decides when to buy electricity</span><span class="youtube-embed-link-kicker">YouTube</span><span class="youtube-embed-title">My parents’ house now decides when to buy electricity</span><span class="youtube-embed-consent-note">Play loads YouTube only after you consent.</span></button><noscript><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=6cIfWXPoN4I" target="_blank" rel="noopener noreferrer">Open on YouTube</a></noscript></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=6cIfWXPoN4I" target="_blank" rel="noopener noreferrer">My parents’ house now decides when to buy electricity</a></p><p class="youtube-embed-meta">Channel: Battery Man</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=6cIfWXPoN4I" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=6cIfWXPoN4I">Open on YouTube</a></p></div></div></div>
 
 ## Endnotes {#endnotes}
 

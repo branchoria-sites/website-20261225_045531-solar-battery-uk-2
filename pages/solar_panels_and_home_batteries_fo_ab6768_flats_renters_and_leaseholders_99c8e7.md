@@ -458,9 +458,9 @@ sibling_links:
   short_title: How solar panels and home batteries work in a UK home
   heading_title: How solar panels and home batteries work in a UK home
 - basename: solar_panels_and_home_batteries_fo_ab6768_glossary_407257
-  title: 'Solar and home battery glossary: key terms, units... | Solar Panels and Home Batteries for a Typical UK Home in 2026'
+  title: 'Solar and home battery glossary: key terms, units and standards | Solar Panels and Home Batteries for a Typical UK Home in 2026'
   permalink: /solar-and-home-battery-glossary-key/
-  short_title: 'Solar and home battery glossary: key terms, units...'
+  short_title: 'Solar and home battery glossary: key terms, units and standards'
   heading_title: 'Solar and home battery glossary: key terms, units and standards'
 - basename: solar_panels_and_home_batteries_fo_ab6768_solar_vs_battery_vs_both_04688d
   title: Solar only vs solar plus battery vs battery only | Solar Panels and Home Batteries for a Typical UK Home in 2026
@@ -468,9 +468,9 @@ sibling_links:
   short_title: Solar only vs solar plus battery vs battery only
   heading_title: 'Solar only vs solar plus battery vs battery only: which is right for your home?'
 - basename: solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4
-  title: Solar panel and home battery costs, payback and savings in the UK... | Solar Panels and Home Batteries for a Typical UK Home in 2026
+  title: Solar panel and home battery costs, payback... | Solar Panels and Home Batteries for a Typical UK Home in 2026
   permalink: /solar-panel-and-home-battery-costs/
-  short_title: Solar panel and home battery costs, payback and savings in the UK...
+  short_title: Solar panel and home battery costs, payback...
   heading_title: Solar panel and home battery costs, payback and savings in the UK in 2026
 - basename: solar_panels_and_home_batteries_fo_ab6768_sources_bce16d
   title: Sources and verification | Solar Panels and Home Batteries for a Typical UK Home in 2026
@@ -491,9 +491,9 @@ branch_preview_limit: 8
 parent_contents_permalink: /solar-panels-and-home-batteries/contents/
 up_link:
   basename: solar_panels_and_home_batteries_fo_ab6768
-  title: Solar Panels and Home Batteries for a Typical UK Home...
+  title: solar panels and home batteries for a typical UK h
   permalink: /solar-panels-and-home-batteries/
-  short_title: Solar Panels and Home Batteries for a Typical UK Home...
+  short_title: solar panels and home batteries for a typical UK h
   heading_title: Solar Panels and Home Batteries for a Typical UK Home in 2026
 toc_items:
 - level: 2
@@ -547,6 +547,10 @@ image: /assets/images/solar_panels_and_home_batteries_fo_ab6768_flats_renters_an
 share_hook: Planning, listed buildings and safety
 social_card_layout: image
 social_image_alt: Preview card for "Solar panels and batteries for flats, renters and leaseholders in the UK", with the selected article image beside the title.
+overview_data:
+  summary: In 2026 a flat or a rental no longer means no solar. Since 27 August 2026 households across Great Britain can buy plug-in solar kits and connect them to an ordinary wall socket, capped at 800W, with retail prices starting around £499. Government estimates put savings at up to £110 a year and suggest a kit can supply up to 20% of an average home's electricity while the sun shines. But a plug-in kit is not a rooftop…
+  intro: In 2026 a flat or a rental no longer means no solar. Since 27 August 2026 households across Great Britain can buy plug-in solar kits and connect them to an ordinary wall socket, capped at 800W, with retail prices starting around £499. Government estimates put savings at up to £110 a year and suggest a kit can supply up to 20% of an average home's electricity while the sun shines. But a plug-in kit is not a rooftop…
+  heading: Solar panels and batteries for flats, renters and leaseholders in the UK
 source_count: 13
 decision_summary:
   verdict: Plug-in solar has opened a genuine route for some renters and flat owners, but rooftop solar on a block remains a landlord or freeholder decision, and a home battery is rarely a realistic standalone purchase for a tenant.
@@ -583,9 +587,9 @@ Related pages in this guide: [How solar and batteries work]({{ 'how-solar-panels
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this section</h3>
 <ul>
-<li><a href="{{ '/solar-and-home-battery-glossary-key/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar and home battery glossary: key terms, units and standards</span></a></li>
+<li><a href="{{ '/solar-panel-and-home-battery-costs/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar panel and home battery costs, payback and savings in the UK...</span><span class="article-branch-link-heading">Solar panel and home battery costs, payback and savings in the UK in 2026</span></a></li>
 <li><a href="{{ '/choosing-an-installer/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Choosing an installer</span><span class="article-branch-link-heading">Choosing a solar installer: MCS certification, warranties and avoiding scams</span></a></li>
-<li><a href="{{ '/solar-panels-and-home-batteries/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">solar panels and home batteries for a typical UK h</span><span class="article-branch-link-heading">Solar Panels and Home Batteries for a Typical UK Home in 2026</span></a></li>
+<li><a href="{{ '/faq-and-myths/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">FAQ and myths</span><span class="article-branch-link-heading">Solar panels and home batteries: common questions and myths</span></a></li>
 <li><a href="{{ '/solar-only-vs-solar-plus-battery-vs/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar only vs solar plus battery vs battery only</span><span class="article-branch-link-heading">Solar only vs solar plus battery vs battery only: which is right for your home?</span></a></li>
 <li><a href="{{ '/which-solar-and-battery-setup-suits/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Which household are you?</span><span class="article-branch-link-heading">Which solar and battery setup suits your household? Recommendations by home type and usage</span></a></li>
 </ul>
