@@ -61,12 +61,10 @@
  {
   "year": 2024,
   "date": "2024",
-  "text": "The technical standards behind those checks are published by the standards bodies themselves: PAS 63100:2024 sets the fire-protection specification for battery storage in dwellings , BS 7671 (the IET Wiring Regulations) governs the electrical installation , and manufacturer datasheets such as GivEnergy's Giv-Bat 9.5 Gen 3 and Tesla's Powerwall 3 state the capacity, warranty and operating limits of",
+  "text": "The technical standards behind those checks are published by the standards bodies themselves: PAS 63100:2024 sets the fire-protection specification for battery storage in dwellings , and BS 7671 (the IET Wiring Regulations) governs the electrical installation .",
   "markers": [
    13,
-   14,
-   15,
-   16
+   14
   ],
   "page": "/sources-and-verification/",
   "page_title": "Sources, official data and how to verify claims"

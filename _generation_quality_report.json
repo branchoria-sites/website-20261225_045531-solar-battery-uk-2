@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-25T07:08:18.091048Z",
+  "generated_at_utc": "2026-12-25T07:29:36.467869Z",
   "report_schema_version": 1,
   "commerce_render_census": {
     "schema_version": 1,
@@ -71,7 +71,7 @@
     "total_uncertainty_hedges_outside_conflict_sentences": 4,
     "total_unattributed_conflict_sentences": 1,
     "total_attributed_conflict_sentences": 7,
-    "total_sentences_below_floor": 67,
+    "total_sentences_below_floor": 68,
     "total_conflict_signals_below_floor": 0,
     "total_markup_spans_removed": 6204,
     "total_markup_chars_removed": 276187,
@@ -228,7 +228,7 @@
     "total_entity_encoded_liquid_hits": 0,
     "pages_hidden_from_navigation": 0,
     "average_word_count": 3746,
-    "median_readability_grade": 20.029917274469234,
+    "median_readability_grade": 19.993909460119248,
     "pages_with_endnotes_heading": 14,
     "pages_with_structured_content_panels": 4,
     "total_content_enhancement_panels": 4,
@@ -814,9 +814,9 @@
       "permalink": "/solar-panel-and-home-battery-costs/",
       "word_count": 4734,
       "word_count_source": "joined_page_body_lines_visible_text",
-      "word_count_input_sha256": "6b7ffe9cf51ac921ec20ad5b3b3f485c83146b03efb43d8c1c78ce48c2f932b9",
+      "word_count_input_sha256": "8527d9a218d711dbb5874efaed2ac5b3721adfc065142eb18ff46ab20dc92a8d",
       "char_count": 62094,
-      "readability_grade": 19.152304196858612,
+      "readability_grade": 19.099319065490864,
       "line_count": 109,
       "heading_count": 8,
       "h2_count": 8,
@@ -850,7 +850,7 @@
       "source_conflict_status": "conflict_attributed",
       "source_conflict_signal_count": 1,
       "source_conflict_unattributed_count": 0,
-      "source_conflict_sentences_below_floor": 8,
+      "source_conflict_sentences_below_floor": 9,
       "source_conflict_conflict_signals_below_floor": 0,
       "source_labels_outside_conflict_sentences": 1,
       "markup_spans_removed": 551,
@@ -1059,9 +1059,9 @@
         }
       ],
       "citation_balance_claim_citation_coverage": {
-        "sentences_total": 118,
+        "sentences_total": 119,
         "sentences_cited": 26,
-        "uncited_sentence_count": 92,
+        "uncited_sentence_count": 93,
         "uncited_examples": [
           "<!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search re",
           "Related page in this guide: [EV owners and smart tariffs]({{ 'ev-owners-and-smart-tariffs/' | relative_url }}).",
@@ -1072,8 +1072,8 @@
       "content_distinctiveness": {
         "tokens": 5318,
         "type_token_ratio": 0.1527,
-        "prose_sentences": 139,
-        "distinct_prose_sentences": 138,
+        "prose_sentences": 140,
+        "distinct_prose_sentences": 139,
         "worst_repeated_sentence": "solar costs use the  7 600 uk average and the reported  5 000 10 000 range  battery additions are illustrative because no single uk 2026 battery price is in the",
         "worst_repeat_count": 1,
         "repeated_span_token_share": 0.1025,
@@ -2168,11 +2168,11 @@
       "basename": "solar_panels_and_home_batteries_fo_ab6768_grants_vat_and_export_payments_480d3b",
       "title": "Grants, VAT relief and export payments for solar and batteries in the UK in 2026",
       "permalink": "/grants-vat-relief-and-export-payments/",
-      "word_count": 3792,
+      "word_count": 3791,
       "word_count_source": "joined_page_body_lines_visible_text",
-      "word_count_input_sha256": "2427de5aed682471ae3ff45f57dd07abcbcf165bc88a1abd30df3996bfa563ac",
-      "char_count": 40393,
-      "readability_grade": 21.804293985247856,
+      "word_count_input_sha256": "7afefd2bed293d2e5dd10e94d59ad9cc909a8a0282dba26f2567ad12a6657fe9",
+      "char_count": 40389,
+      "readability_grade": 21.688264639039307,
       "line_count": 95,
       "heading_count": 8,
       "h2_count": 8,
@@ -2191,7 +2191,7 @@
       "untracked_book_cards_suppressed": 0,
       "ebay_listing_card_count": 0,
       "affiliate_search_block_count": 0,
-      "conclusion_sentence_count": 63,
+      "conclusion_sentence_count": 64,
       "conclusion_repeats_introduction": false,
       "conclusion_repeats_earlier_prose": true,
       "conclusion_intro_jaccard": 0.095,
@@ -2227,13 +2227,13 @@
       "commercial_landing_marker": false,
       "commercial_unit_count": 0,
       "commercial_unit_density_per_1k": 0.0,
-      "commercial_word_count": 3792,
+      "commercial_word_count": 3791,
       "measurement": "measured_clear",
       "measurement_reason": "",
       "density_word_count_basis": {
         "field": "commercial_word_count",
         "source": "count_visible_words",
-        "raw_word_count": 3792
+        "raw_word_count": 3791
       },
       "density_unit_count_basis": {
         "field": "commercial_unit_count",
@@ -2403,7 +2403,7 @@
           "endnote-17",
           "endnote-18"
         ],
-        "body_word_count": 2986,
+        "body_word_count": 2985,
         "citations_per_100_body_words": 0.402,
         "max_consecutive_cited_sentences": 2,
         "reference_block_boundary": "## Endnotes\n"
@@ -2417,9 +2417,9 @@
         }
       ],
       "citation_balance_claim_citation_coverage": {
-        "sentences_total": 87,
+        "sentences_total": 88,
         "sentences_cited": 10,
-        "uncited_sentence_count": 77,
+        "uncited_sentence_count": 78,
         "uncited_examples": [
           "<!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search re",
           "For the wider context, see [Solar panels and home batteries: common questions and myths]({{ 'faq-and-myths/' | relative_",
@@ -2428,13 +2428,13 @@
       },
       "citation_balance_grants_authority": false,
       "content_distinctiveness": {
-        "tokens": 3954,
-        "type_token_ratio": 0.2028,
-        "prose_sentences": 100,
-        "distinct_prose_sentences": 99,
+        "tokens": 3953,
+        "type_token_ratio": 0.2029,
+        "prose_sentences": 101,
+        "distinct_prose_sentences": 100,
         "worst_repeated_sentence": "rates vary by supplier and change over time  the evidence available for this page did not verify current per kwh figures  so confirm rates  contract length and ",
         "worst_repeat_count": 1,
-        "repeated_span_token_share": 0.1775,
+        "repeated_span_token_share": 0.1776,
         "judged": true,
         "filler_suspect": false
       },
@@ -2718,9 +2718,9 @@
       "permalink": "/choosing-an-installer/",
       "word_count": 3994,
       "word_count_source": "joined_page_body_lines_visible_text",
-      "word_count_input_sha256": "008707e6da80061a0de9bf8bb1ce30ec882e3e473b429cf24b485ec6200071a1",
-      "char_count": 52313,
-      "readability_grade": 20.437704764824,
+      "word_count_input_sha256": "58952011933ba88a97a2765ab35f26e58451c648b2927b9e027b0e91aa78d598",
+      "char_count": 52311,
+      "readability_grade": 20.36568913612403,
       "line_count": 117,
       "heading_count": 9,
       "h2_count": 9,
@@ -2739,7 +2739,7 @@
       "untracked_book_cards_suppressed": 0,
       "ebay_listing_card_count": 0,
       "affiliate_search_block_count": 0,
-      "conclusion_sentence_count": 62,
+      "conclusion_sentence_count": 63,
       "conclusion_repeats_introduction": false,
       "conclusion_repeats_earlier_prose": false,
       "conclusion_intro_jaccard": 0.078,
@@ -2961,9 +2961,9 @@
         }
       ],
       "citation_balance_claim_citation_coverage": {
-        "sentences_total": 89,
+        "sentences_total": 90,
         "sentences_cited": 26,
-        "uncited_sentence_count": 63,
+        "uncited_sentence_count": 64,
         "uncited_examples": [
           "<!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search re",
           "Related page in this guide: [Grants, VAT and export payments]({{ 'grants-vat-relief-and-export-payments/' | relative_url",
@@ -2974,11 +2974,11 @@
       "content_distinctiveness": {
         "tokens": 4266,
         "type_token_ratio": 0.2032,
-        "prose_sentences": 107,
-        "distinct_prose_sentences": 107,
-        "worst_repeated_sentence": "components type buying checklist title before you sign  solar and battery installer checklist intro check every item before paying a deposit  and keep the evide",
+        "prose_sentences": 108,
+        "distinct_prose_sentences": 108,
+        "worst_repeated_sentence": "an uncertified installer should be treated as a red flag must have true how to check ask for the registration number and company name  then search the scheme s ",
         "worst_repeat_count": 1,
-        "repeated_span_token_share": 0.131,
+        "repeated_span_token_share": 0.1177,
         "judged": true,
         "filler_suspect": false
       },
@@ -3250,9 +3250,9 @@
       "permalink": "/sources-and-verification/",
       "word_count": 2812,
       "word_count_source": "joined_page_body_lines_visible_text",
-      "word_count_input_sha256": "a84b801c0526d9b5c2068bdea5d49715bafdcc4a5c83fa5ca0cdcf7d2713520e",
+      "word_count_input_sha256": "85b923fb52478ff16e8c794fce33bbec2c23b09cd11a0508754e22ea78a7d1c0",
       "char_count": 38821,
-      "readability_grade": 20.558808157710846,
+      "readability_grade": 20.462817445636542,
       "line_count": 93,
       "heading_count": 6,
       "h2_count": 6,
@@ -3483,19 +3483,19 @@
         ],
         "body_word_count": 1675,
         "citations_per_100_body_words": 1.134,
-        "max_consecutive_cited_sentences": 3,
+        "max_consecutive_cited_sentences": 4,
         "reference_block_boundary": "## Endnotes\n"
       },
       "citation_balance_flags": [
         {
           "type": "citation_run",
-          "detail": "3 consecutive body sentences each carry an inline citation",
-          "run_length": 3
+          "detail": "4 consecutive body sentences each carry an inline citation",
+          "run_length": 4
         }
       ],
       "citation_balance_claim_citation_coverage": {
-        "sentences_total": 57,
-        "sentences_cited": 15,
+        "sentences_total": 58,
+        "sentences_cited": 16,
         "uncited_sentence_count": 42,
         "uncited_examples": [
           "<!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search re",
@@ -3803,9 +3803,9 @@
       "permalink": "/which-solar-and-battery-setup-suits/",
       "word_count": 4481,
       "word_count_source": "joined_page_body_lines_visible_text",
-      "word_count_input_sha256": "92f74050f67c8b522fba388f969cb1c86062c23409ff7eb5ecd4ee6f15ace138",
+      "word_count_input_sha256": "02a90a991ae0edfcfeb1d78ace92788ac1899e8003d88c73854e45626e317f87",
       "char_count": 51832,
-      "readability_grade": 21.18041463767634,
+      "readability_grade": 21.02028631361944,
       "line_count": 100,
       "heading_count": 8,
       "h2_count": 8,
@@ -3824,7 +3824,7 @@
       "untracked_book_cards_suppressed": 0,
       "ebay_listing_card_count": 0,
       "affiliate_search_block_count": 0,
-      "conclusion_sentence_count": 61,
+      "conclusion_sentence_count": 63,
       "conclusion_repeats_introduction": false,
       "conclusion_repeats_earlier_prose": false,
       "conclusion_intro_jaccard": 0.04,
@@ -4047,9 +4047,9 @@
       },
       "citation_balance_flags": [],
       "citation_balance_claim_citation_coverage": {
-        "sentences_total": 84,
+        "sentences_total": 86,
         "sentences_cited": 18,
-        "uncited_sentence_count": 66,
+        "uncited_sentence_count": 68,
         "uncited_examples": [
           "<!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search re",
           "Related page in this guide: [FAQ and myths]({{ 'faq-and-myths/' | relative_url }}).",
@@ -4060,8 +4060,8 @@
       "content_distinctiveness": {
         "tokens": 4806,
         "type_token_ratio": 0.1844,
-        "prose_sentences": 100,
-        "distinct_prose_sentences": 100,
+        "prose_sentences": 102,
+        "distinct_prose_sentences": 102,
         "worst_repeated_sentence": "where the building and electricity supply allow  a small compliant plug in system can cut daytime imports without roof work   best for   renters and leaseholder",
         "worst_repeat_count": 1,
         "repeated_span_token_share": 0.0772,
@@ -4092,7 +4092,7 @@
   },
   "brand_coherence": {
     "schema_version": 2,
-    "generated_at": "2026-12-25T07:08:18",
+    "generated_at": "2026-12-25T07:29:36",
     "brand_name": "UK Solar & Battery Guide 2026",
     "brand_tokens_searched": [
       "uk",

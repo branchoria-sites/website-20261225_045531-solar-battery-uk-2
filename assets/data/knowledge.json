@@ -161,7 +161,7 @@
    "citation_count": 35,
    "unique_sources": 12,
    "modality_counts": {
-    "statement": 78,
+    "statement": 79,
     "reported_fact": 7,
     "inference": 15,
     "speculation": 1
@@ -586,7 +586,7 @@
    "modality_counts": {
     "statement": 41,
     "inference": 4,
-    "reported_fact": 3
+    "reported_fact": 4
    }
   },
   {
@@ -672,7 +672,7 @@
    "citation_count": 22,
    "unique_sources": 15,
    "modality_counts": {
-    "statement": 53,
+    "statement": 55,
     "inference": 8,
     "reported_fact": 2
    }
@@ -2303,7 +2303,7 @@
   },
   {
    "page": "/solar-panel-and-home-battery-costs/",
-   "text": "Those gross figures do not show which option is best: a solar-only system with £500–£760 of annual bill savings would reduce its net ten-year cost by £5,000–£7,600, which is why the solar-only payback can be around ten years .",
+   "text": "A solar-only system with £500–£760 of annual bill savings would reduce its net ten-year cost by £5,000–£7,600, which is why the solar-only payback can be around ten years .",
    "modality": "statement",
    "markers": [
     3,
@@ -5407,13 +5407,11 @@
   },
   {
    "page": "/sources-and-verification/",
-   "text": "The technical standards behind those checks are published by the standards bodies themselves: PAS 63100:2024 sets the fire-protection specification for battery storage in dwellings , BS 7671 (the IET Wiring Regulations) governs the electrical installation , and manufacturer datasheets such as GivEnergy's Giv-Bat 9.5 Gen 3 and Tesla's Powerwall 3 state the capacity, warranty and operating limits of specific products .",
+   "text": "The technical standards behind those checks are published by the standards bodies themselves: PAS 63100:2024 sets the fire-protection specification for battery storage in dwellings , and BS 7671 (the IET Wiring Regulations) governs the electrical installation .",
    "modality": "reported_fact",
    "markers": [
     13,
-    14,
-    15,
-    16
+    14
    ],
    "refs": [
     {
@@ -5427,7 +5425,18 @@
      "href": "https://electrical.theiet.org/bs-7671-18th-edition-wiring-regulations/",
      "domain": "electrical.theiet.org",
      "label": "IET, “BS 7671:2018+A4:2026 Requirements for Electrical Installations”, https://electrical.theiet.org/bs-7671-18th-edition-wiring-regulations/. Updated 2026. Accessed 25 December 2026"
-    },
+    }
+   ]
+  },
+  {
+   "page": "/sources-and-verification/",
+   "text": "Manufacturer datasheets such as GivEnergy's Giv-Bat 9.5 Gen 3 and Tesla's Powerwall 3 state the capacity, warranty and operating limits of specific products .",
+   "modality": "reported_fact",
+   "markers": [
+    15,
+    16
+   ],
+   "refs": [
     {
      "marker": 15,
      "href": "https://givenergy.com/wp-content/uploads/2026/03/UK-Datasheet-Giv-Bat-9.5-Gen-3-v2.pdf",

@@ -3,7 +3,7 @@ layout: default
 title: "About UK Solar & Battery Guide 2026"
 permalink: /about/
 description: "What UK Solar & Battery Guide 2026 covers and how its content is produced."
-last_modified_at: "2026-12-25 07:07:07"
+last_modified_at: "2026-12-25 07:28:32"
 structured_data_article: false
 toc_items:
   - level: 2

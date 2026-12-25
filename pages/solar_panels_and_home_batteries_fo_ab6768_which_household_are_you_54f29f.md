@@ -788,7 +788,7 @@ The card for your household gives a starting recommendation; the matrix gives th
 </table>
 </div>
 
-<p class="decision-recommendation-note">Under these weights, solar only is the best default for a typical house, solar plus battery wins when evening demand and tariff spreads are strong, battery only is weak unless the tariff spread is unusually wide, and no solar remains the baseline where permission or roof conditions block installation.</p>
+<p class="decision-recommendation-note">Under these weights, solar only is the best default for a typical house. Solar plus battery wins when evening demand and tariff spreads are strong. Battery only is weak unless the tariff spread is unusually wide, and no solar remains the baseline where permission or roof conditions block installation.</p>
 </section>
 
 

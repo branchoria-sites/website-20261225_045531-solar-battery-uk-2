@@ -1,6 +1,6 @@
 {
   "version": 10,
-  "generated_at_utc": "2026-12-25T07:05:48.497978Z",
+  "generated_at_utc": "2026-12-25T07:27:20.449938Z",
   "incremental_enabled": true,
   "files": {
     "solar_panels_and_home_batteries_fo_ab6768": {
@@ -419,7 +419,7 @@
       }
     },
     "solar_panels_and_home_batteries_fo_ab6768_sources_bce16d": {
-      "fingerprint": "04139d847d1502224533355808afe3f34a6f184bac44c8a51d55eb7849a5cda3",
+      "fingerprint": "b91fa12ac7f2fef97d15de8b5545b31eb531ace1e7a573e00b9c5f1f727532b3",
       "fingerprint_debug": {
         "version": 10,
         "base_name": "solar_panels_and_home_batteries_fo_ab6768_sources_bce16d",
@@ -435,7 +435,7 @@
         "settings_hash": "721f9422f2da5e14d3b500236ac8c149f82a1923faec4482aabbc5588040dc3f",
         "dependency_count": 12,
         "dependencies": {
-          "solar_panels_and_home_batteries_fo_ab6768_sources_bce16d.md": "bdd3fa216d5de0598e1e008dd957df3e0c91da6ca5161c57b8a69c33796f7cc8",
+          "solar_panels_and_home_batteries_fo_ab6768_sources_bce16d.md": "83f18317a4aa32d85123e9b2718c75d137d545374512e389648191bd80c9c90a",
           "solar_panels_and_home_batteries_fo_ab6768_sources_bce16d.manifest.json": "7dc743a8f0efbdd9405d7248aa60fbabe0c9a2f06d4a09275f21663443692bd5",
           "solar_panels_and_home_batteries_fo_ab6768_sources_bce16d_sources_panel.json": "100626600307bbf737556216e66ef6869f3d3d1154c404bd92c33f10788f05ac",
           "solar_panels_and_home_batteries_fo_ab6768_sources_bce16d_metadata.json": "94f699d2b084236a2bb31baccdbb15a0d33e766b816fbea8ffe071a2ea2222d4",
@@ -450,16 +450,16 @@
         }
       },
       "output_page": "pages/solar_panels_and_home_batteries_fo_ab6768_sources_bce16d.md",
-      "artifact_sha256": "5ca7c9c0884dd931765f5f12c15189463f6bd3f83126679b1ae4e51ac16cf6ea",
+      "artifact_sha256": "013c0f8c04bdbbd5e684acb64c0b68dc8cbf26423fdd5f3d616939ff3fd7ebe5",
       "quality_record": {
         "basename": "solar_panels_and_home_batteries_fo_ab6768_sources_bce16d",
         "title": "Sources, official data and how to verify claims",
         "permalink": "/sources-and-verification/",
         "word_count": 2812,
         "word_count_source": "joined_page_body_lines_visible_text",
-        "word_count_input_sha256": "a84b801c0526d9b5c2068bdea5d49715bafdcc4a5c83fa5ca0cdcf7d2713520e",
+        "word_count_input_sha256": "85b923fb52478ff16e8c794fce33bbec2c23b09cd11a0508754e22ea78a7d1c0",
         "char_count": 38821,
-        "readability_grade": 20.558808157710846,
+        "readability_grade": 20.462817445636542,
         "line_count": 93,
         "heading_count": 6,
         "h2_count": 6,
@@ -690,19 +690,19 @@
           ],
           "body_word_count": 1675,
           "citations_per_100_body_words": 1.134,
-          "max_consecutive_cited_sentences": 3,
+          "max_consecutive_cited_sentences": 4,
           "reference_block_boundary": "## Endnotes\n"
         },
         "citation_balance_flags": [
           {
             "type": "citation_run",
-            "detail": "3 consecutive body sentences each carry an inline citation",
-            "run_length": 3
+            "detail": "4 consecutive body sentences each carry an inline citation",
+            "run_length": 4
           }
         ],
         "citation_balance_claim_citation_coverage": {
-          "sentences_total": 57,
-          "sentences_cited": 15,
+          "sentences_total": 58,
+          "sentences_cited": 16,
           "uncited_sentence_count": 42,
           "uncited_examples": [
             "<!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search re",
@@ -1335,7 +1335,7 @@
       }
     },
     "solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4": {
-      "fingerprint": "4280ceee3b221f4433912a9766afae6708a2f3b3248aec9c256f09846d670334",
+      "fingerprint": "0cdfe67cd89e06ae94194f4da2e48eea36ed809b3c01367fc4396547011a695e",
       "fingerprint_debug": {
         "version": 10,
         "base_name": "solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4",
@@ -1351,7 +1351,7 @@
         "settings_hash": "721f9422f2da5e14d3b500236ac8c149f82a1923faec4482aabbc5588040dc3f",
         "dependency_count": 12,
         "dependencies": {
-          "solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4.md": "6c0269e190b8b4d3ad60e547360cf4eebbd0643718277e5ea503894e348efd28",
+          "solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4.md": "31c5f1e06b4b3f5822d34c9eaeef50be3b1c5e4e0bb0e473fd1c4068683bf4d0",
           "solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4.manifest.json": "d877ddce5b72ac12fca24e4b3d9a06774d27626beecc183cd2edef4e00ccf29d",
           "solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4_sources_panel.json": "100626600307bbf737556216e66ef6869f3d3d1154c404bd92c33f10788f05ac",
           "solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4_metadata.json": "cd1c17aa6432567ab318ddbe4e650da5d64a35d5f0bbe68316c0d67b003ecedc",
@@ -1366,16 +1366,16 @@
         }
       },
       "output_page": "pages/solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4.md",
-      "artifact_sha256": "80d53e23f99077dca71b3142c9dc188e1fbcbec38f92b7921561427b0066ee41",
+      "artifact_sha256": "61fcb1b6368dd0b17f38812cc3736381130b426de1a9c0562692919f27a0d18f",
       "quality_record": {
         "basename": "solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4",
         "title": "Solar panel and home battery costs, payback and savings in the UK in 2026",
         "permalink": "/solar-panel-and-home-battery-costs/",
         "word_count": 4734,
         "word_count_source": "joined_page_body_lines_visible_text",
-        "word_count_input_sha256": "6b7ffe9cf51ac921ec20ad5b3b3f485c83146b03efb43d8c1c78ce48c2f932b9",
+        "word_count_input_sha256": "8527d9a218d711dbb5874efaed2ac5b3721adfc065142eb18ff46ab20dc92a8d",
         "char_count": 62094,
-        "readability_grade": 19.152304196858612,
+        "readability_grade": 19.099319065490864,
         "line_count": 109,
         "heading_count": 8,
         "h2_count": 8,
@@ -1409,7 +1409,7 @@
         "source_conflict_status": "conflict_attributed",
         "source_conflict_signal_count": 1,
         "source_conflict_unattributed_count": 0,
-        "source_conflict_sentences_below_floor": 8,
+        "source_conflict_sentences_below_floor": 9,
         "source_conflict_conflict_signals_below_floor": 0,
         "source_labels_outside_conflict_sentences": 1,
         "markup_spans_removed": 551,
@@ -1618,9 +1618,9 @@
           }
         ],
         "citation_balance_claim_citation_coverage": {
-          "sentences_total": 118,
+          "sentences_total": 119,
           "sentences_cited": 26,
-          "uncited_sentence_count": 92,
+          "uncited_sentence_count": 93,
           "uncited_examples": [
             "<!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search re",
             "Related page in this guide: [EV owners and smart tariffs]({{ 'ev-owners-and-smart-tariffs/' | relative_url }}).",
@@ -1631,8 +1631,8 @@
         "content_distinctiveness": {
           "tokens": 5318,
           "type_token_ratio": 0.1527,
-          "prose_sentences": 139,
-          "distinct_prose_sentences": 138,
+          "prose_sentences": 140,
+          "distinct_prose_sentences": 139,
           "worst_repeated_sentence": "solar costs use the  7 600 uk average and the reported  5 000 10 000 range  battery additions are illustrative because no single uk 2026 battery price is in the",
           "worst_repeat_count": 1,
           "repeated_span_token_share": 0.1025,
@@ -1644,7 +1644,7 @@
       }
     },
     "solar_panels_and_home_batteries_fo_ab6768_which_household_are_you_54f29f": {
-      "fingerprint": "7f045b6165f7452025ab04004ccfbce93d76eff46b08ca1852b062b3e5a94bed",
+      "fingerprint": "d556e1a4aa124e9d0cbffdbd6f89fbace4abea20f6eee04f2a917398651145cd",
       "fingerprint_debug": {
         "version": 10,
         "base_name": "solar_panels_and_home_batteries_fo_ab6768_which_household_are_you_54f29f",
@@ -1660,7 +1660,7 @@
         "settings_hash": "721f9422f2da5e14d3b500236ac8c149f82a1923faec4482aabbc5588040dc3f",
         "dependency_count": 12,
         "dependencies": {
-          "solar_panels_and_home_batteries_fo_ab6768_which_household_are_you_54f29f.md": "c009d7954c522a25f733549955bf335b3bf138cd0ebb80917f8febd6f46d061c",
+          "solar_panels_and_home_batteries_fo_ab6768_which_household_are_you_54f29f.md": "a64e44f883f40b3764e480c5edabd09cf4550f6902c26dbaa4a211487b92074a",
           "solar_panels_and_home_batteries_fo_ab6768_which_household_are_you_54f29f.manifest.json": "7d7516fab76e6a7212cc33dda030a4bff26417ae60da25124f9714ae90464459",
           "solar_panels_and_home_batteries_fo_ab6768_which_household_are_you_54f29f_sources_panel.json": "100626600307bbf737556216e66ef6869f3d3d1154c404bd92c33f10788f05ac",
           "solar_panels_and_home_batteries_fo_ab6768_which_household_are_you_54f29f_metadata.json": "8b3760014561199b3303e5070af8818ec9442f92462b5a04bb8bf27c0643245a",
@@ -1675,16 +1675,16 @@
         }
       },
       "output_page": "pages/solar_panels_and_home_batteries_fo_ab6768_which_household_are_you_54f29f.md",
-      "artifact_sha256": "68fbf4166ac7da6858be5c540cee7caf7967399a6536f9566badb86f09d20abb",
+      "artifact_sha256": "974c318e1e1d5a492faf39fdb4c63e976e197f89d264f12200c384317858e610",
       "quality_record": {
         "basename": "solar_panels_and_home_batteries_fo_ab6768_which_household_are_you_54f29f",
         "title": "Which solar and battery setup suits your household? Recommendations by home type and usage",
         "permalink": "/which-solar-and-battery-setup-suits/",
         "word_count": 4481,
         "word_count_source": "joined_page_body_lines_visible_text",
-        "word_count_input_sha256": "92f74050f67c8b522fba388f969cb1c86062c23409ff7eb5ecd4ee6f15ace138",
+        "word_count_input_sha256": "02a90a991ae0edfcfeb1d78ace92788ac1899e8003d88c73854e45626e317f87",
         "char_count": 51832,
-        "readability_grade": 21.18041463767634,
+        "readability_grade": 21.02028631361944,
         "line_count": 100,
         "heading_count": 8,
         "h2_count": 8,
@@ -1703,7 +1703,7 @@
         "untracked_book_cards_suppressed": 0,
         "ebay_listing_card_count": 0,
         "affiliate_search_block_count": 0,
-        "conclusion_sentence_count": 61,
+        "conclusion_sentence_count": 63,
         "conclusion_repeats_introduction": false,
         "conclusion_repeats_earlier_prose": false,
         "conclusion_intro_jaccard": 0.04,
@@ -1926,9 +1926,9 @@
         },
         "citation_balance_flags": [],
         "citation_balance_claim_citation_coverage": {
-          "sentences_total": 84,
+          "sentences_total": 86,
           "sentences_cited": 18,
-          "uncited_sentence_count": 66,
+          "uncited_sentence_count": 68,
           "uncited_examples": [
             "<!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search re",
             "Related page in this guide: [FAQ and myths]({{ 'faq-and-myths/' | relative_url }}).",
@@ -1939,8 +1939,8 @@
         "content_distinctiveness": {
           "tokens": 4806,
           "type_token_ratio": 0.1844,
-          "prose_sentences": 100,
-          "distinct_prose_sentences": 100,
+          "prose_sentences": 102,
+          "distinct_prose_sentences": 102,
           "worst_repeated_sentence": "where the building and electricity supply allow  a small compliant plug in system can cut daytime imports without roof work   best for   renters and leaseholder",
           "worst_repeat_count": 1,
           "repeated_span_token_share": 0.0772,
@@ -1952,7 +1952,7 @@
       }
     },
     "solar_panels_and_home_batteries_fo_ab6768_installers_mcs_and_scams_a9ca4f": {
-      "fingerprint": "dd5cb19e20b5b4a0f8e29d9742c88f150ddd483d227a632aac74fb501c42096f",
+      "fingerprint": "d384bf3b86eee656a83c6505f97c997136420b32db3a9af114d7cb507d6a2f3c",
       "fingerprint_debug": {
         "version": 10,
         "base_name": "solar_panels_and_home_batteries_fo_ab6768_installers_mcs_and_scams_a9ca4f",
@@ -1968,7 +1968,7 @@
         "settings_hash": "721f9422f2da5e14d3b500236ac8c149f82a1923faec4482aabbc5588040dc3f",
         "dependency_count": 12,
         "dependencies": {
-          "solar_panels_and_home_batteries_fo_ab6768_installers_mcs_and_scams_a9ca4f.md": "c0c005edec7286e488217fdd9e0ad50d5cd2aae6e13864906ff6e0addd0d761d",
+          "solar_panels_and_home_batteries_fo_ab6768_installers_mcs_and_scams_a9ca4f.md": "2ef3a1f4e3074cab5989975c16bee7fa1d3c76554b487e4267525f44111a02f7",
           "solar_panels_and_home_batteries_fo_ab6768_installers_mcs_and_scams_a9ca4f.manifest.json": "9b23552dec3858d22d46720661dac419193d777dd2d5ef29c2e6f3d002b5c135",
           "solar_panels_and_home_batteries_fo_ab6768_installers_mcs_and_scams_a9ca4f_sources_panel.json": "100626600307bbf737556216e66ef6869f3d3d1154c404bd92c33f10788f05ac",
           "solar_panels_and_home_batteries_fo_ab6768_installers_mcs_and_scams_a9ca4f_metadata.json": "a6530a01fcddcd90efd52f68565340f368a260d405186998d6065b7475081141",
@@ -1983,16 +1983,16 @@
         }
       },
       "output_page": "pages/solar_panels_and_home_batteries_fo_ab6768_installers_mcs_and_scams_a9ca4f.md",
-      "artifact_sha256": "f547af1728dc05f809a403063534c0b0a8bd8e268c5f411517eb432693fe7d36",
+      "artifact_sha256": "edda1b28c46f21ec9a000149f4acc5b0b0455fb8520e4624318ed1249c299e7e",
       "quality_record": {
         "basename": "solar_panels_and_home_batteries_fo_ab6768_installers_mcs_and_scams_a9ca4f",
         "title": "Choosing a solar installer: MCS certification, warranties and avoiding scams",
         "permalink": "/choosing-an-installer/",
         "word_count": 3994,
         "word_count_source": "joined_page_body_lines_visible_text",
-        "word_count_input_sha256": "008707e6da80061a0de9bf8bb1ce30ec882e3e473b429cf24b485ec6200071a1",
-        "char_count": 52313,
-        "readability_grade": 20.437704764824,
+        "word_count_input_sha256": "58952011933ba88a97a2765ab35f26e58451c648b2927b9e027b0e91aa78d598",
+        "char_count": 52311,
+        "readability_grade": 20.36568913612403,
         "line_count": 117,
         "heading_count": 9,
         "h2_count": 9,
@@ -2011,7 +2011,7 @@
         "untracked_book_cards_suppressed": 0,
         "ebay_listing_card_count": 0,
         "affiliate_search_block_count": 0,
-        "conclusion_sentence_count": 62,
+        "conclusion_sentence_count": 63,
         "conclusion_repeats_introduction": false,
         "conclusion_repeats_earlier_prose": false,
         "conclusion_intro_jaccard": 0.078,
@@ -2233,9 +2233,9 @@
           }
         ],
         "citation_balance_claim_citation_coverage": {
-          "sentences_total": 89,
+          "sentences_total": 90,
           "sentences_cited": 26,
-          "uncited_sentence_count": 63,
+          "uncited_sentence_count": 64,
           "uncited_examples": [
             "<!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search re",
             "Related page in this guide: [Grants, VAT and export payments]({{ 'grants-vat-relief-and-export-payments/' | relative_url",
@@ -2246,11 +2246,11 @@
         "content_distinctiveness": {
           "tokens": 4266,
           "type_token_ratio": 0.2032,
-          "prose_sentences": 107,
-          "distinct_prose_sentences": 107,
-          "worst_repeated_sentence": "components type buying checklist title before you sign  solar and battery installer checklist intro check every item before paying a deposit  and keep the evide",
+          "prose_sentences": 108,
+          "distinct_prose_sentences": 108,
+          "worst_repeated_sentence": "an uncertified installer should be treated as a red flag must have true how to check ask for the registration number and company name  then search the scheme s ",
           "worst_repeat_count": 1,
-          "repeated_span_token_share": 0.131,
+          "repeated_span_token_share": 0.1177,
           "judged": true,
           "filler_suspect": false
         },
@@ -3156,7 +3156,7 @@
       }
     },
     "solar_panels_and_home_batteries_fo_ab6768_grants_vat_and_export_payments_480d3b": {
-      "fingerprint": "37947c3782be27133f6643da17121a715c789ff0dda1a5881100b10a0bfa7412",
+      "fingerprint": "15178097d861b1ca0c4fab3bc35ed63c317cd8fbb2c8faed052b2665cdf39514",
       "fingerprint_debug": {
         "version": 10,
         "base_name": "solar_panels_and_home_batteries_fo_ab6768_grants_vat_and_export_payments_480d3b",
@@ -3172,7 +3172,7 @@
         "settings_hash": "721f9422f2da5e14d3b500236ac8c149f82a1923faec4482aabbc5588040dc3f",
         "dependency_count": 12,
         "dependencies": {
-          "solar_panels_and_home_batteries_fo_ab6768_grants_vat_and_export_payments_480d3b.md": "6327099b3a5da5e075e9c9d425cfe07aa4f7b6c48754160b7695e1046c94ba57",
+          "solar_panels_and_home_batteries_fo_ab6768_grants_vat_and_export_payments_480d3b.md": "4f866329f04c0ad82a39f44c56c94f23de9aff3a56ca2c3b4e7473c18abfaabd",
           "solar_panels_and_home_batteries_fo_ab6768_grants_vat_and_export_payments_480d3b.manifest.json": "bc6052d89839b54fb246b2652f24937ec5a2c7a71a3e90d003c8bd921cd96edd",
           "solar_panels_and_home_batteries_fo_ab6768_grants_vat_and_export_payments_480d3b_sources_panel.json": "100626600307bbf737556216e66ef6869f3d3d1154c404bd92c33f10788f05ac",
           "solar_panels_and_home_batteries_fo_ab6768_grants_vat_and_export_payments_480d3b_metadata.json": "7df78d8c37a11fe11bb1fec0700f8444e025bb3a5b557e159277cbdd3da1ab2b",
@@ -3187,16 +3187,16 @@
         }
       },
       "output_page": "pages/solar_panels_and_home_batteries_fo_ab6768_grants_vat_and_export_payments_480d3b.md",
-      "artifact_sha256": "8370a81c51aa0280efc191835948c245c82762103563ac506ce45b7a4134a63b",
+      "artifact_sha256": "4afe8a66d4b70423fb9cbf7731de608f46accd402195223cff286e9853860334",
       "quality_record": {
         "basename": "solar_panels_and_home_batteries_fo_ab6768_grants_vat_and_export_payments_480d3b",
         "title": "Grants, VAT relief and export payments for solar and batteries in the UK in 2026",
         "permalink": "/grants-vat-relief-and-export-payments/",
-        "word_count": 3792,
+        "word_count": 3791,
         "word_count_source": "joined_page_body_lines_visible_text",
-        "word_count_input_sha256": "2427de5aed682471ae3ff45f57dd07abcbcf165bc88a1abd30df3996bfa563ac",
-        "char_count": 40393,
-        "readability_grade": 21.804293985247856,
+        "word_count_input_sha256": "7afefd2bed293d2e5dd10e94d59ad9cc909a8a0282dba26f2567ad12a6657fe9",
+        "char_count": 40389,
+        "readability_grade": 21.688264639039307,
         "line_count": 95,
         "heading_count": 8,
         "h2_count": 8,
@@ -3215,7 +3215,7 @@
         "untracked_book_cards_suppressed": 0,
         "ebay_listing_card_count": 0,
         "affiliate_search_block_count": 0,
-        "conclusion_sentence_count": 63,
+        "conclusion_sentence_count": 64,
         "conclusion_repeats_introduction": false,
         "conclusion_repeats_earlier_prose": true,
         "conclusion_intro_jaccard": 0.095,
@@ -3251,13 +3251,13 @@
         "commercial_landing_marker": false,
         "commercial_unit_count": 0,
         "commercial_unit_density_per_1k": 0.0,
-        "commercial_word_count": 3792,
+        "commercial_word_count": 3791,
         "measurement": "measured_clear",
         "measurement_reason": "",
         "density_word_count_basis": {
           "field": "commercial_word_count",
           "source": "count_visible_words",
-          "raw_word_count": 3792
+          "raw_word_count": 3791
         },
         "density_unit_count_basis": {
           "field": "commercial_unit_count",
@@ -3427,7 +3427,7 @@
             "endnote-17",
             "endnote-18"
           ],
-          "body_word_count": 2986,
+          "body_word_count": 2985,
           "citations_per_100_body_words": 0.402,
           "max_consecutive_cited_sentences": 2,
           "reference_block_boundary": "## Endnotes\n"
@@ -3441,9 +3441,9 @@
           }
         ],
         "citation_balance_claim_citation_coverage": {
-          "sentences_total": 87,
+          "sentences_total": 88,
           "sentences_cited": 10,
-          "uncited_sentence_count": 77,
+          "uncited_sentence_count": 78,
           "uncited_examples": [
             "<!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search re",
             "For the wider context, see [Solar panels and home batteries: common questions and myths]({{ 'faq-and-myths/' | relative_",
@@ -3452,13 +3452,13 @@
         },
         "citation_balance_grants_authority": false,
         "content_distinctiveness": {
-          "tokens": 3954,
-          "type_token_ratio": 0.2028,
-          "prose_sentences": 100,
-          "distinct_prose_sentences": 99,
+          "tokens": 3953,
+          "type_token_ratio": 0.2029,
+          "prose_sentences": 101,
+          "distinct_prose_sentences": 100,
           "worst_repeated_sentence": "rates vary by supplier and change over time  the evidence available for this page did not verify current per kwh figures  so confirm rates  contract length and ",
           "worst_repeat_count": 1,
-          "repeated_span_token_share": 0.1775,
+          "repeated_span_token_share": 0.1776,
           "judged": true,
           "filler_suspect": false
         },
