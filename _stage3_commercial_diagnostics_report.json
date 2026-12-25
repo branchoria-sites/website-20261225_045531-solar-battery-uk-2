@@ -1,0 +1,18 @@
+{
+  "pages": 0,
+  "refusal": "",
+  "rows": [
+    {
+      "data_file": "",
+      "entries": 0,
+      "malformed_sections": 0,
+      "pages": 0,
+      "records": 0,
+      "refusal": "",
+      "skipped_count": 0,
+      "surface": "comparison_pages",
+      "truncated_entries": 0
+    }
+  ],
+  "surfaces": {}
+}

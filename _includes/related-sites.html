@@ -1,0 +1,18 @@
+{% assign related_sites = site.data.cross_site_relationships.site_links | default: empty %}{% if page.related_sites.size > 0 %}{% assign related_sites = page.related_sites %}{% endif %}
+{% if include.items.size > 0 %}{% assign related_sites = include.items %}{% endif %}{% assign related_site_title = site.title | default: '' | strip %}
+{% assign rs_renderable = false %}{% for rs_probe in related_sites limit: 8 %}{% assign rp_url = rs_probe.url | strip %}{% assign rp_label = rs_probe.label | strip %}{% if rp_url != '' and rp_label != '' %}{% assign rs_renderable = true %}{% endif %}{% endfor %}
+{% if related_sites.size > 0 and rs_renderable %}
+<aside class="related-sites" aria-labelledby="related-sites-heading">
+  {% if related_site_title != '' %}
+  <p class="related-sites-kicker">More from {{ site.title | escape }}</p>
+  {% else %}
+  <p class="related-sites-kicker">Related sites</p>
+  {% endif %}
+  <h2 id="related-sites-heading">Explore this focus across the network</h2>
+  <ul class="related-sites-links">
+    {% for link in related_sites limit: 8 %}{% assign rl_url = link.url | strip %}{% assign rl_label = link.label | strip %}{% if rl_url != '' and rl_label != '' %}
+    <li><a href="{{ link.url | escape }}">{{ link.label | escape }}</a></li>
+    {% endif %}{% endfor %}
+  </ul>
+</aside>
+{% endif %}

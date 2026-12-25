@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://branchoria-sites.github.io/website-20261225_045531-solar-battery-uk-2/sitemap.xml

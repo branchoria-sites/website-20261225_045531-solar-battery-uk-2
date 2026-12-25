@@ -1,0 +1,49 @@
+{%- comment -%}
+Page-level decision summary for consumer-research and decision-assistance
+pages. The generator lifts an authored ```decision-summary fence into
+page.decision_summary front matter; this include renders it at the top of the
+article body. Body-level comparison tables, pros/cons, checklists, weighted
+matrices, recommendation cards, TCO tables and who-for blocks are rendered by
+scripts/decision_components.py from ```decision-components fences.
+{%- endcomment -%}
+{%- if page.decision_summary -%}
+{%- assign ds = page.decision_summary -%}
+{%- assign ds_verdict = ds.verdict | strip -%}
+{%- if ds_verdict != '' -%}
+<aside class="decision-summary" data-decision-summary aria-labelledby="decision-summary-heading">
+  <div class="decision-summary-head">
+    <p class="decision-summary-kicker">{{ ds.kicker | default: 'Decision summary' | escape }}</p>
+    {%- if ds.confidence and ds.confidence != '' -%}
+    <span class="decision-badge decision-badge-confidence">{{ ds.confidence | escape }}</span>
+    {%- endif -%}
+  </div>
+  <h2 id="decision-summary-heading" class="decision-summary-verdict">{{ ds.verdict | escape }}</h2>
+  {%- if ds.recommendation and ds.recommendation != '' -%}
+  <p class="decision-summary-recommendation">{{ ds.recommendation | escape }}</p>
+  {%- endif -%}
+  {%- if ds.best_for or ds.avoid_if -%}
+  <div class="decision-summary-grid">
+    {%- if ds.best_for and ds.best_for != '' -%}
+    <div class="decision-summary-block decision-summary-best-for">
+      <h3>{{ ds.best_for_label | default: 'Best for' | escape }}</h3>
+      <p>{{ ds.best_for | escape }}</p>
+    </div>
+    {%- endif -%}
+    {%- if ds.avoid_if and ds.avoid_if != '' -%}
+    <div class="decision-summary-block decision-summary-avoid-if">
+      <h3>{{ ds.avoid_if_label | default: 'Avoid if' | escape }}</h3>
+      <p>{{ ds.avoid_if | escape }}</p>
+    </div>
+    {%- endif -%}
+  </div>
+  {%- endif -%}
+  {%- if ds.key_points and ds.key_points.size > 0 -%}
+  <ul class="decision-summary-points">
+    {%- for point in ds.key_points -%}
+    <li>{{ point | escape }}</li>
+    {%- endfor -%}
+  </ul>
+  {%- endif -%}
+</aside>
+{%- endif -%}
+{%- endif -%}

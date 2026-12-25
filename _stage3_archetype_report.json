@@ -1,0 +1,13 @@
+{
+  "pages": [],
+  "role_counts": {},
+  "schema_version": 1,
+  "site": {
+    "archetype": "generic",
+    "brief_chars": 8569,
+    "confidence": "high",
+    "scores": {},
+    "source": "config",
+    "workflow_config_found": true
+  }
+}

@@ -1,0 +1,59 @@
+---
+layout: default
+---
+{% assign media = page.media_watch %}
+{% assign ui = page.ui_strings | default: site.ui_strings %}
+<article class="media-watch">
+  <nav class="breadcrumb" aria-label="{{ ui.breadcrumb | default: 'Breadcrumb' | escape }}">
+    <a href="{{ '/' | relative_url }}">{{ ui.home | default: 'Home' }}</a>
+    {% if page.parent_permalink %}
+    <span class="crumb-sep" aria-hidden="true">/</span>
+    <a class="breadcrumb-link" href="{{ page.parent_permalink | relative_url }}" title="{{ page.parent_title | default: ui.home | default: 'Home' | escape }}">{{ page.parent_title | default: ui.home | default: 'Home' | escape }}</a>
+    {% endif %}
+    <span class="crumb-sep" aria-hidden="true">/</span>
+    <span class="breadcrumb-current" title="{{ page.title | escape }}">{{ page.title | escape }}</span>
+  </nav>
+  {% if media.up_link %}
+  <p><a class="media-back" href="{{ media.up_link.url | escape }}">{{ media.up_link.title | escape }}</a></p>
+  {% else %}
+  <p><a class="media-back" href="{{ '/' | relative_url }}">{{ ui.home | default: 'Home' }}</a></p>
+  {% endif %}
+  <p>{{ media.summary | escape }}</p>
+  <div class="media-player" data-video-id="{{ media.video_id | escape }}">
+    <button type="button" aria-label="Play {{ media.title | escape }}">
+      <img src="{{ media.poster_url | escape }}" alt="{{ media.thumbnail_alt | escape }}"
+           {% if media.poster_width > 0 and media.poster_height > 0 %}width="{{ media.poster_width }}" height="{{ media.poster_height }}"{% endif %}
+           loading="eager" decoding="async" fetchpriority="high">
+      <span>Play video</span>
+    </button>
+    <noscript><a href="https://www.youtube.com/watch?v={{ media.video_id | escape }}">Watch on YouTube</a></noscript>
+  </div>
+  <h2>Chapters</h2>
+  <ol class="media-chapters">
+  {% for chapter in media.chapters %}
+    <li>
+      <a href="?t={{ chapter.start_seconds }}" data-media-start="{{ chapter.start_seconds }}">
+        <time>{{ chapter.time_label | escape }}</time> {{ chapter.title | escape }}
+      </a>
+      {% if chapter.research_links.size > 0 %}
+      <div class="media-research">
+        <h3>Research behind this section</h3>
+        <ul>
+          {% for research in chapter.research_links %}
+          <li><a href="{{ research.url | escape }}">{{ research.title | escape }}</a></li>
+          {% endfor %}
+        </ul>
+      </div>
+      {% endif %}
+    </li>
+  {% endfor %}
+  </ol>
+  <h2>Transcript</h2>
+  <div class="media-transcript">
+    {% for transcript_line in media.transcript_lines %}
+    <p>{{ transcript_line | escape }}</p>
+    {% endfor %}
+  </div>
+</article>
+<script type="application/ld+json">{{ media.schema | jsonify | replace: '</', '<\/' }}</script>
+<script src="{{ '/assets/js/media-player.js' | relative_url }}" defer></script>

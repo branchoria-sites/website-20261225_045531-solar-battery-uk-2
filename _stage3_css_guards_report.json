@@ -1,0 +1,1346 @@
+{
+  "build_refused": false,
+  "refusal_reasons": [],
+  "scroll_offset": {
+    "css_constructs": {
+      "custom_property_definitions": 418,
+      "declarations": 8638,
+      "rule_blocks": 2599,
+      "rules_with_declarations": 2595
+    },
+    "custom_property_scopes": {
+      "--accent": {
+        "global": true,
+        "selectors": [
+          ":root",
+          ":root[data-theme=\"dark\"]"
+        ]
+      },
+      "--accent-soft": {
+        "global": true,
+        "selectors": [
+          ":root",
+          ":root[data-theme=\"dark\"]"
+        ]
+      },
+      "--anchor-offset": {
+        "global": true,
+        "selectors": [
+          ":root"
+        ]
+      },
+      "--article-control-radius": {
+        "global": false,
+        "selectors": [
+          "body.page-article"
+        ]
+      },
+      "--article-elevation": {
+        "global": false,
+        "selectors": [
+          ":root[data-theme=\"dark\"] body.page-article",
+          "body.page-article"
+        ]
+      },
+      "--article-quiet-alt": {
+        "global": false,
+        "selectors": [
+          ":root[data-theme=\"dark\"] body.page-article",
+          "body.page-article"
+        ]
+      },
+      "--article-quiet-bg": {
+        "global": false,
+        "selectors": [
+          ":root[data-theme=\"dark\"] body.page-article",
+          "body.page-article"
+        ]
+      },
+      "--article-rhythm": {
+        "global": false,
+        "selectors": [
+          "body.page-article",
+          "body.page-article.layout-dossier",
+          "body.page-article.profile-compact,\nbody.page-article.layout-compact-grid"
+        ]
+      },
+      "--article-rule": {
+        "global": false,
+        "selectors": [
+          "body.page-article"
+        ]
+      },
+      "--article-section-gap": {
+        "global": false,
+        "selectors": [
+          "body.page-article",
+          "body.page-article.layout-dossier",
+          "body.page-article.profile-compact,\nbody.page-article.layout-compact-grid",
+          "body.page-article.profile-editorial,\nbody.page-article.layout-magazine"
+        ]
+      },
+      "--article-surface-radius": {
+        "global": false,
+        "selectors": [
+          "body.page-article"
+        ]
+      },
+      "--blockquote-bg": {
+        "global": true,
+        "selectors": [
+          ":root",
+          ":root[data-theme=\"dark\"]"
+        ]
+      },
+      "--blockquote-border": {
+        "global": true,
+        "selectors": [
+          ":root",
+          ":root[data-theme=\"dark\"]"
+        ]
+      },
+      "--border": {
+        "global": true,
+        "selectors": [
+          ":root",
+          ":root[data-theme=\"dark\"]"
+        ]
+      },
+      "--brand": {
+        "global": true,
+        "selectors": [
+          ":root",
+          ":root[data-theme=\"dark\"]"
+        ]
+      },
+      "--brand-dark": {
+        "global": true,
+        "selectors": [
+          ":root",
+          ":root[data-theme=\"dark\"]"
+        ]
+      },
+      "--card-bg": {
+        "global": true,
+        "selectors": [
+          ":root",
+          ":root[data-theme=\"dark\"]"
+        ]
+      },
+      "--card-border": {
+        "global": true,
+        "selectors": [
+          ":root",
+          ":root[data-theme=\"dark\"]"
+        ]
+      },
+      "--card-shadow": {
+        "global": true,
+        "selectors": [
+          ":root",
+          ":root[data-theme=\"dark\"]"
+        ]
+      },
+      "--chapter-accent-soft": {
+        "global": false,
+        "selectors": [
+          ".home-vertical-children > .home-vertical-node[data-semantic-level=\"l1\"]:nth-child(6n + 1)",
+          ".home-vertical-children > .home-vertical-node[data-semantic-level=\"l1\"]:nth-child(6n + 2)",
+          ".home-vertical-children > .home-vertical-node[data-semantic-level=\"l1\"]:nth-child(6n + 3)",
+          ".home-vertical-children > .home-vertical-node[data-semantic-level=\"l1\"]:nth-child(6n + 4)",
+          ".home-vertical-children > .home-vertical-node[data-semantic-level=\"l1\"]:nth-child(6n + 5)",
+          ".home-vertical-children > .home-vertical-node[data-semantic-level=\"l1\"]:nth-child(6n + 6)",
+          ".home-vertical-node[data-semantic-level=\"l1\"]",
+          ":root[data-theme=\"light\"] .home-vertical-children > .home-vertical-node[data-semantic-level=\"l1\"]:nth-child(6n + 1)",
+          ":root[data-theme=\"light\"] .home-vertical-children > .home-vertical-node[data-semantic-level=\"l1\"]:nth-child(6n + 2)",
+          ":root[data-theme=\"light\"] .home-vertical-children > .home-vertical-node[data-semantic-level=\"l1\"]:nth-child(6n + 3)",
+          ":root[data-theme=\"light\"] .home-vertical-children > .home-vertical-node[data-semantic-level=\"l1\"]:nth-child(6n + 4)",
+          ":root[data-theme=\"light\"] .home-vertical-children > .home-vertical-node[data-semantic-level=\"l1\"]:nth-child(6n + 5)",
+          ":root[data-theme=\"light\"] .home-vertical-children > .home-vertical-node[data-semantic-level=\"l1\"]:nth-child(6n + 6)",
+          ":root[data-theme=\"light\"] .home-vertical-node[data-semantic-level=\"l1\"]"
+        ]
+      },
+      "--chapter-accent-strong": {
+        "global": false,
+        "selectors": [
+          ".home-vertical-children > .home-vertical-node[data-semantic-level=\"l1\"]:nth-child(6n + 1)",
+          ".home-vertical-children > .home-vertical-node[data-semantic-level=\"l1\"]:nth-child(6n + 2)",
+          ".home-vertical-children > .home-vertical-node[data-semantic-level=\"l1\"]:nth-child(6n + 3)",
+          ".home-vertical-children > .home-vertical-node[data-semantic-level=\"l1\"]:nth-child(6n + 4)",
+          ".home-vertical-children > .home-vertical-node[data-semantic-level=\"l1\"]:nth-child(6n + 5)",
+          ".home-vertical-children > .home-vertical-node[data-semantic-level=\"l1\"]:nth-child(6n + 6)",
+          ".home-vertical-node[data-semantic-level=\"l1\"]",
+          ":root[data-theme=\"light\"] .home-vertical-children > .home-vertical-node[data-semantic-level=\"l1\"]:nth-child(6n + 1)",
+          ":root[data-theme=\"light\"] .home-vertical-children > .home-vertical-node[data-semantic-level=\"l1\"]:nth-child(6n + 2)",
+          ":root[data-theme=\"light\"] .home-vertical-children > .home-vertical-node[data-semantic-level=\"l1\"]:nth-child(6n + 3)",
+          ":root[data-theme=\"light\"] .home-vertical-children > .home-vertical-node[data-semantic-level=\"l1\"]:nth-child(6n + 4)",
+          ":root[data-theme=\"light\"] .home-vertical-children > .home-vertical-node[data-semantic-level=\"l1\"]:nth-child(6n + 5)",
+          ":root[data-theme=\"light\"] .home-vertical-children > .home-vertical-node[data-semantic-level=\"l1\"]:nth-child(6n + 6)",
+          ":root[data-theme=\"light\"] .home-vertical-node[data-semantic-level=\"l1\"]"
+        ]
+      },
+      "--chapter-zone-border": {
+        "global": false,
+        "selectors": [
+          ".home-vertical-node[data-semantic-level=\"l1\"]",
+          ":root[data-theme=\"light\"] .home-vertical-node[data-semantic-level=\"l1\"]"
+        ]
+      },
+      "--cite-chip-bg": {
+        "global": true,
+        "selectors": [
+          ":root",
+          ":root[data-theme=\"dark\"]"
+        ]
+      },
+      "--cite-chip-border": {
+        "global": true,
+        "selectors": [
+          ":root",
+          ":root[data-theme=\"dark\"]"
+        ]
+      },
+      "--cite-chip-text": {
+        "global": true,
+        "selectors": [
+          ":root",
+          ":root[data-theme=\"dark\"]"
+        ]
+      },
+      "--cite-pop-bg": {
+        "global": true,
+        "selectors": [
+          ":root",
+          ":root[data-theme=\"dark\"]"
+        ]
+      },
+      "--cite-pop-border": {
+        "global": true,
+        "selectors": [
+          ":root",
+          ":root[data-theme=\"dark\"]"
+        ]
+      },
+      "--cite-pop-shadow": {
+        "global": true,
+        "selectors": [
+          ":root",
+          ":root[data-theme=\"dark\"]"
+        ]
+      },
+      "--cluster-glass-bg": {
+        "global": false,
+        "selectors": [
+          ".home-cluster-shell",
+          ":root[data-theme=\"dark\"] .home-cluster-shell"
+        ]
+      },
+      "--cluster-glass-bg-strong": {
+        "global": false,
+        "selectors": [
+          ".home-cluster-shell",
+          ":root[data-theme=\"dark\"] .home-cluster-shell"
+        ]
+      },
+      "--cluster-glow": {
+        "global": false,
+        "selectors": [
+          ".home-cluster-shell",
+          ":root[data-theme=\"dark\"] .home-cluster-shell"
+        ]
+      },
+      "--cluster-line": {
+        "global": false,
+        "selectors": [
+          ".home-cluster-shell",
+          ":root[data-theme=\"dark\"] .home-cluster-shell"
+        ]
+      },
+      "--cluster-line-soft": {
+        "global": false,
+        "selectors": [
+          ".home-cluster-shell",
+          ":root[data-theme=\"dark\"] .home-cluster-shell"
+        ]
+      },
+      "--code-bg": {
+        "global": true,
+        "selectors": [
+          ":root",
+          ":root[data-theme=\"dark\"]"
+        ]
+      },
+      "--dna-bg-bottom": {
+        "global": true,
+        "selectors": [
+          ":root",
+          ":root[data-theme=\"dark\"]"
+        ]
+      },
+      "--dna-bg-orb-1": {
+        "global": true,
+        "selectors": [
+          ":root",
+          ":root[data-theme=\"dark\"]"
+        ]
+      },
+      "--dna-bg-orb-2": {
+        "global": true,
+        "selectors": [
+          ":root",
+          ":root[data-theme=\"dark\"]"
+        ]
+      },
+      "--dna-bg-orb-3": {
+        "global": true,
+        "selectors": [
+          ":root",
+          ":root[data-theme=\"dark\"]"
+        ]
+      },
+      "--dna-bg-top": {
+        "global": true,
+        "selectors": [
+          ":root",
+          ":root[data-theme=\"dark\"]"
+        ]
+      },
+      "--dna-hero-end": {
+        "global": true,
+        "selectors": [
+          ":root",
+          ":root[data-theme=\"dark\"]"
+        ]
+      },
+      "--dna-hero-glow": {
+        "global": true,
+        "selectors": [
+          ":root",
+          ":root[data-theme=\"dark\"]"
+        ]
+      },
+      "--dna-hero-start": {
+        "global": true,
+        "selectors": [
+          ":root",
+          ":root[data-theme=\"dark\"]"
+        ]
+      },
+      "--dna-level-1-end": {
+        "global": true,
+        "selectors": [
+          ":root"
+        ]
+      },
+      "--dna-level-1-start": {
+        "global": true,
+        "selectors": [
+          ":root"
+        ]
+      },
+      "--dna-level-2-end": {
+        "global": true,
+        "selectors": [
+          ":root"
+        ]
+      },
+      "--dna-level-2-start": {
+        "global": true,
+        "selectors": [
+          ":root"
+        ]
+      },
+      "--dna-level-3-end": {
+        "global": true,
+        "selectors": [
+          ":root"
+        ]
+      },
+      "--dna-level-3-start": {
+        "global": true,
+        "selectors": [
+          ":root"
+        ]
+      },
+      "--dna-orb-pos-1": {
+        "global": true,
+        "selectors": [
+          ":root",
+          "body.motif-constellation",
+          "body.motif-horizon",
+          "body.motif-orbital"
+        ]
+      },
+      "--dna-orb-pos-2": {
+        "global": true,
+        "selectors": [
+          ":root",
+          "body.motif-constellation",
+          "body.motif-horizon",
+          "body.motif-orbital"
+        ]
+      },
+      "--dna-orb-pos-3": {
+        "global": true,
+        "selectors": [
+          ":root",
+          "body.motif-constellation",
+          "body.motif-horizon",
+          "body.motif-orbital"
+        ]
+      },
+      "--dna-pill-bg": {
+        "global": true,
+        "selectors": [
+          ":root",
+          ":root[data-theme=\"dark\"]"
+        ]
+      },
+      "--dna-pill-border": {
+        "global": true,
+        "selectors": [
+          ":root",
+          ":root[data-theme=\"dark\"]"
+        ]
+      },
+      "--dna-pill-hover-bg": {
+        "global": true,
+        "selectors": [
+          ":root",
+          ":root[data-theme=\"dark\"]"
+        ]
+      },
+      "--dna-pill-hover-border": {
+        "global": true,
+        "selectors": [
+          ":root",
+          ":root[data-theme=\"dark\"]"
+        ]
+      },
+      "--dna-pill-text": {
+        "global": true,
+        "selectors": [
+          ":root",
+          ":root[data-theme=\"dark\"]"
+        ]
+      },
+      "--font-body-stack": {
+        "global": true,
+        "selectors": [
+          ":root"
+        ]
+      },
+      "--font-heading-stack": {
+        "global": true,
+        "selectors": [
+          ":root"
+        ]
+      },
+      "--header-bg": {
+        "global": true,
+        "selectors": [
+          ":root",
+          ":root[data-theme=\"dark\"]"
+        ]
+      },
+      "--header-border": {
+        "global": true,
+        "selectors": [
+          ":root",
+          ":root[data-theme=\"dark\"]"
+        ]
+      },
+      "--header-offset": {
+        "global": true,
+        "selectors": [
+          ":root"
+        ]
+      },
+      "--heading": {
+        "global": true,
+        "selectors": [
+          ":root",
+          ":root[data-theme=\"dark\"]"
+        ]
+      },
+      "--home-subtopic-grid-min": {
+        "global": false,
+        "selectors": [
+          ".home-mode-panel[data-home-mode-panel=\"catalog\"] .home-topic-group,\n.home-mode-panel[data-home-mode-panel=\"catalog\"] .home-subtopic-disclosure",
+          ".home-mode-panel[data-home-mode-panel=\"catalog\"] .home-topic-group[data-density-tier=\"dense\"],\n.home-mode-panel[data-home-mode-panel=\"catalog\"] .home-subtopic-disclosure[data-density-tier=\"dense\"]",
+          ".home-mode-panel[data-home-mode-panel=\"catalog\"] .home-topic-group[data-density-tier=\"sparse\"],\n.home-mode-panel[data-home-mode-panel=\"catalog\"] .home-subtopic-disclosure[data-density-tier=\"sparse\"]",
+          ".home-mode-panel[data-home-mode-panel=\"catalog\"] .home-topic-group[data-density-tier=\"very-dense\"],\n.home-mode-panel[data-home-mode-panel=\"catalog\"] .home-subtopic-disclosure[data-density-tier=\"very-dense\"]",
+          ".home-mode-panel[data-home-mode-panel=\"catalog\"] .home-topic-group[data-title-length-bucket=\"long\"],\n.home-mode-panel[data-home-mode-panel=\"catalog\"] .home-topic-group[data-title-length-bucket=\"very-long\"],\n.home-mode-panel[data-home-mode-panel=\"catalog\"] .home-subtopic-disclosure[data-title-length-bucket=\"long\"],\n.home-mode-panel[data-home-mode-panel=\"catalog\"] .home-subtopic-disclosure[data-title-length-bucket=\"very-long\"]"
+        ]
+      },
+      "--home-topic-grid-min": {
+        "global": false,
+        "selectors": [
+          ".home-mode-panel[data-home-mode-panel=\"catalog\"] .home-topic-group,\n.home-mode-panel[data-home-mode-panel=\"catalog\"] .home-subtopic-disclosure",
+          ".home-mode-panel[data-home-mode-panel=\"catalog\"] .home-topic-group[data-density-tier=\"dense\"],\n.home-mode-panel[data-home-mode-panel=\"catalog\"] .home-subtopic-disclosure[data-density-tier=\"dense\"]",
+          ".home-mode-panel[data-home-mode-panel=\"catalog\"] .home-topic-group[data-density-tier=\"sparse\"],\n.home-mode-panel[data-home-mode-panel=\"catalog\"] .home-subtopic-disclosure[data-density-tier=\"sparse\"]",
+          ".home-mode-panel[data-home-mode-panel=\"catalog\"] .home-topic-group[data-density-tier=\"very-dense\"],\n.home-mode-panel[data-home-mode-panel=\"catalog\"] .home-subtopic-disclosure[data-density-tier=\"very-dense\"]",
+          ".home-mode-panel[data-home-mode-panel=\"catalog\"] .home-topic-group[data-title-length-bucket=\"long\"],\n.home-mode-panel[data-home-mode-panel=\"catalog\"] .home-topic-group[data-title-length-bucket=\"very-long\"],\n.home-mode-panel[data-home-mode-panel=\"catalog\"] .home-subtopic-disclosure[data-title-length-bucket=\"long\"],\n.home-mode-panel[data-home-mode-panel=\"catalog\"] .home-subtopic-disclosure[data-title-length-bucket=\"very-long\"]"
+        ]
+      },
+      "--home-vertical-action-gap": {
+        "global": false,
+        "selectors": [
+          ".home-vertical-card-actions",
+          ".home-vertical-node[data-semantic-level=\"l1\"] > .home-vertical-node-row > .home-vertical-bubble.ct-node .home-vertical-card-actions",
+          ".home-vertical-node[data-semantic-level=\"l2\"] > .home-vertical-node-row > .home-vertical-bubble.ct-node .home-vertical-card-actions"
+        ]
+      },
+      "--home-vertical-branch-offset": {
+        "global": false,
+        "selectors": [
+          ".home-vertical-children",
+          ".home-vertical-children,\n  .home-vertical-node[data-semantic-level=\"l1\"] > .home-vertical-children",
+          ".home-vertical-node[data-depth=\"2\"] > .home-vertical-children",
+          ".home-vertical-node[data-depth=\"3\"] > .home-vertical-children",
+          ".home-vertical-node[data-depth=\"4\"] > .home-vertical-children,\n  .home-vertical-node[data-depth=\"5\"] > .home-vertical-children,\n.home-vertical-node[data-depth=\"6\"] > .home-vertical-children",
+          ".home-vertical-node[data-depth=\"4\"] > .home-vertical-children,\n.home-vertical-node[data-depth=\"5\"] > .home-vertical-children,\n.home-vertical-node[data-depth=\"6\"] > .home-vertical-children",
+          ".home-vertical-node[data-semantic-level=\"l1\"] > .home-vertical-children"
+        ]
+      },
+      "--home-vertical-card-indent": {
+        "global": false,
+        "selectors": [
+          ".home-vertical-node[data-level=\"2\"] > .home-vertical-node-row",
+          ".home-vertical-node[data-level=\"2\"] > .home-vertical-node-row > .home-vertical-card",
+          ".home-vertical-node[data-level=\"3\"] > .home-vertical-node-row",
+          ".home-vertical-node[data-level=\"3\"] > .home-vertical-node-row > .home-vertical-card",
+          ".home-vertical-node[data-level=\"4\"] > .home-vertical-node-row > .home-vertical-card,\n.home-vertical-node[data-level=\"5\"] > .home-vertical-node-row > .home-vertical-card,\n.home-vertical-node[data-level=\"6\"] > .home-vertical-node-row > .home-vertical-card,\n.home-vertical-node[data-level=\"7\"] > .home-vertical-node-row > .home-vertical-card",
+          ".home-vertical-node[data-level=\"4\"] > .home-vertical-node-row,\n.home-vertical-node[data-level=\"5\"] > .home-vertical-node-row,\n.home-vertical-node[data-level=\"6\"] > .home-vertical-node-row,\n.home-vertical-node[data-level=\"7\"] > .home-vertical-node-row",
+          ".home-vertical-shell"
+        ]
+      },
+      "--home-vertical-grid-columns": {
+        "global": false,
+        "selectors": [
+          ".home-vertical-children.home-vertical-children-leaf-grid[data-leaf-grid-columns=\"2\"]",
+          ".home-vertical-children.home-vertical-children-leaf-grid[data-leaf-grid-columns=\"3\"]"
+        ]
+      },
+      "--home-vertical-level-2-card-indent": {
+        "global": false,
+        "selectors": [
+          ".home-vertical-shell"
+        ]
+      },
+      "--home-vertical-level-3-card-indent": {
+        "global": false,
+        "selectors": [
+          ".home-vertical-shell"
+        ]
+      },
+      "--home-vertical-level-deep-card-indent": {
+        "global": false,
+        "selectors": [
+          ".home-vertical-shell"
+        ]
+      },
+      "--home-vertical-line-cut-bg": {
+        "global": false,
+        "selectors": [
+          ".home-vertical-children",
+          ".home-vertical-node[data-depth=\"1\"] > .home-vertical-children",
+          ":root[data-theme=\"dark\"] .home-vertical-children"
+        ]
+      },
+      "--home-vertical-mobile-row-gap": {
+        "global": false,
+        "selectors": [
+          ".home-vertical-children"
+        ]
+      },
+      "--home-vertical-mobile-toggle-track": {
+        "global": false,
+        "selectors": [
+          ".home-vertical-children"
+        ]
+      },
+      "--home-vertical-parent-card-indent": {
+        "global": false,
+        "selectors": [
+          ".home-vertical-node",
+          ".home-vertical-node[data-level=\"2\"]",
+          ".home-vertical-node[data-level=\"2\"] > .home-vertical-node-row",
+          ".home-vertical-node[data-level=\"3\"]",
+          ".home-vertical-node[data-level=\"3\"] > .home-vertical-node-row",
+          ".home-vertical-node[data-level=\"4\"] > .home-vertical-node-row,\n.home-vertical-node[data-level=\"5\"] > .home-vertical-node-row,\n.home-vertical-node[data-level=\"6\"] > .home-vertical-node-row,\n.home-vertical-node[data-level=\"7\"] > .home-vertical-node-row",
+          ".home-vertical-node[data-level=\"4\"],\n.home-vertical-node[data-level=\"5\"],\n.home-vertical-node[data-level=\"6\"],\n.home-vertical-node[data-level=\"7\"]"
+        ]
+      },
+      "--home-vertical-rail-color": {
+        "global": false,
+        "selectors": [
+          ".home-vertical-children",
+          ".home-vertical-node[data-semantic-level=\"l1\"]"
+        ]
+      },
+      "--home-vertical-row-connector-span": {
+        "global": false,
+        "selectors": [
+          ".home-vertical-node",
+          ".home-vertical-node[data-depth=\"2\"]",
+          ".home-vertical-node[data-depth=\"3\"]",
+          ".home-vertical-node[data-depth=\"4\"]",
+          ".home-vertical-node[data-depth=\"5\"],\n.home-vertical-node[data-depth=\"6\"],\n.home-vertical-node[data-depth=\"7\"]",
+          ".home-vertical-node[data-semantic-level=\"l1\"][data-depth=\"2\"]"
+        ]
+      },
+      "--home-vertical-thumb-span": {
+        "global": false,
+        "selectors": [
+          ".home-vertical-bubble.ct-node:has(.ct-node-initial)",
+          ".home-vertical-children.home-vertical-children-leaf-grid .home-vertical-bubble.ct-node,\n.home-vertical-children.home-vertical-children-leaf-grid > .home-vertical-node[data-semantic-level=\"l2\"] > .home-vertical-node-row > .home-vertical-bubble.ct-node,\n  .home-vertical-children.home-vertical-children-leaf-grid > .home-vertical-node[data-semantic-level=\"l3\"] > .home-vertical-node-row > .home-vertical-bubble.ct-node",
+          ".home-vertical-node[data-semantic-level=\"l1\"] > .home-vertical-node-row > .home-vertical-bubble.ct-node",
+          ".home-vertical-node[data-semantic-level=\"l2\"] > .home-vertical-node-row > .home-vertical-bubble.ct-node",
+          ".home-vertical-node[data-semantic-level=\"root\"] > .home-vertical-node-row > .home-vertical-bubble.ct-node",
+          ".home-vertical-shell[data-home-vertical-l1-count=\"1\"] .home-vertical-node[data-semantic-level=\"l1\"] > .home-vertical-node-row > .home-vertical-bubble.ct-node",
+          ".home-vertical-shell[data-home-vertical-l1-count=\"1\"] .home-vertical-node[data-semantic-level=\"l1\"] > .home-vertical-node-row > .home-vertical-bubble.ct-node,\n.home-vertical-shell[data-home-vertical-top-count=\"1\"] .home-vertical-node[data-semantic-level=\"root\"] > .home-vertical-node-row > .home-vertical-bubble.ct-node",
+          ".home-vertical-shell[data-home-vertical-top-count=\"1\"] .home-vertical-node[data-semantic-level=\"root\"] > .home-vertical-node-row > .home-vertical-bubble.ct-node"
+        ]
+      },
+      "--home-vertical-toggle-center": {
+        "global": false,
+        "selectors": [
+          ".home-vertical-children"
+        ]
+      },
+      "--interactive-map-frame-height": {
+        "global": false,
+        "selectors": [
+          ":where(.interactive-map-shell, .uap-world-map-shell)"
+        ]
+      },
+      "--key": {
+        "global": false,
+        "selectors": []
+      },
+      "--layout-fluid-width": {
+        "global": true,
+        "selectors": [
+          ":root",
+          ":root[data-reading-width=\"wide\"]",
+          ":root[data-reading-width=\"wide\"] body.page-article",
+          "body.page-article",
+          "body.page-home"
+        ]
+      },
+      "--layout-max-width": {
+        "global": true,
+        "selectors": [
+          ":root",
+          ":root[data-reading-width=\"wide\"]",
+          ":root[data-reading-width=\"wide\"] body.page-article",
+          "body.page-article",
+          "body.page-home"
+        ]
+      },
+      "--lead-image-max-height": {
+        "global": false,
+        "selectors": [
+          ":root[data-reading-width=\"wide\"] body.page-article",
+          "body.page-article"
+        ]
+      },
+      "--map-preview-cta-height": {
+        "global": false,
+        "selectors": [
+          ":where(.interactive-map-preview, .uap-world-map-preview)"
+        ]
+      },
+      "--map-preview-image-height": {
+        "global": false,
+        "selectors": [
+          ":where(.interactive-map-preview, .uap-world-map-preview)"
+        ]
+      },
+      "--map-preview-kicker-height": {
+        "global": false,
+        "selectors": [
+          ":where(.interactive-map-preview, .uap-world-map-preview)"
+        ]
+      },
+      "--map-preview-meta-height": {
+        "global": false,
+        "selectors": [
+          ":where(.interactive-map-preview, .uap-world-map-preview)"
+        ]
+      },
+      "--map-preview-summary-height": {
+        "global": false,
+        "selectors": [
+          ":where(.interactive-map-preview, .uap-world-map-preview)"
+        ]
+      },
+      "--map-preview-title-height": {
+        "global": false,
+        "selectors": [
+          ":where(.interactive-map-preview, .uap-world-map-preview)"
+        ]
+      },
+      "--measure-heading-h2": {
+        "global": false,
+        "selectors": [
+          "body.page-article"
+        ]
+      },
+      "--measure-heading-h3": {
+        "global": false,
+        "selectors": [
+          "body.page-article"
+        ]
+      },
+      "--measure-heading-h4": {
+        "global": false,
+        "selectors": [
+          "body.page-article"
+        ]
+      },
+      "--measure-image": {
+        "global": false,
+        "selectors": [
+          ":root[data-reading-width=\"wide\"] body.page-article",
+          "body.page-article"
+        ]
+      },
+      "--measure-media": {
+        "global": true,
+        "selectors": [
+          ":root",
+          ":root[data-reading-width=\"wide\"]",
+          ":root[data-reading-width=\"wide\"] body.page-article",
+          "body.left-sidebar-collapsed.right-sidebar-collapsed",
+          "body.page-article",
+          "body.page-home"
+        ]
+      },
+      "--measure-media-standard": {
+        "global": true,
+        "selectors": [
+          ":root"
+        ]
+      },
+      "--measure-prose": {
+        "global": true,
+        "selectors": [
+          ":root",
+          ":root[data-reading-width=\"wide\"]",
+          ":root[data-reading-width=\"wide\"] body.page-article",
+          "body.left-sidebar-collapsed.right-sidebar-collapsed",
+          "body.page-article",
+          "body.page-article.layout-dossier",
+          "body.page-article.profile-compact,\nbody.page-article.layout-compact-grid",
+          "body.page-article.profile-editorial,\nbody.page-article.layout-magazine",
+          "body.page-home"
+        ]
+      },
+      "--measure-prose-standard": {
+        "global": true,
+        "selectors": [
+          ":root"
+        ]
+      },
+      "--muted": {
+        "global": true,
+        "selectors": [
+          ":root",
+          ":root[data-theme=\"dark\"]"
+        ]
+      },
+      "--nav-purpose-pill-bg": {
+        "global": true,
+        "selectors": [
+          ":root",
+          ":root[data-theme=\"dark\"]"
+        ]
+      },
+      "--nav-purpose-pill-border": {
+        "global": true,
+        "selectors": [
+          ":root",
+          ":root[data-theme=\"dark\"]"
+        ]
+      },
+      "--nav-purpose-pill-text": {
+        "global": true,
+        "selectors": [
+          ":root",
+          ":root[data-theme=\"dark\"]"
+        ]
+      },
+      "--on-accent": {
+        "global": true,
+        "selectors": [
+          ":root",
+          ":root[data-theme=\"dark\"]"
+        ]
+      },
+      "--on-brand": {
+        "global": true,
+        "selectors": [
+          ":root",
+          ":root[data-theme=\"dark\"]"
+        ]
+      },
+      "--page-bg": {
+        "global": true,
+        "selectors": [
+          ":root",
+          ":root[data-theme=\"dark\"]"
+        ]
+      },
+      "--public-compact": {
+        "global": false,
+        "selectors": []
+      },
+      "--radius-10": {
+        "global": true,
+        "selectors": [
+          ":root"
+        ]
+      },
+      "--radius-12": {
+        "global": true,
+        "selectors": [
+          ":root"
+        ]
+      },
+      "--radius-14": {
+        "global": true,
+        "selectors": [
+          ":root"
+        ]
+      },
+      "--radius-16": {
+        "global": true,
+        "selectors": [
+          ":root"
+        ]
+      },
+      "--radius-18": {
+        "global": true,
+        "selectors": [
+          ":root"
+        ]
+      },
+      "--radius-6": {
+        "global": true,
+        "selectors": [
+          ":root"
+        ]
+      },
+      "--radius-pill": {
+        "global": true,
+        "selectors": [
+          ":root"
+        ]
+      },
+      "--reading-font-size": {
+        "global": true,
+        "selectors": [
+          ":root",
+          ":root[data-reading-text=\"large\"]",
+          ":root[data-reading-text=\"small\"]"
+        ]
+      },
+      "--reading-heading-scale": {
+        "global": true,
+        "selectors": [
+          ":root",
+          ":root[data-reading-text=\"large\"]",
+          ":root[data-reading-text=\"small\"]"
+        ]
+      },
+      "--shadow-soft": {
+        "global": true,
+        "selectors": [
+          ":root",
+          ":root[data-theme=\"dark\"]"
+        ]
+      },
+      "--sidebar-left-track": {
+        "global": true,
+        "selectors": [
+          ":root",
+          ":root[data-reading-width=\"wide\"]",
+          "body.page-article"
+        ]
+      },
+      "--sidebar-left-track-solo": {
+        "global": true,
+        "selectors": [
+          ":root",
+          ":root[data-reading-width=\"wide\"]",
+          "body.page-article"
+        ]
+      },
+      "--sidebar-link-line-height": {
+        "global": true,
+        "selectors": [
+          ":root"
+        ]
+      },
+      "--sidebar-link-size": {
+        "global": true,
+        "selectors": [
+          ":root"
+        ]
+      },
+      "--sidebar-right-track": {
+        "global": true,
+        "selectors": [
+          ":root",
+          ":root[data-reading-width=\"wide\"]",
+          "body.page-article"
+        ]
+      },
+      "--sidebar-right-track-solo": {
+        "global": true,
+        "selectors": [
+          ":root",
+          ":root[data-reading-width=\"wide\"]",
+          "body.page-article"
+        ]
+      },
+      "--sidebar-tree-indent": {
+        "global": true,
+        "selectors": [
+          ":root"
+        ]
+      },
+      "--sidebar-tree-indent-pad": {
+        "global": true,
+        "selectors": [
+          ":root"
+        ]
+      },
+      "--space-10": {
+        "global": true,
+        "selectors": [
+          ":root"
+        ]
+      },
+      "--space-12": {
+        "global": true,
+        "selectors": [
+          ":root"
+        ]
+      },
+      "--space-14": {
+        "global": true,
+        "selectors": [
+          ":root"
+        ]
+      },
+      "--space-16": {
+        "global": true,
+        "selectors": [
+          ":root"
+        ]
+      },
+      "--space-18": {
+        "global": true,
+        "selectors": [
+          ":root"
+        ]
+      },
+      "--space-2": {
+        "global": true,
+        "selectors": [
+          ":root"
+        ]
+      },
+      "--space-20": {
+        "global": true,
+        "selectors": [
+          ":root"
+        ]
+      },
+      "--space-4": {
+        "global": true,
+        "selectors": [
+          ":root"
+        ]
+      },
+      "--space-6": {
+        "global": true,
+        "selectors": [
+          ":root"
+        ]
+      },
+      "--space-8": {
+        "global": true,
+        "selectors": [
+          ":root"
+        ]
+      },
+      "--surface": {
+        "global": true,
+        "selectors": [
+          ":root",
+          ":root[data-theme=\"dark\"]"
+        ]
+      },
+      "--surface-alt": {
+        "global": true,
+        "selectors": [
+          ":root",
+          ":root[data-theme=\"dark\"]"
+        ]
+      },
+      "--surface-border": {
+        "global": true,
+        "selectors": [
+          ":root",
+          ":root[data-theme=\"dark\"]"
+        ]
+      },
+      "--text": {
+        "global": true,
+        "selectors": [
+          ":root",
+          ":root[data-theme=\"dark\"]"
+        ]
+      },
+      "--toggle-bg": {
+        "global": true,
+        "selectors": [
+          ":root",
+          ":root[data-theme=\"dark\"]"
+        ]
+      },
+      "--toggle-border": {
+        "global": true,
+        "selectors": [
+          ":root",
+          ":root[data-theme=\"dark\"]"
+        ]
+      },
+      "--toggle-color": {
+        "global": true,
+        "selectors": [
+          ":root",
+          ":root[data-theme=\"dark\"]"
+        ]
+      },
+      "--toggle-hover-bg": {
+        "global": true,
+        "selectors": [
+          ":root",
+          ":root[data-theme=\"dark\"]"
+        ]
+      },
+      "--toggle-hover-border": {
+        "global": true,
+        "selectors": [
+          ":root",
+          ":root[data-theme=\"dark\"]"
+        ]
+      },
+      "--warning": {
+        "global": false,
+        "selectors": []
+      }
+    },
+    "defined_custom_properties": [
+      "--accent",
+      "--accent-soft",
+      "--anchor-offset",
+      "--article-control-radius",
+      "--article-elevation",
+      "--article-quiet-alt",
+      "--article-quiet-bg",
+      "--article-rhythm",
+      "--article-rule",
+      "--article-section-gap",
+      "--article-surface-radius",
+      "--blockquote-bg",
+      "--blockquote-border",
+      "--border",
+      "--brand",
+      "--brand-dark",
+      "--card-bg",
+      "--card-border",
+      "--card-shadow",
+      "--chapter-accent-soft",
+      "--chapter-accent-strong",
+      "--chapter-zone-border",
+      "--cite-chip-bg",
+      "--cite-chip-border",
+      "--cite-chip-text",
+      "--cite-pop-bg",
+      "--cite-pop-border",
+      "--cite-pop-shadow",
+      "--cluster-glass-bg",
+      "--cluster-glass-bg-strong",
+      "--cluster-glow",
+      "--cluster-line",
+      "--cluster-line-soft",
+      "--code-bg",
+      "--dna-bg-bottom",
+      "--dna-bg-orb-1",
+      "--dna-bg-orb-2",
+      "--dna-bg-orb-3",
+      "--dna-bg-top",
+      "--dna-hero-end",
+      "--dna-hero-glow",
+      "--dna-hero-start",
+      "--dna-level-1-end",
+      "--dna-level-1-start",
+      "--dna-level-2-end",
+      "--dna-level-2-start",
+      "--dna-level-3-end",
+      "--dna-level-3-start",
+      "--dna-orb-pos-1",
+      "--dna-orb-pos-2",
+      "--dna-orb-pos-3",
+      "--dna-pill-bg",
+      "--dna-pill-border",
+      "--dna-pill-hover-bg",
+      "--dna-pill-hover-border",
+      "--dna-pill-text",
+      "--font-body-stack",
+      "--font-heading-stack",
+      "--header-bg",
+      "--header-border",
+      "--header-offset",
+      "--heading",
+      "--home-subtopic-grid-min",
+      "--home-topic-grid-min",
+      "--home-vertical-action-gap",
+      "--home-vertical-branch-offset",
+      "--home-vertical-card-indent",
+      "--home-vertical-grid-columns",
+      "--home-vertical-level-2-card-indent",
+      "--home-vertical-level-3-card-indent",
+      "--home-vertical-level-deep-card-indent",
+      "--home-vertical-line-cut-bg",
+      "--home-vertical-mobile-row-gap",
+      "--home-vertical-mobile-toggle-track",
+      "--home-vertical-parent-card-indent",
+      "--home-vertical-rail-color",
+      "--home-vertical-row-connector-span",
+      "--home-vertical-thumb-span",
+      "--home-vertical-toggle-center",
+      "--interactive-map-frame-height",
+      "--key",
+      "--layout-fluid-width",
+      "--layout-max-width",
+      "--lead-image-max-height",
+      "--map-preview-cta-height",
+      "--map-preview-image-height",
+      "--map-preview-kicker-height",
+      "--map-preview-meta-height",
+      "--map-preview-summary-height",
+      "--map-preview-title-height",
+      "--measure-heading-h2",
+      "--measure-heading-h3",
+      "--measure-heading-h4",
+      "--measure-image",
+      "--measure-media",
+      "--measure-media-standard",
+      "--measure-prose",
+      "--measure-prose-standard",
+      "--muted",
+      "--nav-purpose-pill-bg",
+      "--nav-purpose-pill-border",
+      "--nav-purpose-pill-text",
+      "--on-accent",
+      "--on-brand",
+      "--page-bg",
+      "--public-compact",
+      "--radius-10",
+      "--radius-12",
+      "--radius-14",
+      "--radius-16",
+      "--radius-18",
+      "--radius-6",
+      "--radius-pill",
+      "--reading-font-size",
+      "--reading-heading-scale",
+      "--shadow-soft",
+      "--sidebar-left-track",
+      "--sidebar-left-track-solo",
+      "--sidebar-link-line-height",
+      "--sidebar-link-size",
+      "--sidebar-right-track",
+      "--sidebar-right-track-solo",
+      "--sidebar-tree-indent",
+      "--sidebar-tree-indent-pad",
+      "--space-10",
+      "--space-12",
+      "--space-14",
+      "--space-16",
+      "--space-18",
+      "--space-2",
+      "--space-20",
+      "--space-4",
+      "--space-6",
+      "--space-8",
+      "--surface",
+      "--surface-alt",
+      "--surface-border",
+      "--text",
+      "--toggle-bg",
+      "--toggle-border",
+      "--toggle-color",
+      "--toggle-hover-bg",
+      "--toggle-hover-border",
+      "--warning"
+    ],
+    "findings": [],
+    "grants_authority": false,
+    "guard": "stage3_scroll_offset_guard",
+    "input_type": "str",
+    "schema_version": 1,
+    "unverifiable_reason": null,
+    "verdict": "clean"
+  },
+  "small_phone_overflow": {
+    "audit": "small-phone-overflow:v1",
+    "evidence": {},
+    "evidence_truncated": false,
+    "findings": [],
+    "fixed_width_violations": 0,
+    "long_word_policy_contexts": [
+      "blockquote",
+      "dd",
+      "dt",
+      "h1",
+      "p",
+      "td",
+      "th"
+    ],
+    "long_word_policy_present": true,
+    "page_overflow_clip_present": true,
+    "rule_count": 2582,
+    "schema_version": 2,
+    "small_phone_viewport_px": 320,
+    "text_contexts": [
+      "*",
+      ".article-attribution",
+      ".article-body",
+      ".article-branch-count",
+      ".article-branch-graph",
+      ".article-branch-grid",
+      ".article-branch-head",
+      ".article-branch-kicker",
+      ".article-branch-link-heading",
+      ".article-branch-link-short",
+      ".article-branch-map",
+      ".article-branch-more",
+      ".article-branch-nav",
+      ".article-branch-parent",
+      ".article-branch-section",
+      ".article-breadcrumbs",
+      ".article-content",
+      ".article-header-home",
+      ".article-header-parent",
+      ".article-header-pill",
+      ".article-header-topics",
+      ".article-hero",
+      ".article-hero-copy",
+      ".article-hero-date",
+      ".article-hero-eyebrow",
+      ".article-hero-eyebrow-link",
+      ".article-hero-grid",
+      ".article-hero-grid.has-visual",
+      ".article-hero-highlights",
+      ".article-hero-highlights-list",
+      ".article-hero-highlights-title",
+      ".article-hero-media",
+      ".article-hero-media-note",
+      ".article-hero-meta",
+      ".article-hero-stat",
+      ".article-hero-summary",
+      ".article-linear-nav",
+      ".article-media-caption",
+      ".article-media-caption-label",
+      ".article-media-caption-text",
+      ".brand-copy",
+      ".content-callout",
+      ".content-callout--key",
+      ".content-callout--warning",
+      ".content-enhancement",
+      ".content-enhancement--benefit",
+      ".content-enhancement--caution",
+      ".content-enhancement--comparison",
+      ".content-enhancement--decision",
+      ".content-enhancement--example",
+      ".content-enhancement--metric",
+      ".content-enhancement--phrase-pills",
+      ".content-enhancement--phrase-stack",
+      ".content-enhancement--tension",
+      ".ct-expand-toggle-text",
+      ".ct-node-content",
+      ".endnotes-entry",
+      ".endnotes-entry-list",
+      ".endnotes-entry.is-hidden-endnote",
+      ".footer-copy",
+      ".hierarchy-graph-badge-text",
+      ".home-adaptive-index-body",
+      ".home-cluster-branch-text",
+      ".home-cluster-focus-text",
+      ".home-cluster-root-text",
+      ".home-detailed-catalog-body",
+      ".home-hero-copy",
+      ".home-hero-lead",
+      ".home-mode-disclosure-copy",
+      ".home-platform-copy",
+      ".home-structure-intro-copy",
+      ".home-vertical-toggle-text",
+      ".image-lightbox-caption",
+      ".layout-grid-article",
+      ".main-content",
+      ".mobile-page-tools-body",
+      ".page-content",
+      ".topics-menu-group-body",
+      ".video-media-caption",
+      ":root",
+      ":root[data-reading-text=\"large\"]",
+      ":root[data-reading-text=\"small\"]",
+      ":root[data-reading-width=\"wide\"]",
+      ":root[data-theme=\"dark\"]",
+      "a.article-hero-stat",
+      "blockquote",
+      "body",
+      "body.left-sidebar-collapsed.right-sidebar-collapsed",
+      "body.mobile-sidebar-open",
+      "body.motif-constellation",
+      "body.motif-horizon",
+      "body.motif-orbital",
+      "body.page-article",
+      "body.page-article.layout-compact-grid",
+      "body.page-article.layout-dossier",
+      "body.page-article.layout-magazine",
+      "body.page-article.mobile-sidebar-open",
+      "body.page-article.profile-compact",
+      "body.page-article.profile-editorial",
+      "body.page-home",
+      "body.site-search-open",
+      "body.topics-menu-open",
+      "caption",
+      "code",
+      "dd",
+      "dt",
+      "figcaption",
+      "h1",
+      "h2",
+      "h3",
+      "h4",
+      "html",
+      "ol",
+      "p",
+      "pre",
+      "td",
+      "th",
+      "ul"
+    ],
+    "verdict": "PASS",
+    "viewport_unit_usages": true
+  }
+}

@@ -1,0 +1,274 @@
+{%- comment -%}
+Page-type components for the site-archetype page-role contract.
+
+The generator writes `archetype`, `page_role` and `role_data` into a page's
+front matter (see scripts/site_archetypes.py).  This include renders the
+matching component above the article body.  Pages without a page_role render
+zero bytes, so existing generic pages are byte-identical.
+
+Liquid 4.0.4 rules: no quoted brace literals, no inline defaults carrying
+placeholders, and only filters the Jekyll 3.10 build supports.
+{%- endcomment -%}
+{%- assign archetype_role = page.page_role | default: '' -%}
+{%- assign role_data = page.role_data -%}
+{%- if archetype_role != '' and role_data -%}
+<section class="archetype-panel archetype-panel-{{ archetype_role | replace: '_', '-' }}" data-archetype="{{ page.archetype | default: 'generic' | escape }}" data-page-role="{{ archetype_role | replace: '_', '-' | escape }}" aria-labelledby="archetype-panel-title">
+  <header class="archetype-panel-head">
+    {%- if archetype_role == 'timeline' -%}
+    <p class="archetype-panel-kicker">Timeline</p>
+    {%- elsif archetype_role == 'glossary' -%}
+    <p class="archetype-panel-kicker">Glossary</p>
+    {%- elsif archetype_role == 'check_understanding' -%}
+    <p class="archetype-panel-kicker">Check your understanding</p>
+    {%- elsif archetype_role == 'whos_who' -%}
+    <p class="archetype-panel-kicker">Who's who</p>
+    {%- elsif archetype_role == 'primary_sources' -%}
+    <p class="archetype-panel-kicker">Primary sources</p>
+    {%- elsif archetype_role == 'cause_effect' -%}
+    <p class="archetype-panel-kicker">Cause and effect</p>
+    {%- elsif archetype_role == 'context_map' -%}
+    <p class="archetype-panel-kicker">Context and map</p>
+    {%- elsif archetype_role == 'learning_path' -%}
+    <p class="archetype-panel-kicker">Learning path</p>
+    {%- elsif archetype_role == 'lesson' -%}
+    <p class="archetype-panel-kicker">Lesson</p>
+    {%- elsif archetype_role == 'further_reading' -%}
+    <p class="archetype-panel-kicker">Further reading</p>
+    {%- else -%}
+    <p class="archetype-panel-kicker">At a glance</p>
+    {%- endif -%}
+    <h2 class="archetype-panel-title" id="archetype-panel-title">{{ role_data.heading | default: page.title | escape }}</h2>
+    {%- if role_data.intro -%}
+    <p class="archetype-panel-intro">{{ role_data.intro | escape }}</p>
+    {%- endif -%}
+  </header>
+
+  {%- if archetype_role == 'timeline' -%}
+  <ol class="archetype-timeline">
+    {%- for item in role_data.events -%}
+    <li class="archetype-timeline-item">
+      <p class="archetype-timeline-date"><time{% if item.iso_date %} datetime="{{ item.iso_date | escape }}"{% endif %}>{{ item.date | escape }}</time></p>
+      <div class="archetype-timeline-body">
+        <h3 class="archetype-timeline-title">{{ item.title | escape }}</h3>
+        {%- if item.description -%}
+        <p>{{ item.description | escape }}</p>
+        {%- endif -%}
+        {%- if item.significance -%}
+        <p class="archetype-timeline-significance"><span>Why it matters:</span> {{ item.significance | escape }}</p>
+        {%- endif -%}
+      </div>
+    </li>
+    {%- endfor -%}
+  </ol>
+
+  {%- elsif archetype_role == 'glossary' -%}
+  <dl class="archetype-glossary">
+    {%- for item in role_data.terms -%}
+    <div class="archetype-glossary-item" id="glossary-{{ item.term | slugify }}">
+      <dt>{{ item.term | escape }}</dt>
+      <dd>{{ item.definition | escape }}{% if item.category %} <span class="archetype-tag">{{ item.category | escape }}</span>{% endif %}</dd>
+    </div>
+    {%- endfor -%}
+  </dl>
+
+  {%- elsif archetype_role == 'check_understanding' -%}
+  <ol class="archetype-qa">
+    {%- for item in role_data.questions -%}
+    <li class="archetype-qa-item">
+      <p class="archetype-qa-question">{{ item.question | escape }}</p>
+      {%- if item.options and item.options.size > 0 -%}
+      <ul class="archetype-qa-options">
+        {%- for option in item.options -%}
+        <li>{{ option | escape }}</li>
+        {%- endfor -%}
+      </ul>
+      {%- endif -%}
+      <details class="archetype-qa-answer">
+        <summary aria-label="Show answer: {{ item.question | escape }}">Show answer</summary>
+        {%- if item.answer -%}
+        <p class="archetype-qa-answer-text">{{ item.answer | escape }}</p>
+        {%- endif -%}
+        {%- if item.explanation -%}
+        <p class="archetype-qa-explanation">{{ item.explanation | escape }}</p>
+        {%- endif -%}
+      </details>
+    </li>
+    {%- endfor -%}
+  </ol>
+
+  {%- elsif archetype_role == 'whos_who' -%}
+  <ul class="archetype-people">
+    {%- for person in role_data.people -%}
+    <li class="archetype-person">
+      <h3 class="archetype-person-name">{{ person.name | escape }}{% if person.dates %} <span class="archetype-person-dates">{{ person.dates | escape }}</span>{% endif %}</h3>
+      {%- if person.role -%}
+      <p class="archetype-person-role">{{ person.role | escape }}</p>
+      {%- endif -%}
+      {%- if person.significance -%}
+      <p>{{ person.significance | escape }}</p>
+      {%- endif -%}
+    </li>
+    {%- endfor -%}
+  </ul>
+
+  {%- elsif archetype_role == 'primary_sources' -%}
+  <ul class="archetype-sources">
+    {%- for source in role_data.sources -%}
+    <li class="archetype-source">
+      <p class="archetype-source-kind">{{ source.kind | default: 'Source' | escape }}{% if source.date %} · {{ source.date | escape }}{% endif %}</p>
+      <h3 class="archetype-source-title">{% if source.url %}<a href="{{ source.url | escape }}">{{ source.title | escape }}</a>{% else %}{{ source.title | escape }}{% endif %}</h3>
+      {%- if source.author or source.archive -%}
+      <p class="archetype-source-meta">{{ source.author | escape }}{% if source.author and source.archive %} · {% endif %}{{ source.archive | escape }}</p>
+      {%- endif -%}
+      {%- if source.excerpt -%}
+      <blockquote class="archetype-source-excerpt">{{ source.excerpt | escape }}</blockquote>
+      {%- endif -%}
+      {%- if source.shows -%}
+      <p class="archetype-source-shows"><span>What it shows:</span> {{ source.shows | escape }}</p>
+      {%- endif -%}
+    </li>
+    {%- endfor -%}
+  </ul>
+
+  {%- elsif archetype_role == 'cause_effect' -%}
+  <ol class="archetype-causes">
+    {%- for chain in role_data.chains -%}
+    <li class="archetype-cause">
+      <div class="archetype-cause-step">
+        <span class="archetype-cause-label">Cause</span>
+        <p>{{ chain.cause | escape }}</p>
+      </div>
+      <div class="archetype-cause-arrow" aria-hidden="true">→</div>
+      <div class="archetype-cause-step">
+        <span class="archetype-cause-label">Effect</span>
+        <p>{{ chain.effect | escape }}</p>
+      </div>
+      {%- if chain.consequence -%}
+      <div class="archetype-cause-arrow" aria-hidden="true">→</div>
+      <div class="archetype-cause-step">
+        <span class="archetype-cause-label">Consequence</span>
+        <p>{{ chain.consequence | escape }}</p>
+      </div>
+      {%- endif -%}
+      {%- if chain.evidence -%}
+      <p class="archetype-cause-evidence">{{ chain.evidence | escape }}</p>
+      {%- endif -%}
+    </li>
+    {%- endfor -%}
+  </ol>
+
+  {%- elsif archetype_role == 'context_map' -%}
+  <div class="archetype-map-grid">
+    {%- for place in role_data.places -%}
+    <article class="archetype-place">
+      <h3>{{ place.name | escape }}</h3>
+      {%- if place.region -%}
+      <p class="archetype-place-region">{{ place.region | escape }}</p>
+      {%- endif -%}
+      {%- if place.note -%}
+      <p>{{ place.note | escape }}</p>
+      {%- endif -%}
+      {%- if place.map_url -%}
+      <p class="archetype-place-link"><a href="{{ place.map_url | escape }}" rel="noopener">View on map</a></p>
+      {%- endif -%}
+    </article>
+    {%- endfor -%}
+  </div>
+  {%- if role_data.context_notes and role_data.context_notes.size > 0 -%}
+  <ul class="archetype-context-notes">
+    {%- for note in role_data.context_notes -%}
+    <li>{{ note | escape }}</li>
+    {%- endfor -%}
+  </ul>
+  {%- endif -%}
+
+  {%- elsif archetype_role == 'learning_path' -%}
+  <ol class="archetype-path">
+    {%- for stage in role_data.stages -%}
+    <li class="archetype-path-stage">
+      <p class="archetype-path-index">Stage {{ forloop.index }}</p>
+      <h3>{{ stage.title | escape }}</h3>
+      {%- if stage.summary -%}
+      <p>{{ stage.summary | escape }}</p>
+      {%- endif -%}
+      {%- if stage.lessons and stage.lessons.size > 0 -%}
+      <ul class="archetype-path-lessons">
+        {%- for lesson in stage.lessons -%}
+        <li>{{ lesson | escape }}</li>
+        {%- endfor -%}
+      </ul>
+      {%- endif -%}
+      {%- if stage.outcome -%}
+      <p class="archetype-path-outcome"><span>Outcome:</span> {{ stage.outcome | escape }}</p>
+      {%- endif -%}
+    </li>
+    {%- endfor -%}
+  </ol>
+
+  {%- elsif archetype_role == 'lesson' -%}
+  <div class="archetype-lesson">
+    {%- if role_data.objectives and role_data.objectives.size > 0 -%}
+    <section>
+      <h3>Learning objectives</h3>
+      <ul>
+        {%- for objective in role_data.objectives -%}
+        <li>{{ objective | escape }}</li>
+        {%- endfor -%}
+      </ul>
+    </section>
+    {%- endif -%}
+    {%- if role_data.key_ideas and role_data.key_ideas.size > 0 -%}
+    <section>
+      <h3>Key ideas</h3>
+      <ul>
+        {%- for idea in role_data.key_ideas -%}
+        <li>{{ idea | escape }}</li>
+        {%- endfor -%}
+      </ul>
+    </section>
+    {%- endif -%}
+    {%- if role_data.worked_example -%}
+    <section>
+      <h3>Worked example</h3>
+      <p>{{ role_data.worked_example | escape }}</p>
+    </section>
+    {%- endif -%}
+    {%- if role_data.practice and role_data.practice.size > 0 -%}
+    <section>
+      <h3>Practice</h3>
+      <ul>
+        {%- for item in role_data.practice -%}
+        <li>{{ item | escape }}</li>
+        {%- endfor -%}
+      </ul>
+    </section>
+    {%- endif -%}
+  </div>
+
+  {%- elsif archetype_role == 'further_reading' -%}
+  <ul class="archetype-reading">
+    {%- for item in role_data.items -%}
+    <li class="archetype-reading-item">
+      <p class="archetype-reading-kind">{{ item.kind | default: 'Reading' | escape }}</p>
+      <h3>{% if item.url %}<a href="{{ item.url | escape }}">{{ item.title | escape }}</a>{% else %}{{ item.title | escape }}{% endif %}</h3>
+      {%- if item.author or item.year -%}
+      <p class="archetype-reading-meta">{{ item.author | escape }}{% if item.author and item.year %} · {% endif %}{{ item.year | escape }}</p>
+      {%- endif -%}
+      {%- if item.why -%}
+      <p>{{ item.why | escape }}</p>
+      {%- endif -%}
+    </li>
+    {%- endfor -%}
+  </ul>
+
+  {%- else -%}
+  {%- if role_data.key_facts and role_data.key_facts.size > 0 -%}
+  <ul class="archetype-facts">
+    {%- for fact in role_data.key_facts -%}
+    <li>{{ fact | escape }}</li>
+    {%- endfor -%}
+  </ul>
+  {%- endif -%}
+  {%- endif -%}
+</section>
+{%- endif -%}

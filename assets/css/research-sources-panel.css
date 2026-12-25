@@ -1,0 +1,445 @@
+/*
+ * Sources and further reading panel (Stage 3 research resources).
+ *
+ * Standalone stylesheet for markup emitted by stage3_research_sources_panel.py.
+ * It reuses the site design tokens (--surface/--border/--accent/...) so it sits
+ * with the rest of the scaffold without touching main.css. Progressive display
+ * is gated on a .rs-js class the panel script adds at boot, so with scripting
+ * off every card stays visible.
+ */
+
+.research-sources-panel {
+  --rs-gap: clamp(0.85rem, 2vw, 1.5rem);
+  margin: clamp(1.75rem, 4vw, 3.25rem) 0;
+  padding: clamp(1.1rem, 3vw, 2rem);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: var(--surface);
+  box-shadow: var(--shadow-soft);
+  color: var(--text, inherit);
+}
+
+.research-sources-panel .rs-header {
+  margin-bottom: var(--rs-gap);
+}
+
+.research-sources-panel .rs-title {
+  margin: 0 0 0.35rem;
+  font-family: var(--font-heading-stack, inherit);
+  font-size: clamp(1.4rem, 3vw, 2rem);
+}
+
+.research-sources-panel .rs-summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.85rem;
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.research-sources-panel .rs-summary-count {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.research-sources-panel .rs-summary-part {
+  position: relative;
+  padding-left: 0.85rem;
+}
+
+.research-sources-panel .rs-summary-part::before {
+  position: absolute;
+  left: 0;
+  color: var(--border);
+  content: "\00b7";
+}
+
+.research-sources-panel .rs-summary-missing {
+  font-style: italic;
+}
+
+.research-sources-panel .rs-controls {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 0.6rem 1rem;
+  align-items: end;
+  margin-bottom: 0.9rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--page-bg, rgba(0, 0, 0, 0.02));
+}
+
+.research-sources-panel .rs-search-label,
+.research-sources-panel .rs-type-label {
+  display: block;
+  color: var(--muted);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.research-sources-panel .rs-search {
+  grid-column: 1;
+  width: 100%;
+  min-height: 2.5rem;
+  padding: 0.5rem 0.85rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+  color: inherit;
+  font: inherit;
+}
+
+.research-sources-panel .rs-filters {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.research-sources-panel .rs-filter {
+  min-height: 2.25rem;
+  padding: 0.35rem 0.85rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.research-sources-panel .rs-filter[aria-pressed="true"] {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--accent-contrast, #fff);
+}
+
+.research-sources-panel .rs-type-filter {
+  grid-column: 2;
+  grid-row: 2;
+  min-height: 2.5rem;
+  max-width: 14rem;
+  padding: 0.4rem 0.6rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+  color: inherit;
+  font: inherit;
+}
+
+.research-sources-panel .rs-results {
+  margin: 0 0 0.85rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.research-sources-panel .rs-group + .rs-group {
+  margin-top: 1.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px dashed var(--border);
+}
+
+.research-sources-panel .rs-group-title {
+  margin: 0 0 0.9rem;
+  font-size: 1.1rem;
+}
+
+.research-sources-panel .rs-group-count {
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.research-sources-panel .rs-group-empty {
+  margin: 0;
+  padding: 0.75rem;
+  border: 1px dashed var(--border);
+  border-radius: 12px;
+  color: var(--muted);
+}
+
+/* Progressive display: only hidden by the script (via .rs-js) so the panel is
+   fully usable without JavaScript. */
+.research-sources-panel.rs-js .rs-paged-out,
+.research-sources-panel .rs-card.rs-filtered-out {
+  display: none;
+}
+
+.research-sources-panel .rs-card {
+  margin-bottom: 0.85rem;
+  padding: 0.95rem 1.05rem;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--page-bg, rgba(0, 0, 0, 0.015));
+}
+
+.research-sources-panel .rs-card-head {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: baseline;
+  justify-content: space-between;
+}
+
+.research-sources-panel .rs-card-title {
+  flex: 1 1 18rem;
+  margin: 0;
+  font-size: 1.04rem;
+  line-height: 1.3;
+}
+
+.research-sources-panel .rs-card-link {
+  color: var(--accent);
+  text-decoration: underline;
+  overflow-wrap: anywhere;
+}
+
+.research-sources-panel .rs-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+}
+
+.research-sources-panel .rs-badge {
+  padding: 0.12rem 0.55rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  color: var(--muted);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.research-sources-panel .rs-badge-relevance.rs-relevance-direct {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.research-sources-panel .rs-badge-relevance.rs-relevance-unknown {
+  border-style: dashed;
+}
+
+.research-sources-panel .rs-badge-status.rs-status-cited {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--accent-contrast, #fff);
+}
+
+.research-sources-panel .rs-meta {
+  margin: 0.4rem 0 0;
+  color: var(--muted);
+  font-size: 0.86rem;
+}
+
+.research-sources-panel .rs-date-missing,
+.research-sources-panel .rs-meta-missing {
+  font-style: italic;
+}
+
+.research-sources-panel .rs-meta-sep {
+  margin: 0 0.2rem;
+  color: var(--border);
+}
+
+.research-sources-panel .rs-snippet {
+  margin: 0.55rem 0 0;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+.research-sources-panel .rs-video {
+  margin-top: 0.75rem;
+  padding: 0.7rem;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+.research-sources-panel .rs-video-facade {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-height: 2.75rem;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  color: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.research-sources-panel .rs-video-play {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--accent-contrast, #fff);
+}
+
+.research-sources-panel .rs-video-meta {
+  margin: 0.5rem 0 0;
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
+.research-sources-panel .rs-video-link {
+  display: inline-block;
+  margin-top: 0.4rem;
+  color: var(--accent);
+  font-size: 0.85rem;
+}
+
+.research-sources-panel .rs-provenance {
+  margin-top: 0.7rem;
+  padding-top: 0.5rem;
+  border-top: 1px dashed var(--border);
+  font-size: 0.85rem;
+}
+
+.research-sources-panel .rs-provenance summary {
+  color: var(--muted);
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.research-sources-panel .rs-provenance-list {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.25rem 0.85rem;
+  margin: 0.5rem 0 0;
+}
+
+.research-sources-panel .rs-provenance-list dt {
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.research-sources-panel .rs-provenance-list dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.research-sources-panel .rs-provenance-empty {
+  margin: 0.5rem 0 0;
+  color: var(--muted);
+  font-style: italic;
+}
+
+.research-sources-panel .rs-empty {
+  margin: 1rem 0 0;
+  color: var(--muted);
+  text-align: center;
+}
+
+.research-sources-panel .rs-load-more {
+  margin-top: 1.1rem;
+  text-align: center;
+}
+
+.research-sources-panel .rs-load-more[hidden] {
+  display: none;
+}
+
+.research-sources-panel .rs-load-more-button {
+  min-height: 2.6rem;
+  padding: 0.55rem 1.4rem;
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--accent);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.research-sources-panel .rs-search:focus-visible,
+.research-sources-panel .rs-filter:focus-visible,
+.research-sources-panel .rs-type-filter:focus-visible,
+.research-sources-panel .rs-load-more-button:focus-visible,
+.research-sources-panel .rs-card-link:focus-visible {
+  outline: 2px solid var(--focus, var(--accent));
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .research-sources-panel .rs-filter,
+  .research-sources-panel .rs-load-more-button {
+    transition: background-color 0.15s ease, border-color 0.15s ease;
+  }
+}
+
+/* Tablet: filters and type control share a row, cards sit in two columns. */
+@media (min-width: 640px) {
+  .research-sources-panel.rs-js .rs-group {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(19rem, 1fr));
+    gap: var(--rs-gap);
+    align-items: start;
+  }
+
+  .research-sources-panel.rs-js .rs-group-title {
+    grid-column: 1 / -1;
+  }
+}
+
+/* Mobile: controls stack, type control fills the width. */
+@media (max-width: 640px) {
+  .research-sources-panel .rs-controls {
+    grid-template-columns: 1fr;
+  }
+
+  .research-sources-panel .rs-search,
+  .research-sources-panel .rs-type-filter {
+    grid-column: 1;
+    max-width: none;
+  }
+
+  .research-sources-panel .rs-type-filter {
+    grid-row: auto;
+  }
+
+  .research-sources-panel .rs-filter {
+    flex: 1 1 auto;
+    min-height: 2.5rem;
+  }
+
+  .research-sources-panel .rs-card-head {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 420px) {
+  .research-sources-panel {
+    padding: 1rem;
+    border-radius: 14px;
+  }
+
+  .research-sources-panel .rs-provenance-list {
+    grid-template-columns: 1fr;
+  }
+
+  .research-sources-panel .rs-provenance-list dt {
+    margin-top: 0.3rem;
+  }
+}
+
+@media (forced-colors: active) {
+  .research-sources-panel .rs-card,
+  .research-sources-panel .rs-controls,
+  .research-sources-panel .rs-badge,
+  .research-sources-panel .rs-filter {
+    border-color: CanvasText;
+  }
+
+  .research-sources-panel .rs-filter[aria-pressed="true"] {
+    background: Highlight;
+    color: HighlightText;
+  }
+}

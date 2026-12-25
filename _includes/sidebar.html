@@ -1,0 +1,96 @@
+{% assign ui = page.ui_strings | default: site.ui_strings %}
+{% assign tree_level = include.level | default: 1 %}
+{% assign sidebar_expanded_urls = page.sidebar_expanded_urls | default: "" %}
+{% if include.items and include.items.size > 0 %}
+{% assign sidebar_items = include.items %}
+{% assign single_root_home_mode = false %}
+{% if header_topics_scoped != true %}
+{% if tree_level == 1 and sidebar_items.size == 1 %}
+{% assign single_root_home_mode = true %}
+{% endif %}
+{% endif %}
+{% if include.show_tools %}
+<div class="sidebar-tree-actions sidebar-tree-actions-top" data-sidebar-tree-actions-top hidden>
+  <button class="sidebar-tree-btn" type="button" data-sidebar-expand-all>{{ ui.expand_all | default: 'Expand all' }}</button>
+  <button class="sidebar-tree-btn" type="button" data-sidebar-collapse-all>{{ ui.collapse_all | default: 'Collapse all' }}</button>
+</div>
+{% endif %}
+{% if tree_level == 1 %}
+<nav class="sidebar-nav{% if single_root_home_mode %} is-single-root-home{% endif %}" aria-label="{{ ui.topic_tree_navigation | default: 'Topic tree navigation' | escape }}" data-sidebar-nav{% if single_root_home_mode %} data-sidebar-single-root-home{% endif %}>
+{% endif %}
+  <ul class="sidebar-list" data-sidebar-level="{{ tree_level }}">
+    {% if single_root_home_mode %}
+    <li class="sidebar-item sidebar-home-item" data-sidebar-level="{{ tree_level }}">
+      <a class="sidebar-link sidebar-link-home{% if page.home or page.url == '/' %} is-current{% endif %}" href="{{ '/' | relative_url }}" title="{{ ui.home | default: 'Home' | escape }}" aria-label="{{ ui.home | default: 'Home' | escape }}" data-sidebar-search="home landing page"{% if page.home or page.url == '/' %} aria-current="page"{% endif %}>{{ ui.home | default: 'Home' }}</a>
+    </li>
+    {% endif %}
+    {% for item in sidebar_items %}
+    {% assign sidebar_item_url = item.url | default: item.permalink %}
+    {% if sidebar_item_url == nil or sidebar_item_url == '' %}
+    {% assign sidebar_item_url = item %}
+    {% endif %}
+    {% assign sidebar_title = item.title | default: item.title_full | default: sidebar_item_url %}
+    {% assign sidebar_full = item.title_full | default: item.title | default: sidebar_item_url %}
+    {% assign has_children = false %}
+    {% if item.children %}
+    {% if item.children.size > 0 %}
+    {% assign has_children = true %}
+    {% endif %}
+    {% endif %}
+    {% assign is_fixed_home_root = false %}
+    {% if single_root_home_mode and forloop.first %}
+    {% assign is_fixed_home_root = true %}
+    {% endif %}
+    {% assign sidebar_current_section_url = page.current_section_url | default: page.parent_permalink %}
+    {% assign is_current_section = false %}
+    {% if sidebar_item_url == sidebar_current_section_url %}
+    {% assign is_current_section = true %}
+    {% endif %}
+    {% assign is_expanded = false %}
+    {% if is_fixed_home_root or page.url == sidebar_item_url or is_current_section or sidebar_expanded_urls contains sidebar_item_url %}
+    {% assign is_expanded = true %}
+    {% endif %}
+    <li class="sidebar-item{% if has_children %} has-children{% if is_expanded %} is-expanded{% else %} is-collapsed{% endif %}{% endif %}{% if is_fixed_home_root %} is-fixed-root-home{% endif %}{% if is_current_section %} is-current-section{% endif %}" data-sidebar-level="{{ tree_level }}"{% if is_fixed_home_root %} data-sidebar-lock-open data-sidebar-home-root{% endif %}>
+      {% if has_children and is_fixed_home_root == false %}
+      <button class="sidebar-toggle" type="button" data-sidebar-toggle aria-expanded="{% if is_expanded %}true{% else %}false{% endif %}" aria-label="{% if is_expanded %}{{ ui.collapse_section | default: 'Collapse section' | escape }}{% else %}{{ ui.expand_section | default: 'Expand section' | escape }}{% endif %}: {{ sidebar_full | escape }}" title="{% if is_expanded %}{{ ui.collapse_section | default: 'Collapse section' | escape }}{% else %}{{ ui.expand_section | default: 'Expand section' | escape }}{% endif %}">{% if is_expanded %}-{% else %}+{% endif %}</button>
+      {% endif %}
+      {% comment %}No aria-label: the visible sidebar text already names the link, and
+        a "Read more: <title>" override drops the visible label from the
+        accessible name (axe label-content-name-mismatch, WCAG 2.5.3). The
+        title attribute keeps the full section name as a tooltip.{% endcomment %}
+      <a class="sidebar-link{% if page.url == sidebar_item_url %} is-current{% endif %}{% if is_current_section %} is-current-section{% endif %}{% if is_fixed_home_root %} sidebar-link-root-topic{% endif %}" href="{{ sidebar_item_url | relative_url }}" title="{{ sidebar_full | escape }}" data-sidebar-search="{{ sidebar_title | downcase | escape }} {{ sidebar_full | downcase | escape }}"{% if page.url == sidebar_item_url %} aria-current="page"{% elsif is_current_section %} aria-current="location"{% endif %}>{{ sidebar_title | escape }}</a>
+      {% if has_children %}
+        {% assign next_level = tree_level | plus: 1 %}
+        <div class="sidebar-children" data-sidebar-children>
+          {% include sidebar.html items=item.children level=next_level %}
+          {% if tree_level >= 2 and header_topics_suppress_branch_json != true %}
+          <script type="application/json" data-sidebar-branch>{{ item.children | jsonify | replace: '<', '\u003c' }}</script>
+          {% endif %}
+        </div>
+      {% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+{% if tree_level == 1 %}
+</nav>
+{% endif %}
+{% if include.show_tools %}
+<div class="sidebar-tools" role="search" aria-label="{{ ui.search | default: 'Search' | escape }}">
+  <label class="sidebar-tools-label" for="sidebar-filter">{{ ui.search | default: 'Search' }}</label>
+  <div class="sidebar-search-tabs" role="tablist" aria-label="{{ ui.search | default: 'Search' | escape }}" data-sidebar-search-tabs>
+    <button id="sidebar-search-tab-all" class="sidebar-search-tab is-active" type="button" role="tab" aria-selected="true" aria-controls="sidebar-filter-results" data-sidebar-search-tab="all">{{ ui.search_all_pages | default: 'Search all pages' }}</button>
+    <button id="sidebar-search-tab-page" class="sidebar-search-tab" type="button" role="tab" aria-selected="false" tabindex="-1" aria-controls="sidebar-filter-results" data-sidebar-search-tab="page">{{ ui.search_this_page | default: 'Search this page' }}</button>
+  </div>
+  <div class="sidebar-filter-row">
+    <input id="sidebar-filter" class="sidebar-filter" type="search" placeholder="{{ ui.search_site_placeholder | default: 'Search title, summary, or page text...' | escape }}" data-sidebar-filter aria-controls="sidebar-filter-results">
+    <button class="sidebar-filter-clear sidebar-tree-btn" type="button" data-sidebar-filter-clear hidden>{{ ui.clear | default: 'Clear' }}</button>
+  </div>
+  <div id="sidebar-filter-results" class="sidebar-filter-results" role="tabpanel" aria-labelledby="sidebar-search-tab-all" data-sidebar-filter-results hidden></div>
+  <p class="sidebar-filter-status" data-sidebar-filter-status aria-live="polite"></p>
+</div>
+<div class="sidebar-tree-actions">
+  <button class="sidebar-tree-btn" type="button" data-sidebar-expand-all>{{ ui.expand_all | default: 'Expand all' }}</button>
+  <button class="sidebar-tree-btn" type="button" data-sidebar-collapse-all>{{ ui.collapse_all | default: 'Collapse all' }}</button>
+</div>
+{% endif %}
+{% endif %}

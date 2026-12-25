@@ -1,0 +1,154 @@
+{%- comment -%}
+Video presentation contract.
+
+A visitor must be able to see *which* videos a page carries without loading
+any third-party player, and no YouTube request may happen until they ask for
+it.  The default state is a real thumbnail with a play affordance; the embed
+replaces it only on activation.  Activation belongs to the consent loader
+(``assets/js/consent-embed.js``), so this section ships no script of its own
+and a poster never reaches a third party before the visitor has consented.
+Without JavaScript the poster stays a normal
+link to YouTube, so the feature degrades to an outbound reference rather than
+an empty box.
+
+Builder-valued prefix contract: this include is assembled by Jekyll per
+entry over site.data.video_media, so it cannot call the Python builder
+(stage3_video_media) per entry.  Any single-source builder value must enter
+the emitted template as a substituted per-provider value through the
+head.html brace-free $token pattern (e.g. https://www.youtube-nocookie.com/embed/,
+substituted at emit time), never spelled as a double-brace placeholder
+inside a Liquid region of this rendered include: the scaffold brace-literal
+census refuses that spelling inside a quoted literal, and a bare
+double-brace token would render empty.  The generator substitutes the
+per-provider prefix/query tokens below at emit time from
+stage3_video_media.consent_embed_values, so this asset spells no host.
+{%- endcomment -%}
+{%- if site.data.video_media -%}
+{%- assign vm_entries = site.data.video_media.pages[page.url] -%}
+{%- if vm_entries and vm_entries.size > 0 -%}
+{%- assign vm_youtube = vm_entries | where: "provider", "youtube" -%}
+{%- assign vm_vimeo = vm_entries | where: "provider", "vimeo" -%}
+{%- assign vm_all = vm_youtube | concat: vm_vimeo -%}
+{%- assign vm_renderable = false -%}
+{%- assign vm_verified = true -%}
+{%- for vm_probe in vm_all -%}
+{%- assign vp_id = vm_probe.id | strip -%}
+{%- assign vp_title = vm_probe.title | strip -%}
+{%- assign vp_prefix = '' -%}
+{%- if vm_probe.provider == 'youtube' -%}{%- assign vp_prefix = 'https://www.youtube-nocookie.com/embed/' -%}
+{%- elsif vm_probe.provider == 'vimeo' -%}{%- assign vp_prefix = 'https://player.vimeo.com/video/' -%}{%- endif -%}
+{%- if vp_id != '' and vp_title != '' and vp_prefix != '' -%}
+{%- assign vm_renderable = true -%}
+{%- assign vp_validated = vm_probe.last_validated | strip -%}
+{%- if vp_validated == '' -%}{%- assign vm_verified = false -%}{%- endif -%}
+{%- endif -%}
+{%- endfor -%}
+{%- if vm_renderable -%}
+{%- comment -%} The intro names the one provider a single-provider page carries and asserts the provenance sentence only when every rendered entry carries a validation record (`last_validated`); a page without that record simply omits the claim. {%- endcomment -%}
+{%- assign vm_provider_name = '' -%}
+{%- if vm_youtube.size > 0 and vm_vimeo.size == 0 -%}{%- assign vm_provider_name = 'YouTube' -%}
+{%- elsif vm_vimeo.size > 0 and vm_youtube.size == 0 -%}{%- assign vm_provider_name = 'Vimeo' -%}{%- endif -%}
+{%- assign vm_intro = 'The player loads only when you press play.' -%}
+{%- if vm_verified -%}
+{%- if vm_provider_name != '' -%}
+{%- assign vm_intro = 'Each clip was checked against ' | append: vm_provider_name | append: ' before publication. The player loads only when you press play.' -%}
+{%- else -%}
+{%- assign vm_intro = 'Each clip was checked before publication. The player loads only when you press play.' -%}
+{%- endif -%}
+{%- endif -%}
+<section class="video-media" aria-labelledby="video-media-heading">
+  <div class="video-media-head">
+    <h2 id="video-media-heading">{{ ui.video_media_heading | default: 'Watch: the video evidence' }}</h2>
+    <p class="video-media-intro">{{ ui.video_media_intro | default: vm_intro }}</p>
+  </div>
+  <ul class="video-media-grid">
+    {%- for vm in vm_all -%}{%- assign vm_id = vm.id | strip -%}{%- assign vm_title = vm.title | strip -%}{%- assign vm_author = vm.author | strip -%}{%- assign vm_transcript = vm.transcript | strip -%}{%- if vm_id != '' and vm_title != '' -%}
+    {%- comment -%} The facade URL is assembled from the single-source builder's per-provider prefix and consent query, substituted into this file when the generator emits it; Liquid cannot call Python, so this template spells no provider host and no consent flag of its own. {%- endcomment -%}
+    {%- assign vm_prefix = '' -%}{%- assign vm_query = '' -%}
+    {%- if vm.provider == 'youtube' -%}
+    {%- assign vm_watch = 'https://www.youtube.com/watch?v=' | append: vm.id -%}
+    {%- assign vm_prefix = 'https://www.youtube-nocookie.com/embed/' -%}
+    {%- assign vm_query = 'autoplay=1&mute=1&playsinline=1&rel=0&enablejsapi=1' -%}
+    {%- assign vm_poster = 'https://i.ytimg.com/vi/' | append: vm.id -%}
+    {%- assign vm_poster = vm_poster | append: '/hqdefault.jpg' -%}
+    {%- assign vm_display = 'YouTube' -%}
+    {%- elsif vm.provider == 'vimeo' -%}
+    {%- assign vm_watch = 'https://vimeo.com/' | append: vm.id -%}
+    {%- assign vm_prefix = 'https://player.vimeo.com/video/' -%}
+    {%- assign vm_query = 'autoplay=1&muted=1&playsinline=1&dnt=1' -%}
+    {%- assign vm_poster = '' -%}
+    {%- assign vm_display = 'Vimeo' -%}
+    {%- endif -%}
+    {%- assign vm_embed = vm_prefix | append: vm.id -%}
+    {%- if vm_query != '' -%}{%- assign vm_embed = vm_embed | append: '?' | append: vm_query -%}{%- endif -%}
+    {%- comment -%} Poster resolution per provider: the entry's own ``poster_url`` (the provider-published still, e.g. the Vimeo API's ``thumbnail_url`` field) first, then the curated ``thumbnail_url``, then YouTube's provider still; an entry with none of those renders the ``placeholder`` poster the data file declares, with the width/height it declares there. {%- endcomment -%}
+    {%- assign vm_curated = vm.poster_url | strip -%}
+    {%- if vm_curated == '' -%}
+    {%- assign vm_curated = vm.thumbnail_url | strip -%}
+    {%- endif -%}
+    {%- if vm_curated != '' -%}
+    {%- assign vm_poster = vm_curated -%}
+    {%- endif -%}
+    {%- assign vm_pw = vm.thumbnail_width -%}
+    {%- assign vm_ph = vm.thumbnail_height -%}
+    {%- if vm_poster == '' -%}
+    {%- assign vm_placeholder = site.data.video_media.placeholder -%}
+    {%- if vm_placeholder -%}
+    {%- assign vm_ph_poster = vm_placeholder.poster_url | strip -%}
+    {%- if vm_ph_poster != '' -%}
+    {%- assign vm_poster = vm_ph_poster -%}
+    {%- assign vm_pw = vm_placeholder.width -%}
+    {%- assign vm_ph = vm_placeholder.height -%}
+    {%- endif -%}
+    {%- endif -%}
+    {%- endif -%}
+    <li class="video-media-item">
+      <a class="video-media-poster"
+         href="{{ vm_watch | escape }}"
+         data-video-id="{{ vm.id | escape }}"
+         data-embed-src="{{ vm_embed | escape }}"
+         data-video-title="{{ vm.title | escape }}"
+         data-video-provider="{{ vm.provider | escape }}">
+        {%- if vm_poster != '' %}
+        <img class="video-media-thumb" src="{{ vm_poster | escape }}"
+             alt="Video thumbnail: {{ vm.title | escape }}"{% if vm_pw > 0 and vm_ph > 0 %} width="{{ vm_pw }}" height="{{ vm_ph }}"{% endif %} loading="lazy" decoding="async">
+        {%- endif %}
+        <span class="video-media-scrim" aria-hidden="true"></span>
+        <span class="video-media-play" aria-hidden="true"><span class="video-media-play-tri"></span></span>
+        <span class="video-media-badge">{{ vm.provider | capitalize }}</span>
+      </a>
+      <div class="video-media-caption">
+        <p class="video-media-title">{{ vm.title | escape }}</p>{% if vm_author != '' %}
+        <p class="video-media-author">{{ vm.author | escape }}</p>{% endif %}
+        <p class="video-media-actions">
+          <a class="video-media-watch" href="{{ vm_watch | escape }}" target="_blank" rel="noopener noreferrer">Open on {{ vm_display }}</a>
+        </p>
+      </div>{% if vm_transcript != '' and vm.transcript_lines.size > 0 %}
+      <div class="video-media-transcript">
+        <h3 class="video-media-transcript-heading">Transcript</h3>
+        {%- for vm_tline in vm.transcript_lines %}
+        <p>{{ vm_tline | escape }}</p>
+        {%- endfor %}
+      </div>{% endif %}
+    </li>
+    {%- endif -%}{%- endfor %}
+  </ul>
+  <script type="application/ld+json">
+  [
+  {%- assign vm_first = true -%}
+  {%- for vm in vm_all -%}{%- assign vj_id = vm.id | strip -%}{%- assign vj_title = vm.title | strip -%}{%- assign vj_author = vm.author | strip -%}{%- assign vj_transcript = vm.transcript | strip -%}{%- if vj_id != '' and vj_title != '' -%}
+  {%- if vm.provider == 'youtube' -%}
+  {%- assign vm_embed_ld = 'https://www.youtube-nocookie.com/embed/' | append: vm.id -%}
+  {%- elsif vm.provider == 'vimeo' -%}
+  {%- assign vm_embed_ld = 'https://player.vimeo.com/video/' | append: vm.id -%}
+  {%- endif -%}
+  {%- unless vm_first -%},{%- endunless -%}
+  {"@context":"https://schema.org","@type":"VideoObject","name":{{ vm.title | jsonify | replace: '</', '<\/' }},"embedUrl":{{ vm_embed_ld | jsonify | replace: '</', '<\/' }}{% if vj_author != '' %},"author":{"@type":"Organization","name":{{ vm.author | jsonify | replace: '</', '<\/' }}}{% endif %}{% if vm.upload_date %},"uploadDate":"{{ vm.upload_date }}"{% endif %}{% if vm.duration %},"duration":"{{ vm.duration }}"{% endif %}{% if vm.thumbnail_url %},"thumbnailUrl":{{ vm.thumbnail_url | jsonify | replace: '</', '<\/' }}{% endif %}{% if vj_transcript != '' %},"transcript":{{ vj_transcript | relative_url | jsonify | replace: '</', '<\/' }}{% endif %}}
+  {%- assign vm_first = false -%}
+  {%- endif -%}{%- endfor %}
+  ]
+  </script>
+</section>
+{%- endif -%}
+{%- endif -%}
+{%- endif -%}

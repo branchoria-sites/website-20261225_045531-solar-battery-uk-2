@@ -1,0 +1,364 @@
+{
+  "generated_at_utc": "2026-12-25T05:07:03.464913Z",
+  "mode": "warn_only",
+  "summary": {
+    "pages_with_stage2_metadata": 14,
+    "pages_with_zero_infographics": 1,
+    "pages_review_recommended": 1,
+    "warning_reason_counts": {
+      "missing_infographic_metadata": 1
+    }
+  },
+  "pages": [
+    {
+      "basename": "solar_panels_and_home_batteries_fo_ab6768_index",
+      "title": "Solar Panels And Home Batteries: All Topics",
+      "infographic_count": 0,
+      "templates": [],
+      "roles": [],
+      "titles": [],
+      "role_diversity_count": 0,
+      "max_title_similarity": 0.0,
+      "review_recommended": true,
+      "warning_reasons": [
+        "missing_infographic_metadata"
+      ]
+    },
+    {
+      "basename": "solar_panels_and_home_batteries_fo_ab6768",
+      "title": "Solar Panels and Home Batteries for a Typical UK Home in 2026",
+      "infographic_count": 3,
+      "templates": [
+        "fact_box_sidebar",
+        "grid_stats",
+        "timeline_chain"
+      ],
+      "roles": [
+        "summary",
+        "data",
+        "chronology"
+      ],
+      "titles": [
+        "Solar PV Common Misconceptions",
+        "2026 UK Solar Costs",
+        "Smart Solar Decision Path"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.143,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "solar_panels_and_home_batteries_fo_ab6768_battery_lifespan_safety_and_mainte_71930b",
+      "title": "Home battery lifespan, degradation, safety and maintenance in 2026",
+      "infographic_count": 3,
+      "templates": [
+        "versus",
+        "process_steps",
+        "timeline_history"
+      ],
+      "roles": [
+        "comparison",
+        "process",
+        "chronology"
+      ],
+      "titles": [
+        "LFP vs NMC Home Batteries",
+        "Home Battery Warranty Checklist",
+        "MCS Certified Installation Safety"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.125,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4",
+      "title": "Solar panel and home battery costs, payback and savings in the UK in 2026",
+      "infographic_count": 3,
+      "templates": [
+        "quadrant",
+        "structure_anatomy",
+        "process_chevrons"
+      ],
+      "roles": [
+        "comparison",
+        "taxonomy",
+        "process"
+      ],
+      "titles": [
+        "UK Solar and Battery Cost Comparison",
+        "Variables Impacting Solar Payback",
+        "Installer Quote Verification Checklist"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.125,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "solar_panels_and_home_batteries_fo_ab6768_ev_owners_and_time_of_use_tariffs_4838dd",
+      "title": "EV owners, time of use tariffs and home batteries: is solar worth it in 2026?",
+      "infographic_count": 3,
+      "templates": [
+        "timeline_chain",
+        "tug_of_war",
+        "structure_anatomy"
+      ],
+      "roles": [
+        "chronology",
+        "other",
+        "taxonomy"
+      ],
+      "titles": [
+        "Maximizing Solar EV Charging",
+        "Comparing EV Energy Tariffs",
+        "Ten Year Ownership Costs"
+      ],
+      "role_diversity_count": 2,
+      "max_title_similarity": 0.143,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "solar_panels_and_home_batteries_fo_ab6768_faq_e75bc0",
+      "title": "Solar panels and home batteries: common questions and myths",
+      "infographic_count": 3,
+      "templates": [
+        "list_vertical",
+        "anatomy_callouts",
+        "comparison_columns"
+      ],
+      "roles": [
+        "summary",
+        "taxonomy",
+        "comparison"
+      ],
+      "titles": [
+        "UK Solar Installation Costs",
+        "Solar System Components",
+        "Solar Performance Realities"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.2,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "solar_panels_and_home_batteries_fo_ab6768_flats_renters_and_leaseholders_99c8e7",
+      "title": "Solar panels and batteries for flats, renters and leaseholders in the UK",
+      "infographic_count": 3,
+      "templates": [
+        "timeline_vertical",
+        "myth_facts",
+        "list_vertical"
+      ],
+      "roles": [
+        "chronology",
+        "myth_busting",
+        "summary"
+      ],
+      "titles": [
+        "Steps for Plug in Solar Adoption",
+        "Plug in Kits vs Rooftop Arrays",
+        "Solar Routes for Flat Dwellers"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.143,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "solar_panels_and_home_batteries_fo_ab6768_glossary_407257",
+      "title": "Solar and home battery glossary: key terms, units and standards",
+      "infographic_count": 3,
+      "templates": [
+        "tug_of_war",
+        "cards_grid",
+        "timeline_history"
+      ],
+      "roles": [
+        "other",
+        "summary",
+        "chronology"
+      ],
+      "titles": [
+        "Common Solar Quote Term Confusions",
+        "UK Solar Installation Standards",
+        "Battery Performance and Health Metrics"
+      ],
+      "role_diversity_count": 2,
+      "max_title_similarity": 0.125,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "solar_panels_and_home_batteries_fo_ab6768_grants_vat_and_export_payments_480d3b",
+      "title": "Grants, VAT relief and export payments for solar and batteries in the UK in 2026",
+      "infographic_count": 3,
+      "templates": [
+        "pyramid_levels",
+        "diverging_bars",
+        "timeline_horizon"
+      ],
+      "roles": [
+        "taxonomy",
+        "data",
+        "chronology"
+      ],
+      "titles": [
+        "UK Solar and Battery Support Mechanisms",
+        "Smart Export Guarantee Tariff Options",
+        "MCS and Smart Meter Requirements"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.125,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "solar_panels_and_home_batteries_fo_ab6768_how_solar_and_batteries_work_43db30",
+      "title": "How solar panels and home batteries work in a UK home",
+      "infographic_count": 3,
+      "templates": [
+        "venn",
+        "quadrant",
+        "structure_taxonomy"
+      ],
+      "roles": [
+        "comparison",
+        "comparison",
+        "taxonomy"
+      ],
+      "titles": [
+        "Components of a UK Solar+Battery System",
+        "Solar Only vs. Solar Plus Battery Benefits",
+        "Variables Affecting UK Rooftop Solar Yield"
+      ],
+      "role_diversity_count": 2,
+      "max_title_similarity": 0.222,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "solar_panels_and_home_batteries_fo_ab6768_installers_mcs_and_scams_a9ca4f",
+      "title": "Choosing a solar installer: MCS certification, warranties and avoiding scams",
+      "infographic_count": 3,
+      "templates": [
+        "timeline_horizon",
+        "diverging_bars",
+        "versus"
+      ],
+      "roles": [
+        "chronology",
+        "data",
+        "comparison"
+      ],
+      "titles": [
+        "Verifying Solar Installer Credentials",
+        "Essential Solar Warranty Types",
+        "Red Flags in Solar Quotes"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.143,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "solar_panels_and_home_batteries_fo_ab6768_solar_vs_battery_vs_both_04688d",
+      "title": "Solar only vs solar plus battery vs battery only: which is right for your home?",
+      "infographic_count": 3,
+      "templates": [
+        "tug_of_war",
+        "cards_grid",
+        "timeline_snake"
+      ],
+      "roles": [
+        "other",
+        "summary",
+        "chronology"
+      ],
+      "titles": [
+        "Solar vs Battery Technology Trade offs",
+        "UK Solar Installation Suitability",
+        "Evaluating Solar Battery Payback"
+      ],
+      "role_diversity_count": 2,
+      "max_title_similarity": 0.25,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "solar_panels_and_home_batteries_fo_ab6768_sources_bce16d",
+      "title": "Sources, official data and how to verify claims",
+      "infographic_count": 3,
+      "templates": [
+        "process_steps",
+        "tree_map",
+        "versus"
+      ],
+      "roles": [
+        "process",
+        "taxonomy",
+        "comparison"
+      ],
+      "titles": [
+        "Verification Checklist for Solar Claims",
+        "Solar Claim Source Hierarchy",
+        "Installer Certification Standards"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.143,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "solar_panels_and_home_batteries_fo_ab6768_the_big_picture_how_solar_panels_a_342c25",
+      "title": "The big picture: how solar panels and home batteries for a typical UK home in 2026 fits together",
+      "infographic_count": 3,
+      "templates": [
+        "timeline_chain",
+        "comparison_columns",
+        "cards_grid"
+      ],
+      "roles": [
+        "chronology",
+        "comparison",
+        "summary"
+      ],
+      "titles": [
+        "UK Solar Decision Path",
+        "Solar vs Battery Logic",
+        "2026 UK Solar Market"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.333,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "solar_panels_and_home_batteries_fo_ab6768_which_household_are_you_54f29f",
+      "title": "Which solar and battery setup suits your household? Recommendations by home type and usage",
+      "infographic_count": 3,
+      "templates": [
+        "timeline_staircase",
+        "myth_facts",
+        "pyramid_levels"
+      ],
+      "roles": [
+        "chronology",
+        "myth_busting",
+        "taxonomy"
+      ],
+      "titles": [
+        "UK Solar Installation Economics 2026",
+        "Solar Only vs Battery Upgrade",
+        "Household Solar Suitability Guide"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.125,
+      "review_recommended": false,
+      "warning_reasons": []
+    }
+  ]
+}

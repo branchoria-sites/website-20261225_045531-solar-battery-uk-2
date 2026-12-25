@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "site_url": "",
+  "baseurl": "",
+  "plugin_present": false,
+  "public_page_count": 15,
+  "sitemap_excluded_page_count": 0,
+  "findings": [
+    "missing_site_url",
+    "MissingCanonicalUrl",
+    "robots_sitemap_directive_missing"
+  ],
+  "verdict": "SUPPRESSED_NO_URL",
+  "canonical_url_outcome": "MissingCanonicalUrl",
+  "missing_canonical_url": "MissingCanonicalUrl",
+  "reason": "MissingCanonicalUrl: site url is unset or unparsable, so sitemap/feed emission is suppressed (jekyll-sitemap and jekyll-feed are not loaded) rather than emitting relative <loc>/Atom identities; the public build ships without a sitemap.xml/feed.xml until a canonical url is configured",
+  "robots_sitemap_directives": [],
+  "expected_sitemap_url": null
+}

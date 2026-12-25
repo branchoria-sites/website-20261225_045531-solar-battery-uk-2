@@ -1,0 +1,31 @@
+---
+layout: default
+title: "Affiliate & AI Disclosure"
+permalink: /disclosure/
+description: "How this site uses AI assistance and affiliate links."
+last_modified_at: "2026-12-25 05:05:52"
+structured_data_article: false
+toc_items:
+  - level: 2
+    text: "AI assistance"
+    id: "ai-assistance"
+  - level: 2
+    text: "Affiliate links"
+    id: "affiliate-links"
+  - level: 2
+    text: "Editorial independence"
+    id: "editorial-independence"
+---
+Pages are researched and written with AI assistance and may contain errors. Outbound retailer links are not affiliate-tracked.
+
+## AI assistance {#ai-assistance}
+
+Research, drafting and page assembly are assisted by AI tools, followed by automated and editorial review. Content may contain mistakes; citations to primary and secondary sources are provided so that important claims can be verified independently.
+
+## Affiliate links {#affiliate-links}
+
+Outbound links on this site are ordinary links: no affiliate tracking is configured for this build, and purchases made after following them do not earn the site a commission.
+
+## Editorial independence {#editorial-independence}
+
+Commissions never determine what topics are covered or what conclusions are reached. Products are referenced only when they are relevant to the page topic, and pages are useful without any purchase.

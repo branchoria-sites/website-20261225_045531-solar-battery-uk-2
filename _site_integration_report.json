@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "status": "not-configured",
+  "resolution": "no-site-identity",
+  "profile_id": "",
+  "generated_pages": [],
+  "phoenix_visitor_focus_enabled": false,
+  "skipped_profiles": [],
+  "requested_but_unfulfilled": []
+}

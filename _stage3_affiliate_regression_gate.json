@@ -1,0 +1,204 @@
+{
+  "generated_at": "2026-12-25T05:07:05",
+  "passed": true,
+  "baseline": {
+    "article_pages": 15,
+    "amazon_specific_pages": 0,
+    "amazon_fallback_pages": 0,
+    "ebay_specific_pages": 0,
+    "ebay_fallback_pages": 0,
+    "pages": {
+      "solar_panels_and_home_batteries_fo_ab6768": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "solar_panels_and_home_batteries_fo_ab6768_battery_lifespan_safety_and_mainte_71930b": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "solar_panels_and_home_batteries_fo_ab6768_ev_owners_and_time_of_use_tariffs_4838dd": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "solar_panels_and_home_batteries_fo_ab6768_faq_e75bc0": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "solar_panels_and_home_batteries_fo_ab6768_flats_renters_and_leaseholders_99c8e7": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "solar_panels_and_home_batteries_fo_ab6768_glossary_407257": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "solar_panels_and_home_batteries_fo_ab6768_grants_vat_and_export_payments_480d3b": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "solar_panels_and_home_batteries_fo_ab6768_how_solar_and_batteries_work_43db30": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "solar_panels_and_home_batteries_fo_ab6768_index": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "solar_panels_and_home_batteries_fo_ab6768_installers_mcs_and_scams_a9ca4f": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "solar_panels_and_home_batteries_fo_ab6768_solar_vs_battery_vs_both_04688d": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "solar_panels_and_home_batteries_fo_ab6768_sources_bce16d": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "solar_panels_and_home_batteries_fo_ab6768_the_big_picture_how_solar_panels_a_342c25": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "solar_panels_and_home_batteries_fo_ab6768_which_household_are_you_54f29f": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      }
+    }
+  },
+  "current": {
+    "article_pages": 15,
+    "amazon_specific_pages": 0,
+    "amazon_fallback_pages": 0,
+    "ebay_specific_pages": 0,
+    "ebay_fallback_pages": 0,
+    "pages": {
+      "solar_panels_and_home_batteries_fo_ab6768": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "solar_panels_and_home_batteries_fo_ab6768_battery_lifespan_safety_and_mainte_71930b": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "solar_panels_and_home_batteries_fo_ab6768_ev_owners_and_time_of_use_tariffs_4838dd": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "solar_panels_and_home_batteries_fo_ab6768_faq_e75bc0": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "solar_panels_and_home_batteries_fo_ab6768_flats_renters_and_leaseholders_99c8e7": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "solar_panels_and_home_batteries_fo_ab6768_glossary_407257": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "solar_panels_and_home_batteries_fo_ab6768_grants_vat_and_export_payments_480d3b": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "solar_panels_and_home_batteries_fo_ab6768_how_solar_and_batteries_work_43db30": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "solar_panels_and_home_batteries_fo_ab6768_index": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "solar_panels_and_home_batteries_fo_ab6768_installers_mcs_and_scams_a9ca4f": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "solar_panels_and_home_batteries_fo_ab6768_solar_vs_battery_vs_both_04688d": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "solar_panels_and_home_batteries_fo_ab6768_sources_bce16d": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "solar_panels_and_home_batteries_fo_ab6768_the_big_picture_how_solar_panels_a_342c25": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "solar_panels_and_home_batteries_fo_ab6768_which_household_are_you_54f29f": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      }
+    }
+  },
+  "shared_pages_compared": 15,
+  "regressions": []
+}

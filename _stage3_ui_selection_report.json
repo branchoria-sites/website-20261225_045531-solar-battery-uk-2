@@ -1,0 +1,56 @@
+{
+  "selection_strategy": "legacy-resolvers",
+  "ui_priority": "home-first",
+  "site_shape": {
+    "report_count": 14,
+    "max_level": 2,
+    "deep_report_count": 0,
+    "level_1_count": 1,
+    "level_counts": {
+      "1": 1,
+      "2": 13
+    },
+    "max_children_any_node": 13,
+    "p90_children": 13,
+    "p90_topic_children": 13,
+    "avg_children": 13.0,
+    "primary_branch_count": 13,
+    "visible_nodes_depth_2": 14,
+    "visible_nodes_depth_3": 14,
+    "max_depth": 1,
+    "max_breadth": 13,
+    "breadth_by_depth": {
+      "0": 1,
+      "1": 13
+    },
+    "p90_card_title_length": 50,
+    "p90_page_title_length": 61,
+    "root_density_tier": "balanced",
+    "top_branch_density_counts": {
+      "sparse": 0,
+      "balanced": 0,
+      "dense": 1,
+      "very-dense": 0
+    },
+    "long_card_title_branch_count": 0,
+    "p90_title_length": 50,
+    "long_title_branch_count": 0,
+    "single_root_tree": true,
+    "topic_labels": [
+      "Solar Panels and Home Batteries for a Typical UK Home in 2026"
+    ]
+  },
+  "selected": {
+    "site_visual_identity": "heritage-amber",
+    "site_visual_identity_source": "remote_model",
+    "site_visual_identity_confidence": "high",
+    "visual_profile": "editorial",
+    "layout_archetype": "magazine",
+    "home_layout_mode": "vertical",
+    "auto_home_layout_mode": "catalog",
+    "hierarchy_viz_mode": "cluster-diagram",
+    "palette": "heritage-amber",
+    "motif": "horizon"
+  },
+  "candidates": []
+}

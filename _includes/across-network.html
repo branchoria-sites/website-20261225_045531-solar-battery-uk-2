@@ -1,0 +1,14 @@
+{% assign cross_site_groups = site.data.cross_site_relationships.groups | default: empty %}
+{% for group in cross_site_groups %}
+  {% assign an_renderable = false %}{% for an_probe in group.links limit: 5 %}{% assign ap_url = an_probe.url | strip %}{% assign ap_label = an_probe.label | strip %}{% if ap_url != '' and ap_label != '' %}{% assign an_renderable = true %}{% endif %}{% endfor %}{% if group.source_path == page.url and group.links.size >= 1 and an_renderable %}
+  <aside class="across-network" aria-labelledby="across-network-heading">
+    <p class="across-network-kicker">Across the network</p>
+    <h2 id="across-network-heading">Explore related perspectives</h2>
+    <ul class="across-network-links">
+      {% for link in group.links limit: 5 %}{% assign an_url = link.url | strip %}{% assign an_label = link.label | strip %}{% if an_url != '' and an_label != '' %}
+      <li><a href="{{ link.url | escape }}" data-relationship-type="{{ link.relationship_type | escape }}">{{ link.label | escape }}</a></li>
+      {% endif %}{% endfor %}
+    </ul>
+  </aside>
+  {% endif %}
+{% endfor %}

@@ -1,0 +1,551 @@
+/* Consumer-research and decision-assistance components.
+   Rendered by scripts/decision_components.py (body directives) and
+   _includes/decision-components.html (page-level decision summary).
+   Uses the main.css theme tokens so light/dark and site palettes follow. */
+
+.decision-component,
+.decision-summary {
+  margin: 1.75rem 0;
+  padding: 1.25rem 1.35rem;
+  border: 1px solid var(--card-border, var(--surface-border, var(--border)));
+  border-radius: var(--radius-16, 16px);
+  background: var(--card-bg, var(--surface));
+  box-shadow: var(--card-shadow, var(--shadow-soft, none));
+  color: var(--text);
+}
+
+.decision-component-title,
+.decision-summary-verdict {
+  margin: 0 0 0.5rem;
+  font-family: var(--font-heading-stack, inherit);
+  color: var(--heading);
+  line-height: 1.25;
+}
+
+.decision-component-title {
+  font-size: 1.3rem;
+}
+
+.decision-component-caption,
+.decision-component-intro,
+.decision-component-notes {
+  margin: 0 0 0.9rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.decision-component-notes {
+  margin: 0.9rem 0 0;
+  font-size: 0.88rem;
+}
+
+.decision-inline-label {
+  font-weight: 700;
+  color: var(--heading);
+}
+
+/* Tables: comparison, decision matrix, TCO */
+.decision-table-scroll {
+  overflow-x: auto;
+  max-width: 100%;
+  border: 1px solid var(--card-border, var(--border));
+  border-radius: var(--radius-12, 12px);
+  background: var(--surface);
+  -webkit-overflow-scrolling: touch;
+}
+
+.decision-table-scroll:focus-visible {
+  outline: 3px solid var(--brand);
+  outline-offset: 2px;
+}
+
+.decision-table {
+  width: 100%;
+  min-width: 34rem;
+  border-collapse: collapse;
+  font-size: 0.94rem;
+  line-height: 1.45;
+}
+
+.decision-table caption {
+  padding: 0.75rem 0.9rem;
+  text-align: left;
+  font-weight: 700;
+  color: var(--heading);
+  background: var(--surface-alt, var(--surface));
+  border-bottom: 1px solid var(--card-border, var(--border));
+}
+
+.decision-table th,
+.decision-table td {
+  padding: 0.7rem 0.85rem;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--card-border, var(--border));
+}
+
+.decision-table tbody tr:last-child th,
+.decision-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.decision-table thead th {
+  background: var(--surface-alt, var(--surface));
+  color: var(--heading);
+  font-family: var(--font-heading-stack, inherit);
+  font-size: 0.9rem;
+  border-bottom: 2px solid var(--card-border, var(--border));
+}
+
+.decision-criterion,
+.decision-criterion-head {
+  font-weight: 700;
+  color: var(--heading);
+  min-width: 9rem;
+}
+
+.decision-option-head.is-highlighted,
+.decision-cell.is-highlighted {
+  background: color-mix(in srgb, var(--brand) 8%, var(--surface));
+}
+
+.decision-option-subtitle {
+  display: block;
+  margin-top: 0.2rem;
+  font-weight: 400;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.decision-cell-value {
+  display: block;
+  font-weight: 600;
+  color: var(--heading);
+}
+
+.decision-cell-note {
+  display: block;
+  margin-top: 0.2rem;
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+
+.decision-weight {
+  display: block;
+  margin-top: 0.15rem;
+  font-weight: 400;
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+.decision-score-cell,
+.decision-total-cell {
+  font-variant-numeric: tabular-nums;
+}
+
+.decision-score-max {
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
+.decision-total-row th,
+.decision-total-row td {
+  background: var(--surface-alt, var(--surface));
+  font-weight: 700;
+}
+
+.decision-rank-row th,
+.decision-rank-row td {
+  border-top: 2px solid var(--card-border, var(--border));
+}
+
+.decision-total-cell.is-lowest {
+  background: color-mix(in srgb, var(--brand) 12%, var(--surface));
+}
+
+.decision-recommendation-note {
+  margin: 0.9rem 0 0;
+  padding: 0.7rem 0.85rem;
+  border-left: 4px solid var(--brand);
+  background: color-mix(in srgb, var(--brand) 7%, var(--surface));
+  border-radius: 0 var(--radius-10, 10px) var(--radius-10, 10px) 0;
+  font-size: 0.93rem;
+}
+
+/* Badges */
+.decision-badge {
+  display: inline-block;
+  margin-left: 0.35rem;
+  padding: 0.12rem 0.5rem;
+  border-radius: var(--radius-pill, 999px);
+  font-family: var(--font-body-stack, inherit);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  line-height: 1.5;
+  vertical-align: middle;
+  white-space: nowrap;
+  border: 1px solid transparent;
+}
+
+.decision-badge-recommended,
+.decision-badge-top,
+.decision-badge-lowest,
+.decision-badge-confidence {
+  background: color-mix(in srgb, var(--brand) 16%, var(--surface));
+  border-color: color-mix(in srgb, var(--brand) 45%, var(--surface));
+  color: var(--heading);
+}
+
+.decision-badge-rank {
+  background: var(--surface-alt, var(--surface));
+  border-color: var(--card-border, var(--border));
+  color: var(--muted);
+}
+
+.decision-badge-must {
+  background: color-mix(in srgb, var(--accent) 16%, var(--surface));
+  border-color: color-mix(in srgb, var(--accent) 45%, var(--surface));
+  color: var(--heading);
+}
+
+/* Ratings */
+.decision-rating {
+  display: inline-flex;
+  gap: 0.18rem;
+  margin-top: 0.3rem;
+}
+
+.decision-rating-dot {
+  width: 0.55rem;
+  height: 0.55rem;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  background: transparent;
+}
+
+.decision-rating-dot.is-filled {
+  background: var(--brand);
+  border-color: var(--brand);
+}
+
+/* Pros / cons and who-for lists */
+.decision-pros-cons-grid,
+.decision-who-for-grid,
+.decision-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.decision-pros,
+.decision-cons,
+.decision-who-for-yes,
+.decision-who-for-no,
+.decision-summary-block {
+  padding: 0.9rem 1rem;
+  border-radius: var(--radius-12, 12px);
+  border: 1px solid var(--card-border, var(--border));
+  background: var(--surface);
+}
+
+.decision-pros,
+.decision-who-for-yes,
+.decision-summary-best-for {
+  border-left: 4px solid var(--brand);
+  background: color-mix(in srgb, var(--brand) 6%, var(--surface));
+}
+
+.decision-cons,
+.decision-who-for-no,
+.decision-summary-avoid-if {
+  border-left: 4px solid #b45309;
+  background: color-mix(in srgb, #b45309 6%, var(--surface));
+}
+
+.decision-column-title {
+  margin: 0 0 0.6rem;
+  font-family: var(--font-heading-stack, inherit);
+  font-size: 1rem;
+  color: var(--heading);
+}
+
+.decision-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.55rem;
+}
+
+.decision-list-item {
+  display: grid;
+  grid-template-columns: 1.35rem minmax(0, 1fr);
+  column-gap: 0.5rem;
+  align-items: start;
+  line-height: 1.45;
+}
+
+.decision-list-text {
+  font-weight: 600;
+  color: var(--heading);
+}
+
+.decision-item-detail {
+  grid-column: 2;
+  margin: 0.15rem 0 0;
+  font-size: 0.86rem;
+  color: var(--muted);
+}
+
+.decision-marker {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.25rem;
+  height: 1.25rem;
+  border-radius: 50%;
+  font-size: 0.8rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.decision-marker-pro,
+.decision-marker-yes {
+  background: color-mix(in srgb, var(--brand) 18%, var(--surface));
+  color: var(--heading);
+  border: 1px solid color-mix(in srgb, var(--brand) 45%, var(--surface));
+}
+
+.decision-marker-con,
+.decision-marker-no {
+  background: color-mix(in srgb, #b45309 16%, var(--surface));
+  color: var(--heading);
+  border: 1px solid color-mix(in srgb, #b45309 45%, var(--surface));
+}
+
+/* Buying checklist */
+.decision-checklist-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.65rem;
+}
+
+.decision-checklist-item {
+  display: grid;
+  grid-template-columns: 1.4rem minmax(0, 1fr);
+  column-gap: 0.65rem;
+  align-items: start;
+  padding: 0.75rem 0.85rem;
+  border: 1px solid var(--card-border, var(--border));
+  border-radius: var(--radius-12, 12px);
+  background: var(--surface);
+}
+
+.decision-checkbox {
+  width: 1.15rem;
+  height: 1.15rem;
+  margin-top: 0.15rem;
+  border: 2px solid var(--border);
+  border-radius: 4px;
+  background: var(--surface);
+}
+
+.decision-checklist-criterion {
+  margin: 0;
+  font-weight: 700;
+  color: var(--heading);
+  line-height: 1.4;
+}
+
+.decision-checklist-why,
+.decision-checklist-how {
+  margin: 0.25rem 0 0;
+  font-size: 0.88rem;
+  color: var(--muted);
+  line-height: 1.45;
+}
+
+/* Recommendation cards */
+.decision-recommendation-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: 1rem;
+}
+
+.decision-recommendation-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  padding: 1rem 1.05rem;
+  border: 1px solid var(--card-border, var(--border));
+  border-radius: var(--radius-14, 14px);
+  background: var(--surface);
+}
+
+.decision-card-badge {
+  margin: 0;
+}
+
+.decision-card-badge .decision-badge {
+  margin-left: 0;
+}
+
+.decision-card-title {
+  margin: 0;
+  font-family: var(--font-heading-stack, inherit);
+  font-size: 1.05rem;
+  color: var(--heading);
+  line-height: 1.3;
+}
+
+.decision-card-summary {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+.decision-card-best-for,
+.decision-card-price {
+  margin: 0;
+  font-size: 0.86rem;
+  color: var(--muted);
+}
+
+.decision-card-reasons {
+  margin: 0;
+  padding-left: 1.1rem;
+  font-size: 0.88rem;
+  line-height: 1.45;
+}
+
+.decision-card-link {
+  margin-top: auto;
+  align-self: flex-start;
+  font-weight: 700;
+  color: var(--brand-dark, var(--brand));
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.decision-card-link:focus-visible {
+  outline: 3px solid var(--brand);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Page-level decision summary (Liquid include) */
+.decision-summary {
+  border-left: 5px solid var(--brand);
+}
+
+.decision-summary-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.35rem;
+}
+
+.decision-summary-kicker {
+  margin: 0;
+  font-family: var(--font-heading-stack, inherit);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.decision-summary-head .decision-badge {
+  margin-left: 0;
+}
+
+.decision-summary-verdict {
+  font-size: 1.2rem;
+}
+
+.decision-summary-recommendation {
+  margin: 0 0 0.85rem;
+  font-size: 0.96rem;
+  line-height: 1.55;
+}
+
+.decision-summary-block h3 {
+  margin: 0 0 0.3rem;
+  font-family: var(--font-heading-stack, inherit);
+  font-size: 0.9rem;
+  color: var(--heading);
+}
+
+.decision-summary-block p {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.decision-summary-points {
+  margin: 0.85rem 0 0;
+  padding-left: 1.15rem;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+/* Responsive */
+@media (max-width: 980px) {
+  /* main.css turns article tables into their own scroll containers on mobile;
+     keep the inner decision table non-scrolling so only the focusable
+     .decision-table-scroll wrapper scrolls (axe scrollable-region-focusable). */
+  body.page-article .article-body .decision-table-scroll table.decision-table {
+    display: table;
+    width: 100%;
+    max-width: none;
+    overflow-x: visible;
+  }
+}
+
+@media (max-width: 720px) {
+  .decision-component,
+  .decision-summary {
+    padding: 1rem;
+    border-radius: var(--radius-12, 12px);
+  }
+
+  .decision-pros-cons-grid,
+  .decision-who-for-grid,
+  .decision-summary-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .decision-table {
+    min-width: 28rem;
+    font-size: 0.88rem;
+  }
+
+  .decision-table th,
+  .decision-table td {
+    padding: 0.55rem 0.65rem;
+  }
+}
+
+@media print {
+  .decision-component,
+  .decision-summary,
+  .decision-recommendation-card,
+  .decision-checklist-item {
+    break-inside: avoid;
+    box-shadow: none;
+  }
+
+  .decision-table-scroll {
+    overflow: visible;
+    border: 0;
+  }
+
+  .decision-table {
+    min-width: 0;
+  }
+}

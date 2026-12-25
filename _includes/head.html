@@ -1,0 +1,207 @@
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  {% if page.robots %}
+  <meta name="robots" content="{{ page.robots | escape }}">
+  {% endif %}
+
+  {% assign wb_seo_title = page.seo_title | default: '' | strip %}
+  {% if page.home %}
+  {% assign wb_home_brand = site.brand_name | default: '' %}
+  {% if wb_seo_title != '' %}
+  <title>{{ wb_seo_title | escape }}</title>
+  {% else %}
+  {% if wb_home_brand == '' or wb_home_brand == site.title %}
+  <title>{{ site.title | escape }}</title>
+  {% else %}
+  <title>{{ site.brand_name | escape }} | {{ site.title | escape }}</title>
+  {% endif %}
+  {% endif %}
+  {% seo title=false %}
+  {% else %}
+  {% assign wb_page_title = page.title | default: '' | strip %}
+  {% assign wb_site_title = site.title | default: '' | strip %}
+  {% assign wb_plen = wb_page_title | size %}
+  {% assign wb_slen = wb_site_title | size %}
+  {% assign wb_redundant = false %}
+  {% if wb_plen > wb_slen %}
+    {% assign wb_cut = wb_plen | minus: wb_slen %}
+    {% assign wb_tail = wb_page_title | slice: wb_cut, wb_slen %}
+    {% if wb_tail == wb_site_title %}{% assign wb_redundant = true %}{% endif %}
+  {% endif %}
+  {% if wb_seo_title != '' %}
+  {% seo title=false %}
+  <title>{{ wb_seo_title | escape }}</title>
+  {% else %}
+  {% if wb_redundant %}
+  {% seo title=false %}
+  <title>{{ wb_page_title | escape }}</title>
+  {% else %}
+  {% seo %}
+  {% endif %}
+  {% endif %}
+  {% endif %}
+  {% assign social_image = page.header.og_image | default: page.image %}
+  {% assign social_image_alt_text = page.social_image_alt | default: page.title %}
+  {% unless social_image %}
+  {% comment %} Site default, resolved into the same single emission path as a
+      page image (no unreachable elsif): og_image_default (sidecar) applies
+      only when the page carries neither header.og_image nor image. Liquid
+      truthiness is not Python truthiness: an empty og_image_default is
+      truthy, so the unless == '' guard below suppresses the empty case. {% endcomment %}
+  {% assign social_image = site.og_image_default %}
+  {% assign social_image_alt_text = site.og_image_alt | default: site.title %}
+  {% endunless %}
+  {% if social_image %}
+  {% unless social_image == '' %}
+  {% comment %} pm-site-media-og-image-never-svg-v1: an .svg has no intrinsic
+      raster size a crawler can honour, so the 1200x630 pair is omitted rather
+      than asserted. Policy is omission, not rasterising: the rasteriser
+      (_build_social_preview_image) returns None for SVG by design. {% endcomment %}
+  {% comment %} Explicit de-duplication against jekyll-seo-tag (rendered above):
+      it emits og:image/twitter:image from the synced top-level page.image.
+      When page.image already equals the resolved image, seo-tag has emitted
+      the URL and this branch must not duplicate it; the width/height/alt
+      siblings below are seo-tag's gap and are always emitted. When they
+      differ or page.image is absent (header-only image, defaults-mirror
+      mismatch, site-default arm), emit the page's own resolved URL here. {% endcomment %}
+  {% unless page.image == social_image %}
+  <meta property="og:image" content="{{ social_image | relative_url }}">
+  <meta name="twitter:image" content="{{ social_image | relative_url }}">
+  {% endunless %}
+  {% assign social_image_ext = social_image | split: '.' | last | downcase %}
+  {% unless social_image_ext == 'svg' %}
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  {% endunless %}
+  <meta property="og:image:alt" content="{{ social_image_alt_text | escape }}">
+  <meta name="twitter:image:alt" content="{{ social_image_alt_text | escape }}">
+  {% endunless %}
+  {% endif %}
+  {%- if site.data.video_media.pages[page.url] -%}
+  {%- for vm in site.data.video_media.pages[page.url] -%}
+  {%- if vm.provider == 'youtube' -%}
+  <meta property="og:video" content="https://www.youtube-nocookie.com/embed/{{ vm.id | escape }}">
+  {%- elsif vm.provider == 'vimeo' -%}
+  <meta property="og:video" content="https://player.vimeo.com/video/{{ vm.id | escape }}">
+  {%- endif -%}
+  {%- endfor -%}
+  {%- endif %}
+  <script>
+    (function () {
+      var root = document.documentElement;
+      if (!root) {
+        return;
+      }
+
+      var mode = String(root.getAttribute("data-appearance-color-default") || "automatic").trim().toLowerCase();
+      if (mode !== "automatic" && mode !== "light" && mode !== "dark") {
+        mode = "automatic";
+      }
+
+      try {
+        var storedMode = window.localStorage.getItem("phoenix-color-mode");
+        if (!storedMode) {
+          var legacyTheme = window.localStorage.getItem("phoenix-theme");
+          if (legacyTheme === "light" || legacyTheme === "dark") {
+            storedMode = legacyTheme;
+          }
+        }
+        if (storedMode) {
+          var normalizedStoredMode = String(storedMode).trim().toLowerCase();
+          if (normalizedStoredMode === "automatic" || normalizedStoredMode === "light" || normalizedStoredMode === "dark") {
+            mode = normalizedStoredMode;
+          }
+        }
+      } catch (err) {
+        // Ignore storage read failures.
+      }
+
+      var prefersDark = false;
+      try {
+        prefersDark = Boolean(window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
+      } catch (err) {
+        // Ignore matchMedia failures.
+      }
+
+      var resolvedTheme = mode === "automatic" ? (prefersDark ? "dark" : "light") : mode;
+      root.setAttribute("data-color-mode", mode);
+      root.setAttribute("data-theme", resolvedTheme === "dark" ? "dark" : "light");
+    })();
+  </script>
+
+  <link rel="icon" type="image/svg+xml" href="{{ '/favicon.svg' | relative_url }}">
+  {% if site.url %}
+  <link rel="alternate" type="application/atom+xml" title="{{ site.title | xml_escape }}" href="{{ site.url }}{{ site.baseurl }}/feed.xml">
+  {% endif %}
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700&family=Lora:wght@400;600&display=optional" rel="stylesheet">
+  <script src="{{ '/assets/js/theme-toggle.js' | relative_url }}?v=96a78d3fa668" defer></script>
+  <script src="{{ '/assets/js/page-enhancements.js' | relative_url }}?v=f598b205e032" defer></script>
+  {% if page.home %}
+  <script src="{{ '/assets/js/page-home.js' | relative_url }}?v=e18e6c415703" defer></script>
+  {% endif %}
+  {% if page.home or page.hierarchy_graph %}
+  <script src="{{ '/assets/js/page-hierarchy.js' | relative_url }}?v=faee503a9967" defer></script>
+  {% endif %}
+  {% unless page.home or page.search_page or page.tool_page %}
+  <script src="{{ '/assets/js/page-article.js' | relative_url }}?v=4f71dbb7b24a" defer></script>
+  {% endunless %}
+  {% if page.interactive_map %}
+  <script src="{{ '/assets/js/page-map.js' | relative_url }}?v=7b9908410976" defer></script>
+  {% endif %}
+  <script src="{{ '/assets/js/page-interactive.js' | relative_url }}?v=d3a9872b111b" defer></script>
+  <script src="{{ '/assets/js/page-calculators.js' | relative_url }}?v=55e0aa4a5fbd" defer></script>
+  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}?v=d533768b3d53">
+  {% if page.page_role %}
+  <link rel="stylesheet" href="{{ '/assets/css/archetypes.css' | relative_url }}?v={{ site.ui_bundle_version | default: '1' | uri_escape }}">
+  {% endif %}
+  <link rel="stylesheet" href="{{ '/assets/css/decision-components.css' | relative_url }}?v={{ site.ui_bundle_version | default: '1' | uri_escape }}">
+  {% if site.data.site_integrations %}
+  <link rel="stylesheet" href="{{ '/assets/css/site-integrations.css' | relative_url }}?v=6b6c33cfdf0a">
+  {% endif %}
+
+  <script src="{{ '/assets/js/consent-gate.js' | relative_url }}" defer></script>
+  <script src="{{ '/assets/js/consent-embed.js' | relative_url }}" defer></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() {dataLayer.push(arguments);}
+    gtag("consent", "default", {
+      "ad_storage": "denied",
+      "ad_user_data": "denied",
+      "ad_personalization": "denied",
+      "analytics_storage": "denied",
+      "wait_for_update": 500,
+      "region": ["AT", "BE", "BG", "HR", "CY", "CZ", "DK", "EE", "FI", "FR", "DE", "GR", "HU", "IE", "IT", "LV", "LT", "LU", "MT", "NL", "PL", "PT", "RO", "SK", "SI", "ES", "SE", "IS", "LI", "NO", "GB", "CH"]
+    
+    });
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-67VRCP5C49"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() {dataLayer.push(arguments);}
+    gtag("js", new Date());
+    gtag("config", "G-67VRCP5C49", {"linker": {"domains": ["ifos.isaackoi.com", "kecksburg.isaackoi.com", "lego-antifragility.branchoria.com", "rendlesham.isaackoi.com", "sky-detectors.isaackoi.com", "spielberg.isaackoi.com", "uap-disclosure.isaackoi.com", "ufo-archives.isaackoi.com", "ufo-australia.isaackoi.com", "ufo-canada.isaackoi.com", "ufo-crashes.isaackoi.com", "ufo-france.isaackoi.com", "ufo-germany.isaackoi.com", "ufo-global.branchoria.com", "ufo-hackers.isaackoi.com", "ufo-italy.isaackoi.com", "ufo-noises.isaackoi.com", "ufo-prophecy.isaackoi.com"]}});
+  </script>
+  <script>
+    (function () {
+      document.addEventListener("click", function (event) {
+        var target = event.target;
+        var link = target && target.closest ? target.closest("a[href]") : null;
+        if (!link) return;
+        var href = link.getAttribute("href") || "";
+        if (!/^https?:/i.test(href)) return;
+        if (window.location && link.hostname === window.location.hostname) return;
+        gtag("event", "outbound_click", {
+          link_url: href,
+          link_domain: link.hostname,
+          link_classes: link.className || ""
+        });
+      });
+    })();
+  </script>
+
+</head>
