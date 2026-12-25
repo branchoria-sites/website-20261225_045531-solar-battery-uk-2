@@ -14,7 +14,7 @@
   },
   "release_id": "release-6f68c661c47ad025e15f",
   "previous_release_id": "release-6f68c661c47ad025e15f",
-  "generated_at": "2026-12-25T07:28:31Z",
+  "generated_at": "2026-12-25T07:51:26Z",
   "entity_entrypoints": [],
   "pages": [
     {
@@ -286,7 +286,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:093c335e6f1e8156be2556150b108e27616190715be540720d0bb445dcbaf255",
       "reconciliation_fingerprint": "sha256:d3cb3f8212f41a6402e9017bf96f1247e063268fd5a4f1f7bc3a6c79a33d064e",
-      "updated_at": "2026-12-25T07:27:19Z",
+      "updated_at": "2026-12-25T07:50:13Z",
       "aliases": [
         "https://branchoria-sites.github.io/website-20261225_045531-solar-battery-uk-2/solar-panels-and-home-batteries/contents/"
       ]
