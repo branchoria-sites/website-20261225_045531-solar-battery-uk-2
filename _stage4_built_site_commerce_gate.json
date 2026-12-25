@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T05:12:00",
+  "generated_at": "2026-12-25T06:54:50",
   "gate": "stage4_built_site_commerce",
   "mode": "fail",
   "passed": true,
@@ -8,7 +8,7 @@
   "site_roots": [
     "D:\\Pholi2\\worktrees\\pm-solar-2026\\output\\_WORKFLOW_2026-12-25_004605\\_stage4_publish_repo_20261225_051146\\_site_local_smoke"
   ],
-  "html_pages": 22,
+  "html_pages": 23,
   "rendered_totals": {
     "amazon_book_cards": 0,
     "ebay_listing_cards": 0,
@@ -22,5 +22,8 @@
     "total_rendered_commerce_units": 0
   },
   "census_status": "commerce_disabled",
-  "defect": ""
+  "defect": "",
+  "commerce_intent": false,
+  "commerce_intent_reason": "brief_excludes_commerce: Affiliate sales pitches or single-brand marketing",
+  "waived_commerce_findings": []
 }

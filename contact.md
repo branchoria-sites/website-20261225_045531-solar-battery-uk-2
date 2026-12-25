@@ -3,7 +3,7 @@ layout: default
 title: "Contact"
 permalink: /contact/
 description: "How to contact the publishers of UK Solar & Battery Guide 2026."
-last_modified_at: "2026-12-25 06:48:18"
+last_modified_at: "2026-12-25 07:07:07"
 structured_data_article: false
 ---
 UK Solar & Battery Guide 2026 is an independent editorial project. The most reliable way to reach the people behind it is through the contact route below.

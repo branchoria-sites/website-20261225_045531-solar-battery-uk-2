@@ -1,6 +1,6 @@
 {
   "version": 10,
-  "generated_at_utc": "2026-12-25T06:47:10.991940Z",
+  "generated_at_utc": "2026-12-25T07:05:48.497978Z",
   "incremental_enabled": true,
   "files": {
     "solar_panels_and_home_batteries_fo_ab6768": {
@@ -4395,14 +4395,8 @@
   "resume_drift": {
     "schema_version": 2,
     "grants_authority": false,
-    "status": "drift",
-    "drift_fields": [
-      {
-        "field": "generator_commit",
-        "previous_digest": "561847aabf3da446d78c2c33254aa686ea730fe39a3ba9c51407e61b82418424",
-        "current_digest": "1b9adbda3a0ffcbea66f8a30771dbd7558b8c42fd1a2762d1c4dcf4c43d8d2ef"
-      }
-    ],
+    "status": "fresh",
+    "drift_fields": [],
     "current_context_digests": {
       "schema_version": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
       "generator_commit": "1b9adbda3a0ffcbea66f8a30771dbd7558b8c42fd1a2762d1c4dcf4c43d8d2ef",
@@ -4417,7 +4411,7 @@
     "rebuilt_pages": 14,
     "error_pages": 0,
     "removed_stale_pages": 0,
-    "removed_superseded_png_assets": 57,
+    "removed_superseded_png_assets": 56,
     "partial": false,
     "total_tracked_pages": 14,
     "other_pages": 0,

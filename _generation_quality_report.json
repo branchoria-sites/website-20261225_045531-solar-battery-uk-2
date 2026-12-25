@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-25T06:49:39.659214Z",
+  "generated_at_utc": "2026-12-25T07:08:18.091048Z",
   "report_schema_version": 1,
   "commerce_render_census": {
     "schema_version": 1,
@@ -4092,7 +4092,7 @@
   },
   "brand_coherence": {
     "schema_version": 2,
-    "generated_at": "2026-12-25T06:49:39",
+    "generated_at": "2026-12-25T07:08:18",
     "brand_name": "UK Solar & Battery Guide 2026",
     "brand_tokens_searched": [
       "uk",
