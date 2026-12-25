@@ -13,8 +13,8 @@
     "primary_subject_ids": []
   },
   "release_id": "release-49200b777a523490adb0",
-  "previous_release_id": "release-6f68c661c47ad025e15f",
-  "generated_at": "2026-12-25T14:52:20Z",
+  "previous_release_id": "release-49200b777a523490adb0",
+  "generated_at": "2026-12-25T19:45:31Z",
   "entity_entrypoints": [],
   "pages": [
     {
@@ -69,6 +69,7 @@
       "reconciliation_fingerprint": "sha256:ef428e1e009c154fa0ee6b84ac67896cc22cd99f2137b5482aa4ba91c8a4a853",
       "updated_at": "2026-12-25T04:23:50Z",
       "aliases": [
+        "https://branchoria-sites.github.io/website-20261225_045531-solar-battery-uk-2/home-battery-lifespan-degradation/",
         "https://branchoria-sites.github.io/website-20261225_045531-solar-battery-uk-2/home-battery-lifespan-degradation-safety/"
       ]
     },
@@ -97,6 +98,7 @@
       "reconciliation_fingerprint": "sha256:7633e8e77637289c055d5fc5ee0a9ab6036a5f0d9f7fc531a68848d175d6c2b7",
       "updated_at": "2026-12-25T04:23:06Z",
       "aliases": [
+        "https://branchoria-sites.github.io/website-20261225_045531-solar-battery-uk-2/solar-and-battery-costs-payback/",
         "https://branchoria-sites.github.io/website-20261225_045531-solar-battery-uk-2/solar-panel-and-home-battery-costs/"
       ]
     },
@@ -180,6 +182,7 @@
       "reconciliation_fingerprint": "sha256:ddd0e28c3c5e5317631f47eb26f216ebe23edffcfc46274357d344fc72e7ee04",
       "updated_at": "2026-12-25T04:23:34Z",
       "aliases": [
+        "https://branchoria-sites.github.io/website-20261225_045531-solar-battery-uk-2/solar-and-batteries-for-flats-renters/",
         "https://branchoria-sites.github.io/website-20261225_045531-solar-battery-uk-2/solar-panels-and-batteries-for-flats/"
       ]
     },
@@ -286,8 +289,9 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:61b21ab67df41969ab96b27a008921436c5db66a35b42e97bd70776445389670",
       "reconciliation_fingerprint": "sha256:d3cb3f8212f41a6402e9017bf96f1247e063268fd5a4f1f7bc3a6c79a33d064e",
-      "updated_at": "2026-12-25T14:50:36Z",
+      "updated_at": "2026-12-25T19:42:17Z",
       "aliases": [
+        "https://branchoria-sites.github.io/website-20261225_045531-solar-battery-uk-2/solar-panels-and-home-batteries-for-a-typical-uk-h/contents/",
         "https://branchoria-sites.github.io/website-20261225_045531-solar-battery-uk-2/solar-panels-and-home-batteries/contents/"
       ]
     },
@@ -400,6 +404,7 @@
       "reconciliation_fingerprint": "sha256:e4f7f9dd0381d3417d49fd091161098716a5a26e5e0965ce9abca22cc64a324b",
       "updated_at": "2026-12-25T04:23:53Z",
       "aliases": [
+        "https://branchoria-sites.github.io/website-20261225_045531-solar-battery-uk-2/the-big-picture-how-solar-and-batteries/",
         "https://branchoria-sites.github.io/website-20261225_045531-solar-battery-uk-2/the-big-picture-how-solar-panels/"
       ]
     },

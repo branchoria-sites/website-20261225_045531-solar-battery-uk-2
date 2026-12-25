@@ -1,10 +1,10 @@
 {
   "version": 10,
-  "generated_at_utc": "2026-12-25T14:50:39.454686Z",
+  "generated_at_utc": "2026-12-25T19:42:20.335476Z",
   "incremental_enabled": true,
   "files": {
     "solar_panels_and_home_batteries_fo_ab6768": {
-      "fingerprint": "6b94c08ba1952c34c2633a27479316e656ea593361289ddcea2c31bb31ee7226",
+      "fingerprint": "28c55456880c690e7fac4e466ac6d5176f11a2216be036a94e8a6cf0ce093889",
       "fingerprint_debug": {
         "version": 10,
         "base_name": "solar_panels_and_home_batteries_fo_ab6768",
@@ -20,7 +20,7 @@
         "settings_hash": "721f9422f2da5e14d3b500236ac8c149f82a1923faec4482aabbc5588040dc3f",
         "dependency_count": 120,
         "dependencies": {
-          "solar_panels_and_home_batteries_fo_ab6768.md": "ac9066e5e9c530e00e7c247c1d8c1b534339bf7aeb24d93f6a6cb7bbadd2f461",
+          "solar_panels_and_home_batteries_fo_ab6768.md": "97652fc4e103b5863ac4de46dad5218e97d2bc2508c2710766a6e53adabfab79",
           "solar_panels_and_home_batteries_fo_ab6768.manifest.json": "f387234899f289c9e53922cfff440b945bacd56a41f8ffdbf6fc8f8db2c23260",
           "solar_panels_and_home_batteries_fo_ab6768_sources_panel.json": "100626600307bbf737556216e66ef6869f3d3d1154c404bd92c33f10788f05ac",
           "solar_panels_and_home_batteries_fo_ab6768_metadata.json": "24396cefb463d05bc40cd6cc1ea45a9b41a1a6242ced64d312d623599d06a950",
@@ -143,16 +143,16 @@
         }
       },
       "output_page": "pages/solar_panels_and_home_batteries_fo_ab6768.md",
-      "artifact_sha256": "090f28e8cd5348e14899bf40872623bd17a28ed29f95d0311ade5c348e6ba0f3",
+      "artifact_sha256": "b14786dbb589cd3976698ac1b6bc5980a21cdcfeb06357aabc63858b9301d09f",
       "quality_record": {
         "basename": "solar_panels_and_home_batteries_fo_ab6768",
         "title": "Solar Panels and Home Batteries for UK Homes in 2026",
         "permalink": "/solar-panels-and-home-batteries/",
-        "word_count": 4503,
+        "word_count": 4440,
         "word_count_source": "joined_page_body_lines_visible_text",
-        "word_count_input_sha256": "b7709e12de4651c1ac3a392da4430f4f3ca6decddf150e6de8283325b2786514",
-        "char_count": 57632,
-        "readability_grade": 19.18730555608835,
+        "word_count_input_sha256": "4600288c1248ac009ab9ce6a3267a34b4e3c2970f66f64d47dcc0afc577d93b8",
+        "char_count": 57268,
+        "readability_grade": 19.072873332278288,
         "line_count": 111,
         "heading_count": 12,
         "h2_count": 12,
@@ -171,11 +171,11 @@
         "untracked_book_cards_suppressed": 0,
         "ebay_listing_card_count": 0,
         "affiliate_search_block_count": 0,
-        "conclusion_sentence_count": 82,
+        "conclusion_sentence_count": 83,
         "conclusion_repeats_introduction": false,
         "conclusion_repeats_earlier_prose": false,
-        "conclusion_intro_jaccard": 0.101,
-        "conclusion_lexical_yield": 227,
+        "conclusion_intro_jaccard": 0.106,
+        "conclusion_lexical_yield": 226,
         "conclusion_synthesis_marked": false,
         "conclusion_uncertainty_marked": false,
         "conclusion_certainty_marked": false,
@@ -189,11 +189,11 @@
         "source_conflict_sentences_below_floor": 6,
         "source_conflict_conflict_signals_below_floor": 0,
         "source_labels_outside_conflict_sentences": 3,
-        "markup_spans_removed": 515,
-        "markup_chars_removed": 24357,
+        "markup_spans_removed": 517,
+        "markup_chars_removed": 24373,
         "source_conflict_uncertainty_marked_count": 0,
         "source_conflict_uncertainty_hedges_outside_count": 0,
-        "surface_chars_removed": 35201,
+        "surface_chars_removed": 34746,
         "reference_block_sentences_removed": 52,
         "reference_block_source_labels_removed": 0,
         "doi_destinations_checked": 0,
@@ -207,13 +207,13 @@
         "commercial_landing_marker": false,
         "commercial_unit_count": 0,
         "commercial_unit_density_per_1k": 0.0,
-        "commercial_word_count": 4503,
+        "commercial_word_count": 4440,
         "measurement": "measured_clear",
         "measurement_reason": "",
         "density_word_count_basis": {
           "field": "commercial_word_count",
           "source": "count_visible_words",
-          "raw_word_count": 4503
+          "raw_word_count": 4440
         },
         "density_unit_count_basis": {
           "field": "commercial_unit_count",
@@ -223,8 +223,8 @@
         "selected_youtube_video_count": 3,
         "selected_youtube_video_ids": [
           "EYeHB3CC9L8",
-          "7_1zQWJO_so",
-          "e3QvXI9s-Rg"
+          "e3QvXI9s-Rg",
+          "8dAACZJvvTM"
         ],
         "selected_youtube_videos": [
           {
@@ -257,35 +257,6 @@
             "region_restricted_us_uk": false
           },
           {
-            "vid_id": "7_1zQWJO_so",
-            "title": "Which Battery is best for solar system and ups in Pakistan | Best backup battery for home",
-            "source_kind": "panel_main",
-            "origin": "public_youtube_search_fallback",
-            "selection_score": 5.4,
-            "selection_adjusted_score": 5.4,
-            "selection_score_breakdown": {
-              "source": 1.8,
-              "relevance": 3.6,
-              "relevance_floor": 0.0,
-              "popularity": 0.0,
-              "channel": 0.0,
-              "age": 0.0,
-              "duration": 0.0,
-              "language": 0.0,
-              "editorial_quality": 0.0,
-              "traction_floor": 0.0
-            },
-            "relevance_floor_flags": [],
-            "editorial_quality_flags": [],
-            "exact_focus_title_overlap": 4,
-            "exact_focus_token_count": 8,
-            "focus_overlap": 4,
-            "article_overlap": 19,
-            "fallback_reason": "",
-            "fallback_display_mode": "",
-            "region_restricted_us_uk": false
-          },
-          {
             "vid_id": "e3QvXI9s-Rg",
             "title": "Home Battery Storage - What They Don't Want You to Know",
             "source_kind": "panel_main",
@@ -312,6 +283,37 @@
             "exact_focus_token_count": 8,
             "focus_overlap": 1,
             "article_overlap": 15,
+            "fallback_reason": "",
+            "fallback_display_mode": "",
+            "region_restricted_us_uk": false
+          },
+          {
+            "vid_id": "8dAACZJvvTM",
+            "title": "How much money could these plug-in solar panels save you?",
+            "source_kind": "panel_main",
+            "origin": "public_youtube_search_fallback",
+            "selection_score": 1.95,
+            "selection_adjusted_score": 1.95,
+            "selection_score_breakdown": {
+              "source": 1.8,
+              "relevance": 3.6,
+              "relevance_floor": -3.45,
+              "popularity": 0.0,
+              "channel": 0.0,
+              "age": 0.0,
+              "duration": 0.0,
+              "language": 0.0,
+              "editorial_quality": 0.0,
+              "traction_floor": 0.0
+            },
+            "relevance_floor_flags": [
+              "partial_focus_title_match"
+            ],
+            "editorial_quality_flags": [],
+            "exact_focus_title_overlap": 2,
+            "exact_focus_token_count": 8,
+            "focus_overlap": 2,
+            "article_overlap": 11,
             "fallback_reason": "",
             "fallback_display_mode": "",
             "region_restricted_us_uk": false
@@ -404,13 +406,13 @@
         },
         "citation_balance_grants_authority": false,
         "content_distinctiveness": {
-          "tokens": 4876,
-          "type_token_ratio": 0.177,
-          "prose_sentences": 130,
-          "distinct_prose_sentences": 130,
+          "tokens": 4845,
+          "type_token_ratio": 0.1775,
+          "prose_sentences": 133,
+          "distinct_prose_sentences": 133,
           "worst_repeated_sentence": "where allowed  a small plug in system may cut bills without roof work  but electrical safety and lease terms must be checked   best for   renters and leaseholde",
           "worst_repeat_count": 1,
-          "repeated_span_token_share": 0.1126,
+          "repeated_span_token_share": 0.1133,
           "judged": true,
           "filler_suspect": false
         },
@@ -419,7 +421,7 @@
       }
     },
     "solar_panels_and_home_batteries_fo_ab6768_sources_bce16d": {
-      "fingerprint": "5d6c07cdc461b081d2737502dce1038943080579bbf24312aa9aa9e122531061",
+      "fingerprint": "9048347b15ca8196f31dba5bc3ed71cdaf3f8515a26d1fbca8d9be85b799afc7",
       "fingerprint_debug": {
         "version": 10,
         "base_name": "solar_panels_and_home_batteries_fo_ab6768_sources_bce16d",
@@ -435,7 +437,7 @@
         "settings_hash": "721f9422f2da5e14d3b500236ac8c149f82a1923faec4482aabbc5588040dc3f",
         "dependency_count": 12,
         "dependencies": {
-          "solar_panels_and_home_batteries_fo_ab6768_sources_bce16d.md": "4a8424ff99738ff91808f7d55ae9184ff4c735714c7f7cb7fffb35e9ddf41b6c",
+          "solar_panels_and_home_batteries_fo_ab6768_sources_bce16d.md": "50025b817169c4d0420b6b536b2ba95a9547b86ea720fee46f7446fe2d03b03c",
           "solar_panels_and_home_batteries_fo_ab6768_sources_bce16d.manifest.json": "7dc743a8f0efbdd9405d7248aa60fbabe0c9a2f06d4a09275f21663443692bd5",
           "solar_panels_and_home_batteries_fo_ab6768_sources_bce16d_sources_panel.json": "100626600307bbf737556216e66ef6869f3d3d1154c404bd92c33f10788f05ac",
           "solar_panels_and_home_batteries_fo_ab6768_sources_bce16d_metadata.json": "94f699d2b084236a2bb31baccdbb15a0d33e766b816fbea8ffe071a2ea2222d4",
@@ -450,16 +452,16 @@
         }
       },
       "output_page": "pages/solar_panels_and_home_batteries_fo_ab6768_sources_bce16d.md",
-      "artifact_sha256": "14db112f9a2a8cd2bfa2a3887686bdf961e257e41d0b363785179ebbd336a66f",
+      "artifact_sha256": "3fcff927357177906542aff243a477bda9a6d570b45124c07834fc0af32ce2f4",
       "quality_record": {
         "basename": "solar_panels_and_home_batteries_fo_ab6768_sources_bce16d",
         "title": "Sources, official data and how to verify claims",
         "permalink": "/sources-and-verification/",
-        "word_count": 2774,
+        "word_count": 2751,
         "word_count_source": "joined_page_body_lines_visible_text",
-        "word_count_input_sha256": "0b64b31c4e50494004b9e512026f2f7ba6a25540106956ecd800130484157a2d",
-        "char_count": 38490,
-        "readability_grade": 20.342372489551355,
+        "word_count_input_sha256": "4e1aea485ccd74973d9c498195344c99f8c2587451d63caae9dc354ccf3b9d2a",
+        "char_count": 38443,
+        "readability_grade": 20.329843064212742,
         "line_count": 93,
         "heading_count": 6,
         "h2_count": 6,
@@ -478,11 +480,11 @@
         "untracked_book_cards_suppressed": 0,
         "ebay_listing_card_count": 0,
         "affiliate_search_block_count": 0,
-        "conclusion_sentence_count": 42,
+        "conclusion_sentence_count": 43,
         "conclusion_repeats_introduction": false,
         "conclusion_repeats_earlier_prose": true,
-        "conclusion_intro_jaccard": 0.057,
-        "conclusion_lexical_yield": 122,
+        "conclusion_intro_jaccard": 0.081,
+        "conclusion_lexical_yield": 124,
         "conclusion_synthesis_marked": false,
         "conclusion_uncertainty_marked": false,
         "conclusion_certainty_marked": false,
@@ -497,10 +499,10 @@
         "source_conflict_conflict_signals_below_floor": 0,
         "source_labels_outside_conflict_sentences": 1,
         "markup_spans_removed": 395,
-        "markup_chars_removed": 16073,
+        "markup_chars_removed": 16064,
         "source_conflict_uncertainty_marked_count": 0,
         "source_conflict_uncertainty_hedges_outside_count": 0,
-        "surface_chars_removed": 23481,
+        "surface_chars_removed": 23270,
         "reference_block_sentences_removed": 63,
         "reference_block_source_labels_removed": 0,
         "doi_destinations_checked": 0,
@@ -514,13 +516,13 @@
         "commercial_landing_marker": false,
         "commercial_unit_count": 0,
         "commercial_unit_density_per_1k": 0.0,
-        "commercial_word_count": 2774,
+        "commercial_word_count": 2751,
         "measurement": "measured_clear",
         "measurement_reason": "",
         "density_word_count_basis": {
           "field": "commercial_word_count",
           "source": "count_visible_words",
-          "raw_word_count": 2774
+          "raw_word_count": 2751
         },
         "density_unit_count_basis": {
           "field": "commercial_unit_count",
@@ -530,7 +532,7 @@
         "selected_youtube_video_count": 3,
         "selected_youtube_video_ids": [
           "EYeHB3CC9L8",
-          "C5uTWDH4bb8",
+          "HLsz18oXEgo",
           "e3QvXI9s-Rg"
         ],
         "selected_youtube_videos": [
@@ -564,8 +566,8 @@
             "region_restricted_us_uk": false
           },
           {
-            "vid_id": "C5uTWDH4bb8",
-            "title": "STOP Buying HUGE Home Batteries Until You Watch This | Sigenergy SigenStor Review 2026",
+            "vid_id": "HLsz18oXEgo",
+            "title": "100W Flexible Vs 100W Rigid Solar Panels | Don't Buy Until You Watch!",
             "source_kind": "panel_main",
             "origin": "public_youtube_search_fallback",
             "selection_score": 1.95,
@@ -589,7 +591,7 @@
             "exact_focus_title_overlap": 2,
             "exact_focus_token_count": 9,
             "focus_overlap": 2,
-            "article_overlap": 8,
+            "article_overlap": 6,
             "fallback_reason": "",
             "fallback_display_mode": "",
             "region_restricted_us_uk": false
@@ -714,13 +716,13 @@
         },
         "citation_balance_grants_authority": false,
         "content_distinctiveness": {
-          "tokens": 3014,
-          "type_token_ratio": 0.2283,
-          "prose_sentences": 77,
-          "distinct_prose_sentences": 76,
+          "tokens": 3011,
+          "type_token_ratio": 0.2278,
+          "prose_sentences": 80,
+          "distinct_prose_sentences": 79,
           "worst_repeated_sentence": "components type buying checklist title how to verify a claim before acting on it intro use this sequence whenever a figure  a scheme or an installer claim is lo",
           "worst_repeat_count": 1,
-          "repeated_span_token_share": 0.1045,
+          "repeated_span_token_share": 0.1046,
           "judged": true,
           "filler_suspect": false
         },
@@ -729,7 +731,7 @@
       }
     },
     "solar_panels_and_home_batteries_fo_ab6768_glossary_407257": {
-      "fingerprint": "e763e3220c5277ffe5bfe2580a65017b0df78d3d6e54d61b1c243661575013d2",
+      "fingerprint": "2201f338d35d5346e4d166fe7094b396533e741bd5a687576e843d6e633d3d38",
       "fingerprint_debug": {
         "version": 10,
         "base_name": "solar_panels_and_home_batteries_fo_ab6768_glossary_407257",
@@ -745,7 +747,7 @@
         "settings_hash": "721f9422f2da5e14d3b500236ac8c149f82a1923faec4482aabbc5588040dc3f",
         "dependency_count": 12,
         "dependencies": {
-          "solar_panels_and_home_batteries_fo_ab6768_glossary_407257.md": "f03dda03784f5c5dec416ce4cee9145c6f7b9761606afe3340ebed13fc625bb8",
+          "solar_panels_and_home_batteries_fo_ab6768_glossary_407257.md": "a24ac2bd5d134628a3165dcdf3005ff1adc2a2ff153dcd36ddaf771d2212d352",
           "solar_panels_and_home_batteries_fo_ab6768_glossary_407257.manifest.json": "bec15240ae1e47d20a87792d7524a05f05f1fd9777603de187d5c0de9bf545ff",
           "solar_panels_and_home_batteries_fo_ab6768_glossary_407257_sources_panel.json": "100626600307bbf737556216e66ef6869f3d3d1154c404bd92c33f10788f05ac",
           "solar_panels_and_home_batteries_fo_ab6768_glossary_407257_metadata.json": "79243ebd1414f8c9ba5379594891e836497f7010cf4e66d5ea2776661aae906e",
@@ -760,17 +762,17 @@
         }
       },
       "output_page": "pages/solar_panels_and_home_batteries_fo_ab6768_glossary_407257.md",
-      "artifact_sha256": "cdfcb2c3defcec9ec75b7d438cc21d3d50bc91b86bdbaedfe170227a511a2792",
+      "artifact_sha256": "d7e377a89153246b88bc233547eea43b25c8241822c3f29a2202dadf40cd6cb8",
       "quality_record": {
         "basename": "solar_panels_and_home_batteries_fo_ab6768_glossary_407257",
         "title": "Solar and home battery glossary: key terms and units",
         "permalink": "/solar-and-home-battery-glossary-key/",
-        "word_count": 2545,
+        "word_count": 2489,
         "word_count_source": "joined_page_body_lines_visible_text",
-        "word_count_input_sha256": "01f92ac8bd341635293ddb3729b28040d58b8e169d9d48fafd9c29770b5d985e",
-        "char_count": 40135,
-        "readability_grade": 19.49990352757747,
-        "line_count": 113,
+        "word_count_input_sha256": "7174a563e44a431f1b7488685cc023480d01e374cd8b36d092d91ce51bde1876",
+        "char_count": 39210,
+        "readability_grade": 19.142183365541843,
+        "line_count": 112,
         "heading_count": 6,
         "h2_count": 6,
         "h3_count": 0,
@@ -783,7 +785,7 @@
         "content_callout_panel_count": 0,
         "takeaway_panel_count": 0,
         "infographic_count": 3,
-        "overview_image_count": 1,
+        "overview_image_count": 0,
         "amazon_book_card_count": 0,
         "untracked_book_cards_suppressed": 0,
         "ebay_listing_card_count": 0,
@@ -806,11 +808,11 @@
         "source_conflict_sentences_below_floor": 2,
         "source_conflict_conflict_signals_below_floor": 0,
         "source_labels_outside_conflict_sentences": 2,
-        "markup_spans_removed": 469,
-        "markup_chars_removed": 19441,
+        "markup_spans_removed": 463,
+        "markup_chars_removed": 19232,
         "source_conflict_uncertainty_marked_count": 0,
         "source_conflict_uncertainty_hedges_outside_count": 0,
-        "surface_chars_removed": 27805,
+        "surface_chars_removed": 26900,
         "reference_block_sentences_removed": 45,
         "reference_block_source_labels_removed": 0,
         "doi_destinations_checked": 0,
@@ -824,13 +826,13 @@
         "commercial_landing_marker": false,
         "commercial_unit_count": 0,
         "commercial_unit_density_per_1k": 0.0,
-        "commercial_word_count": 2545,
+        "commercial_word_count": 2489,
         "measurement": "measured_clear",
         "measurement_reason": "",
         "density_word_count_basis": {
           "field": "commercial_word_count",
           "source": "count_visible_words",
-          "raw_word_count": 2545
+          "raw_word_count": 2489
         },
         "density_unit_count_basis": {
           "field": "commercial_unit_count",
@@ -840,7 +842,7 @@
         "selected_youtube_video_count": 3,
         "selected_youtube_video_ids": [
           "EYeHB3CC9L8",
-          "C5uTWDH4bb8",
+          "8dAACZJvvTM",
           "e3QvXI9s-Rg"
         ],
         "selected_youtube_videos": [
@@ -874,8 +876,8 @@
             "region_restricted_us_uk": false
           },
           {
-            "vid_id": "C5uTWDH4bb8",
-            "title": "STOP Buying HUGE Home Batteries Until You Watch This | Sigenergy SigenStor Review 2026",
+            "vid_id": "8dAACZJvvTM",
+            "title": "How much money could these plug-in solar panels save you?",
             "source_kind": "panel_main",
             "origin": "public_youtube_search_fallback",
             "selection_score": 1.95,
@@ -899,7 +901,7 @@
             "exact_focus_title_overlap": 2,
             "exact_focus_token_count": 9,
             "focus_overlap": 2,
-            "article_overlap": 11,
+            "article_overlap": 6,
             "fallback_reason": "",
             "fallback_display_mode": "",
             "region_restricted_us_uk": false
@@ -1019,13 +1021,13 @@
         },
         "citation_balance_grants_authority": false,
         "content_distinctiveness": {
-          "tokens": 2724,
-          "type_token_ratio": 0.239,
-          "prose_sentences": 94,
-          "distinct_prose_sentences": 94,
+          "tokens": 2691,
+          "type_token_ratio": 0.2404,
+          "prose_sentences": 96,
+          "distinct_prose_sentences": 96,
           "worst_repeated_sentence": "verdict most quote errors and misunderstandings come down to a handful of unit and term confusions  kw versus kwh  nameplate versus usable capacity  generation ",
           "worst_repeat_count": 1,
-          "repeated_span_token_share": 0.0422,
+          "repeated_span_token_share": 0.0427,
           "judged": true,
           "filler_suspect": false
         },
@@ -1034,7 +1036,7 @@
       }
     },
     "solar_panels_and_home_batteries_fo_ab6768_faq_e75bc0": {
-      "fingerprint": "b0598d34babc9f9544017886986fb73a4726af98a1f494e4fd7cc5d21d88b8f6",
+      "fingerprint": "643f0fe11e85c4df49883b452fa75980273c2352afc5ad7829f1fa002d7d6677",
       "fingerprint_debug": {
         "version": 10,
         "base_name": "solar_panels_and_home_batteries_fo_ab6768_faq_e75bc0",
@@ -1050,7 +1052,7 @@
         "settings_hash": "721f9422f2da5e14d3b500236ac8c149f82a1923faec4482aabbc5588040dc3f",
         "dependency_count": 12,
         "dependencies": {
-          "solar_panels_and_home_batteries_fo_ab6768_faq_e75bc0.md": "795df9af6308dfdc4cf44542553a7aded215142b5f0f8ed81a6905e30c061931",
+          "solar_panels_and_home_batteries_fo_ab6768_faq_e75bc0.md": "4662e71ba18fbb9add21a4c367dfc52cd3ffdfcd9273dc1628804ecbb735f14c",
           "solar_panels_and_home_batteries_fo_ab6768_faq_e75bc0.manifest.json": "1cdd64d71420c293560a6b1a12a863ed51731ccc7249e602a525054d0c3dbfcf",
           "solar_panels_and_home_batteries_fo_ab6768_faq_e75bc0_sources_panel.json": "100626600307bbf737556216e66ef6869f3d3d1154c404bd92c33f10788f05ac",
           "solar_panels_and_home_batteries_fo_ab6768_faq_e75bc0_metadata.json": "5ea6bc1c7d873d2336085577fbdda8b42c55b8a102023c96b79d2b1863cf94e1",
@@ -1065,16 +1067,16 @@
         }
       },
       "output_page": "pages/solar_panels_and_home_batteries_fo_ab6768_faq_e75bc0.md",
-      "artifact_sha256": "8cbe8908591f3256c0ffba6ce8158bd5b8929f1839a898de0b9868c0edb9730f",
+      "artifact_sha256": "89191dace0c4885fed78673254846cc828def46906ef6519aee58ed7be95cd44",
       "quality_record": {
         "basename": "solar_panels_and_home_batteries_fo_ab6768_faq_e75bc0",
         "title": "Solar panels and home batteries: questions and myths",
         "permalink": "/faq-and-myths/",
-        "word_count": 3003,
+        "word_count": 2984,
         "word_count_source": "joined_page_body_lines_visible_text",
-        "word_count_input_sha256": "2f705404e0923339478554cfb477fcdb5c14f7889ef02b3632feb7f6f1f54e44",
-        "char_count": 46274,
-        "readability_grade": 19.123350381571942,
+        "word_count_input_sha256": "6f513908739dad94dbee17ac9973be8ee3960916e1b4e79063c4577d3baf9ed7",
+        "char_count": 46947,
+        "readability_grade": 19.25936721242486,
         "line_count": 77,
         "heading_count": 6,
         "h2_count": 6,
@@ -1082,13 +1084,13 @@
         "endnote_heading_count": 1,
         "footnote_definition_count": 0,
         "numbered_endnote_count": 9,
-        "url_count": 115,
-        "youtube_embed_count": 2,
+        "url_count": 120,
+        "youtube_embed_count": 3,
         "content_enhancement_panel_count": 0,
         "content_callout_panel_count": 0,
         "takeaway_panel_count": 0,
         "infographic_count": 3,
-        "overview_image_count": 1,
+        "overview_image_count": 0,
         "amazon_book_card_count": 0,
         "untracked_book_cards_suppressed": 0,
         "ebay_listing_card_count": 0,
@@ -1108,14 +1110,14 @@
         "source_conflict_status": "no_conflict_signals",
         "source_conflict_signal_count": 0,
         "source_conflict_unattributed_count": 0,
-        "source_conflict_sentences_below_floor": 1,
+        "source_conflict_sentences_below_floor": 2,
         "source_conflict_conflict_signals_below_floor": 0,
         "source_labels_outside_conflict_sentences": 2,
-        "markup_spans_removed": 478,
-        "markup_chars_removed": 22951,
+        "markup_spans_removed": 503,
+        "markup_chars_removed": 23913,
         "source_conflict_uncertainty_marked_count": 0,
         "source_conflict_uncertainty_hedges_outside_count": 0,
-        "surface_chars_removed": 33200,
+        "surface_chars_removed": 33889,
         "reference_block_sentences_removed": 36,
         "reference_block_source_labels_removed": 0,
         "doi_destinations_checked": 0,
@@ -1129,22 +1131,23 @@
         "commercial_landing_marker": false,
         "commercial_unit_count": 0,
         "commercial_unit_density_per_1k": 0.0,
-        "commercial_word_count": 3003,
+        "commercial_word_count": 2984,
         "measurement": "measured_clear",
         "measurement_reason": "",
         "density_word_count_basis": {
           "field": "commercial_word_count",
           "source": "count_visible_words",
-          "raw_word_count": 3003
+          "raw_word_count": 2984
         },
         "density_unit_count_basis": {
           "field": "commercial_unit_count",
           "source": "count_commercial_units",
           "definition": "marked_elements"
         },
-        "selected_youtube_video_count": 2,
+        "selected_youtube_video_count": 3,
         "selected_youtube_video_ids": [
           "EYeHB3CC9L8",
+          "PwJsmmt4cdo",
           "e3QvXI9s-Rg"
         ],
         "selected_youtube_videos": [
@@ -1173,6 +1176,37 @@
             "exact_focus_token_count": 10,
             "focus_overlap": 3,
             "article_overlap": 5,
+            "fallback_reason": "",
+            "fallback_display_mode": "",
+            "region_restricted_us_uk": false
+          },
+          {
+            "vid_id": "PwJsmmt4cdo",
+            "title": "Can Plug-in Solar Work With Existing Solar & Batteries?",
+            "source_kind": "panel_main",
+            "origin": "public_youtube_search_fallback",
+            "selection_score": 1.95,
+            "selection_adjusted_score": 1.95,
+            "selection_score_breakdown": {
+              "source": 1.8,
+              "relevance": 3.6,
+              "relevance_floor": -3.45,
+              "popularity": 0.0,
+              "channel": 0.0,
+              "age": 0.0,
+              "duration": 0.0,
+              "language": 0.0,
+              "editorial_quality": 0.0,
+              "traction_floor": 0.0
+            },
+            "relevance_floor_flags": [
+              "partial_focus_title_match"
+            ],
+            "editorial_quality_flags": [],
+            "exact_focus_title_overlap": 2,
+            "exact_focus_token_count": 10,
+            "focus_overlap": 2,
+            "article_overlap": 7,
             "fallback_reason": "",
             "fallback_display_mode": "",
             "region_restricted_us_uk": false
@@ -1292,13 +1326,13 @@
         },
         "citation_balance_grants_authority": false,
         "content_distinctiveness": {
-          "tokens": 3211,
-          "type_token_ratio": 0.1853,
-          "prose_sentences": 85,
-          "distinct_prose_sentences": 85,
+          "tokens": 3226,
+          "type_token_ratio": 0.1851,
+          "prose_sentences": 88,
+          "distinct_prose_sentences": 88,
           "worst_repeated_sentence": "verdict solar can be a sound long term purchase for a suitable home  but common myths about weather  roof damage  maintenance and guaranteed payback lead househ",
           "worst_repeat_count": 1,
-          "repeated_span_token_share": 0.067,
+          "repeated_span_token_share": 0.0666,
           "judged": true,
           "filler_suspect": false
         },
@@ -1307,7 +1341,7 @@
       }
     },
     "solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4": {
-      "fingerprint": "b21829213233178b8e9dcb3ef9f0e6393597a17323b499386646592898e43168",
+      "fingerprint": "4436ddaa8ac0c3c1f31a8f347e258d6a853702fb882d48e92cedc184104f4bab",
       "fingerprint_debug": {
         "version": 10,
         "base_name": "solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4",
@@ -1323,7 +1357,7 @@
         "settings_hash": "721f9422f2da5e14d3b500236ac8c149f82a1923faec4482aabbc5588040dc3f",
         "dependency_count": 12,
         "dependencies": {
-          "solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4.md": "31c5f1e06b4b3f5822d34c9eaeef50be3b1c5e4e0bb0e473fd1c4068683bf4d0",
+          "solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4.md": "2f30526f50902ddf5c7c9cc09c3bcf07725642de7c2aa7196cec1b08b4fed02d",
           "solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4.manifest.json": "438e116fa5e714d9d04859facb040a4329c2ff57e0b62c2890b9557b381698dd",
           "solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4_sources_panel.json": "100626600307bbf737556216e66ef6869f3d3d1154c404bd92c33f10788f05ac",
           "solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4_metadata.json": "cd1c17aa6432567ab318ddbe4e650da5d64a35d5f0bbe68316c0d67b003ecedc",
@@ -1338,17 +1372,17 @@
         }
       },
       "output_page": "pages/solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4.md",
-      "artifact_sha256": "01789b2a0d69d7319d490c5e12987ea29a08f6d2f4f62e23ad69b3610690f821",
+      "artifact_sha256": "0b94c295a04b1c4af3cf6eb1d8bf0d231edef68dd986e12e5a735c171b678641",
       "quality_record": {
         "basename": "solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4",
         "title": "Solar and battery costs, payback and savings in 2026",
         "permalink": "/solar-and-battery-costs-payback/",
-        "word_count": 4718,
+        "word_count": 4647,
         "word_count_source": "joined_page_body_lines_visible_text",
-        "word_count_input_sha256": "982601ad89d4b173e8342e1fbb689086d53aefd6d5366e84cb82a450ab5a294a",
-        "char_count": 61913,
-        "readability_grade": 19.0599507732182,
-        "line_count": 109,
+        "word_count_input_sha256": "55a271d0e3c0424de2d2c7e9ffe1ff24261ce47a7b10a6b703584cbed0d0548c",
+        "char_count": 60932,
+        "readability_grade": 18.836061077804647,
+        "line_count": 108,
         "heading_count": 8,
         "h2_count": 8,
         "h3_count": 0,
@@ -1361,34 +1395,34 @@
         "content_callout_panel_count": 0,
         "takeaway_panel_count": 0,
         "infographic_count": 3,
-        "overview_image_count": 1,
+        "overview_image_count": 0,
         "amazon_book_card_count": 0,
         "untracked_book_cards_suppressed": 0,
         "ebay_listing_card_count": 0,
         "affiliate_search_block_count": 0,
-        "conclusion_sentence_count": 86,
+        "conclusion_sentence_count": 85,
         "conclusion_repeats_introduction": false,
         "conclusion_repeats_earlier_prose": false,
         "conclusion_intro_jaccard": 0.085,
-        "conclusion_lexical_yield": 130,
+        "conclusion_lexical_yield": 142,
         "conclusion_synthesis_marked": false,
         "conclusion_uncertainty_marked": false,
         "conclusion_certainty_marked": false,
-        "conclusion_novel_token_ratio": 0.505,
-        "conclusion_ungrounded": true,
+        "conclusion_novel_token_ratio": 0.495,
+        "conclusion_ungrounded": false,
         "conclusion_unsupported_certainty": false,
         "evidence_table_candidate_regions": 0,
         "source_conflict_status": "conflict_attributed",
         "source_conflict_signal_count": 1,
         "source_conflict_unattributed_count": 0,
-        "source_conflict_sentences_below_floor": 9,
+        "source_conflict_sentences_below_floor": 10,
         "source_conflict_conflict_signals_below_floor": 0,
         "source_labels_outside_conflict_sentences": 1,
-        "markup_spans_removed": 549,
-        "markup_chars_removed": 26448,
+        "markup_spans_removed": 543,
+        "markup_chars_removed": 26259,
         "source_conflict_uncertainty_marked_count": 0,
         "source_conflict_uncertainty_hedges_outside_count": 1,
-        "surface_chars_removed": 38652,
+        "surface_chars_removed": 37686,
         "reference_block_sentences_removed": 48,
         "reference_block_source_labels_removed": 1,
         "doi_destinations_checked": 0,
@@ -1402,13 +1436,13 @@
         "commercial_landing_marker": false,
         "commercial_unit_count": 0,
         "commercial_unit_density_per_1k": 0.0,
-        "commercial_word_count": 4718,
+        "commercial_word_count": 4647,
         "measurement": "measured_clear",
         "measurement_reason": "",
         "density_word_count_basis": {
           "field": "commercial_word_count",
           "source": "count_visible_words",
-          "raw_word_count": 4718
+          "raw_word_count": 4647
         },
         "density_unit_count_basis": {
           "field": "commercial_unit_count",
@@ -1418,8 +1452,8 @@
         "selected_youtube_video_count": 3,
         "selected_youtube_video_ids": [
           "EYeHB3CC9L8",
-          "e3QvXI9s-Rg",
-          "C5uTWDH4bb8"
+          "PwJsmmt4cdo",
+          "e3QvXI9s-Rg"
         ],
         "selected_youtube_videos": [
           {
@@ -1452,6 +1486,37 @@
             "region_restricted_us_uk": false
           },
           {
+            "vid_id": "PwJsmmt4cdo",
+            "title": "Can Plug-in Solar Work With Existing Solar & Batteries?",
+            "source_kind": "panel_main",
+            "origin": "public_youtube_search_fallback",
+            "selection_score": 1.95,
+            "selection_adjusted_score": 1.95,
+            "selection_score_breakdown": {
+              "source": 1.8,
+              "relevance": 3.6,
+              "relevance_floor": -3.45,
+              "popularity": 0.0,
+              "channel": 0.0,
+              "age": 0.0,
+              "duration": 0.0,
+              "language": 0.0,
+              "editorial_quality": 0.0,
+              "traction_floor": 0.0
+            },
+            "relevance_floor_flags": [
+              "partial_focus_title_match"
+            ],
+            "editorial_quality_flags": [],
+            "exact_focus_title_overlap": 2,
+            "exact_focus_token_count": 11,
+            "focus_overlap": 2,
+            "article_overlap": 16,
+            "fallback_reason": "",
+            "fallback_display_mode": "",
+            "region_restricted_us_uk": false
+          },
+          {
             "vid_id": "e3QvXI9s-Rg",
             "title": "Home Battery Storage - What They Don't Want You to Know",
             "source_kind": "panel_main",
@@ -1478,37 +1543,6 @@
             "exact_focus_token_count": 11,
             "focus_overlap": 1,
             "article_overlap": 9,
-            "fallback_reason": "",
-            "fallback_display_mode": "",
-            "region_restricted_us_uk": false
-          },
-          {
-            "vid_id": "C5uTWDH4bb8",
-            "title": "STOP Buying HUGE Home Batteries Until You Watch This | Sigenergy SigenStor Review 2026",
-            "source_kind": "panel_main",
-            "origin": "public_youtube_search_fallback",
-            "selection_score": 1.95,
-            "selection_adjusted_score": 1.95,
-            "selection_score_breakdown": {
-              "source": 1.8,
-              "relevance": 3.6,
-              "relevance_floor": -3.45,
-              "popularity": 0.0,
-              "channel": 0.0,
-              "age": 0.0,
-              "duration": 0.0,
-              "language": 0.0,
-              "editorial_quality": 0.0,
-              "traction_floor": 0.0
-            },
-            "relevance_floor_flags": [
-              "partial_focus_title_match"
-            ],
-            "editorial_quality_flags": [],
-            "exact_focus_title_overlap": 2,
-            "exact_focus_token_count": 11,
-            "focus_overlap": 2,
-            "article_overlap": 17,
             "fallback_reason": "",
             "fallback_display_mode": "",
             "region_restricted_us_uk": false
@@ -1605,13 +1639,13 @@
         },
         "citation_balance_grants_authority": false,
         "content_distinctiveness": {
-          "tokens": 5308,
-          "type_token_ratio": 0.1535,
-          "prose_sentences": 140,
-          "distinct_prose_sentences": 139,
+          "tokens": 5272,
+          "type_token_ratio": 0.1536,
+          "prose_sentences": 142,
+          "distinct_prose_sentences": 141,
           "worst_repeated_sentence": "solar costs use the  7 600 uk average and the reported  5 000 10 000 range  battery additions are illustrative because no single uk 2026 battery price is in the",
           "worst_repeat_count": 1,
-          "repeated_span_token_share": 0.1027,
+          "repeated_span_token_share": 0.1034,
           "judged": true,
           "filler_suspect": false
         },
@@ -1620,7 +1654,7 @@
       }
     },
     "solar_panels_and_home_batteries_fo_ab6768_which_household_are_you_54f29f": {
-      "fingerprint": "5452f846bca559e43f49906870486a9af5dc6efa42bff9cc7cafdac282563238",
+      "fingerprint": "f563716492dcfde7d70d6693c4e4362ec77d27d370a07da052416c48a22cdd7a",
       "fingerprint_debug": {
         "version": 10,
         "base_name": "solar_panels_and_home_batteries_fo_ab6768_which_household_are_you_54f29f",
@@ -1636,7 +1670,7 @@
         "settings_hash": "721f9422f2da5e14d3b500236ac8c149f82a1923faec4482aabbc5588040dc3f",
         "dependency_count": 12,
         "dependencies": {
-          "solar_panels_and_home_batteries_fo_ab6768_which_household_are_you_54f29f.md": "a64e44f883f40b3764e480c5edabd09cf4550f6902c26dbaa4a211487b92074a",
+          "solar_panels_and_home_batteries_fo_ab6768_which_household_are_you_54f29f.md": "da44a4346da57be6e97ee4870e7cd16accf4e523e56566cd82932ea9cc323906",
           "solar_panels_and_home_batteries_fo_ab6768_which_household_are_you_54f29f.manifest.json": "f90b4930a8453a166eea08b4e1974513d7ad600c5daf5fd657bc8d0f934c4d82",
           "solar_panels_and_home_batteries_fo_ab6768_which_household_are_you_54f29f_sources_panel.json": "100626600307bbf737556216e66ef6869f3d3d1154c404bd92c33f10788f05ac",
           "solar_panels_and_home_batteries_fo_ab6768_which_household_are_you_54f29f_metadata.json": "8b3760014561199b3303e5070af8818ec9442f92462b5a04bb8bf27c0643245a",
@@ -1651,16 +1685,16 @@
         }
       },
       "output_page": "pages/solar_panels_and_home_batteries_fo_ab6768_which_household_are_you_54f29f.md",
-      "artifact_sha256": "8b0a1417d2c769517e58bbf88c4ea48ea0fbdf67ddcda8c7f59a2f6dc1ec1690",
+      "artifact_sha256": "65ad3ef1d71ed477c7354472a37f63eaf8bbd85fe06df0ff9d3dc9b8011bdde0",
       "quality_record": {
         "basename": "solar_panels_and_home_batteries_fo_ab6768_which_household_are_you_54f29f",
         "title": "Which solar and battery setup suits your household?",
         "permalink": "/which-solar-and-battery-setup-suits/",
-        "word_count": 4474,
+        "word_count": 4449,
         "word_count_source": "joined_page_body_lines_visible_text",
-        "word_count_input_sha256": "2035ac07d0b7e6b9b6b87e62f495fcc63a46291d3b975050a407b5602e77e1c3",
-        "char_count": 51710,
-        "readability_grade": 20.932900848576136,
+        "word_count_input_sha256": "e229b27f2e3bf5e7b92a2b537cce4da0e5c26fbfa16c76bee8e84cb447812d67",
+        "char_count": 51683,
+        "readability_grade": 20.921412776412776,
         "line_count": 100,
         "heading_count": 8,
         "h2_count": 8,
@@ -1679,11 +1713,11 @@
         "untracked_book_cards_suppressed": 0,
         "ebay_listing_card_count": 0,
         "affiliate_search_block_count": 0,
-        "conclusion_sentence_count": 63,
+        "conclusion_sentence_count": 64,
         "conclusion_repeats_introduction": false,
         "conclusion_repeats_earlier_prose": false,
-        "conclusion_intro_jaccard": 0.056,
-        "conclusion_lexical_yield": 125,
+        "conclusion_intro_jaccard": 0.054,
+        "conclusion_lexical_yield": 130,
         "conclusion_synthesis_marked": false,
         "conclusion_uncertainty_marked": false,
         "conclusion_certainty_marked": false,
@@ -1697,11 +1731,11 @@
         "source_conflict_sentences_below_floor": 3,
         "source_conflict_conflict_signals_below_floor": 0,
         "source_labels_outside_conflict_sentences": 3,
-        "markup_spans_removed": 423,
-        "markup_chars_removed": 18713,
+        "markup_spans_removed": 425,
+        "markup_chars_removed": 18744,
         "source_conflict_uncertainty_marked_count": 0,
         "source_conflict_uncertainty_hedges_outside_count": 0,
-        "surface_chars_removed": 27755,
+        "surface_chars_removed": 27567,
         "reference_block_sentences_removed": 61,
         "reference_block_source_labels_removed": 1,
         "doi_destinations_checked": 0,
@@ -1715,13 +1749,13 @@
         "commercial_landing_marker": false,
         "commercial_unit_count": 0,
         "commercial_unit_density_per_1k": 0.0,
-        "commercial_word_count": 4474,
+        "commercial_word_count": 4449,
         "measurement": "measured_clear",
         "measurement_reason": "",
         "density_word_count_basis": {
           "field": "commercial_word_count",
           "source": "count_visible_words",
-          "raw_word_count": 4474
+          "raw_word_count": 4449
         },
         "density_unit_count_basis": {
           "field": "commercial_unit_count",
@@ -1730,14 +1764,14 @@
         },
         "selected_youtube_video_count": 3,
         "selected_youtube_video_ids": [
+          "HLsz18oXEgo",
           "EYeHB3CC9L8",
-          "C5uTWDH4bb8",
           "e3QvXI9s-Rg"
         ],
         "selected_youtube_videos": [
           {
-            "vid_id": "EYeHB3CC9L8",
-            "title": "Basic Solar Components & How They Work - Solar Panels, Inverter, Batteries, & More Explained (Ep. 2)",
+            "vid_id": "HLsz18oXEgo",
+            "title": "100W Flexible Vs 100W Rigid Solar Panels | Don't Buy Until You Watch!",
             "source_kind": "panel_main",
             "origin": "public_youtube_search_fallback",
             "selection_score": 5.4,
@@ -1759,14 +1793,14 @@
             "exact_focus_title_overlap": 3,
             "exact_focus_token_count": 12,
             "focus_overlap": 3,
-            "article_overlap": 10,
+            "article_overlap": 7,
             "fallback_reason": "",
             "fallback_display_mode": "",
             "region_restricted_us_uk": false
           },
           {
-            "vid_id": "C5uTWDH4bb8",
-            "title": "STOP Buying HUGE Home Batteries Until You Watch This | Sigenergy SigenStor Review 2026",
+            "vid_id": "EYeHB3CC9L8",
+            "title": "Basic Solar Components & How They Work - Solar Panels, Inverter, Batteries, & More Explained (Ep. 2)",
             "source_kind": "panel_main",
             "origin": "public_youtube_search_fallback",
             "selection_score": 5.4,
@@ -1911,10 +1945,10 @@
         },
         "citation_balance_grants_authority": false,
         "content_distinctiveness": {
-          "tokens": 4807,
-          "type_token_ratio": 0.1866,
-          "prose_sentences": 101,
-          "distinct_prose_sentences": 101,
+          "tokens": 4805,
+          "type_token_ratio": 0.1858,
+          "prose_sentences": 105,
+          "distinct_prose_sentences": 105,
           "worst_repeated_sentence": "where the building and electricity supply allow  a small compliant plug in system can cut daytime imports without roof work   best for   renters and leaseholder",
           "worst_repeat_count": 1,
           "repeated_span_token_share": 0.0772,
@@ -1926,7 +1960,7 @@
       }
     },
     "solar_panels_and_home_batteries_fo_ab6768_installers_mcs_and_scams_a9ca4f": {
-      "fingerprint": "3fa6576dbccde93410a8c9fb66f40b03837615653ab6810030998e3397671687",
+      "fingerprint": "37d35084763107d476754461bca3db3fec1b7c6823c4ab322651313bdedbdfce",
       "fingerprint_debug": {
         "version": 10,
         "base_name": "solar_panels_and_home_batteries_fo_ab6768_installers_mcs_and_scams_a9ca4f",
@@ -1942,7 +1976,7 @@
         "settings_hash": "721f9422f2da5e14d3b500236ac8c149f82a1923faec4482aabbc5588040dc3f",
         "dependency_count": 12,
         "dependencies": {
-          "solar_panels_and_home_batteries_fo_ab6768_installers_mcs_and_scams_a9ca4f.md": "f31d15644809a4534715460068f284645507c35f9e11a33390e0bf7d1b0bfba3",
+          "solar_panels_and_home_batteries_fo_ab6768_installers_mcs_and_scams_a9ca4f.md": "a13f1e38ecec3e03eaff10fe9f69bfd9dc89c6ea34deed7ecff0c68a24488118",
           "solar_panels_and_home_batteries_fo_ab6768_installers_mcs_and_scams_a9ca4f.manifest.json": "4a135366f3356d631bb2190203010093c07155898f5af0d5b9ea8f614c380569",
           "solar_panels_and_home_batteries_fo_ab6768_installers_mcs_and_scams_a9ca4f_sources_panel.json": "100626600307bbf737556216e66ef6869f3d3d1154c404bd92c33f10788f05ac",
           "solar_panels_and_home_batteries_fo_ab6768_installers_mcs_and_scams_a9ca4f_metadata.json": "a6530a01fcddcd90efd52f68565340f368a260d405186998d6065b7475081141",
@@ -1957,17 +1991,17 @@
         }
       },
       "output_page": "pages/solar_panels_and_home_batteries_fo_ab6768_installers_mcs_and_scams_a9ca4f.md",
-      "artifact_sha256": "0cb339f0c2abd632a0cf2941f97da24b59ed5845fb24352cfd4b1fe50e24637b",
+      "artifact_sha256": "24c38f0c28dfffe3cdc6d8b5ad336df9d162876c60bfe7a7a99ab196b05fe125",
       "quality_record": {
         "basename": "solar_panels_and_home_batteries_fo_ab6768_installers_mcs_and_scams_a9ca4f",
         "title": "Choosing a solar installer: MCS, warranties and scams",
         "permalink": "/choosing-an-installer/",
-        "word_count": 3946,
+        "word_count": 3892,
         "word_count_source": "joined_page_body_lines_visible_text",
-        "word_count_input_sha256": "65e672ad8474b4922fc9dc9beb871fdc21019afab5c57624578c93a205869688",
-        "char_count": 51884,
-        "readability_grade": 20.250439427586844,
-        "line_count": 117,
+        "word_count_input_sha256": "f3a3f00aa26b22c5deb39d87536a6bd53cf8352de16dad04e6ab98c490d57d83",
+        "char_count": 51080,
+        "readability_grade": 20.013451415155867,
+        "line_count": 116,
         "heading_count": 9,
         "h2_count": 9,
         "h3_count": 0,
@@ -1980,16 +2014,16 @@
         "content_callout_panel_count": 0,
         "takeaway_panel_count": 0,
         "infographic_count": 3,
-        "overview_image_count": 1,
+        "overview_image_count": 0,
         "amazon_book_card_count": 0,
         "untracked_book_cards_suppressed": 0,
         "ebay_listing_card_count": 0,
         "affiliate_search_block_count": 0,
-        "conclusion_sentence_count": 63,
+        "conclusion_sentence_count": 61,
         "conclusion_repeats_introduction": false,
         "conclusion_repeats_earlier_prose": true,
-        "conclusion_intro_jaccard": 0.101,
-        "conclusion_lexical_yield": 129,
+        "conclusion_intro_jaccard": 0.1,
+        "conclusion_lexical_yield": 140,
         "conclusion_synthesis_marked": false,
         "conclusion_uncertainty_marked": false,
         "conclusion_certainty_marked": false,
@@ -2000,14 +2034,14 @@
         "source_conflict_status": "conflict_unattributed",
         "source_conflict_signal_count": 2,
         "source_conflict_unattributed_count": 1,
-        "source_conflict_sentences_below_floor": 2,
+        "source_conflict_sentences_below_floor": 3,
         "source_conflict_conflict_signals_below_floor": 0,
         "source_labels_outside_conflict_sentences": 0,
-        "markup_spans_removed": 495,
-        "markup_chars_removed": 21457,
+        "markup_spans_removed": 491,
+        "markup_chars_removed": 21305,
         "source_conflict_uncertainty_marked_count": 0,
         "source_conflict_uncertainty_hedges_outside_count": 1,
-        "surface_chars_removed": 30950,
+        "surface_chars_removed": 30188,
         "reference_block_sentences_removed": 61,
         "reference_block_source_labels_removed": 0,
         "doi_destinations_checked": 0,
@@ -2021,13 +2055,13 @@
         "commercial_landing_marker": false,
         "commercial_unit_count": 0,
         "commercial_unit_density_per_1k": 0.0,
-        "commercial_word_count": 3946,
+        "commercial_word_count": 3892,
         "measurement": "measured_clear",
         "measurement_reason": "",
         "density_word_count_basis": {
           "field": "commercial_word_count",
           "source": "count_visible_words",
-          "raw_word_count": 3946
+          "raw_word_count": 3892
         },
         "density_unit_count_basis": {
           "field": "commercial_unit_count",
@@ -2037,7 +2071,7 @@
         "selected_youtube_video_count": 3,
         "selected_youtube_video_ids": [
           "EYeHB3CC9L8",
-          "C5uTWDH4bb8",
+          "HLsz18oXEgo",
           "e3QvXI9s-Rg"
         ],
         "selected_youtube_videos": [
@@ -2071,8 +2105,8 @@
             "region_restricted_us_uk": false
           },
           {
-            "vid_id": "C5uTWDH4bb8",
-            "title": "STOP Buying HUGE Home Batteries Until You Watch This | Sigenergy SigenStor Review 2026",
+            "vid_id": "HLsz18oXEgo",
+            "title": "100W Flexible Vs 100W Rigid Solar Panels | Don't Buy Until You Watch!",
             "source_kind": "panel_main",
             "origin": "public_youtube_search_fallback",
             "selection_score": 1.95,
@@ -2196,8 +2230,8 @@
             "endnote-8",
             "endnote-18"
           ],
-          "body_word_count": 2564,
-          "citations_per_100_body_words": 1.131,
+          "body_word_count": 2560,
+          "citations_per_100_body_words": 1.133,
           "max_consecutive_cited_sentences": 3,
           "reference_block_boundary": "## Endnotes\n"
         },
@@ -2220,13 +2254,13 @@
         },
         "citation_balance_grants_authority": false,
         "content_distinctiveness": {
-          "tokens": 4223,
-          "type_token_ratio": 0.2048,
-          "prose_sentences": 107,
-          "distinct_prose_sentences": 107,
+          "tokens": 4201,
+          "type_token_ratio": 0.2059,
+          "prose_sentences": 109,
+          "distinct_prose_sentences": 109,
           "worst_repeated_sentence": "an uncertified installer should be treated as a red flag must have true how to check ask for the registration number and company name  then search the scheme s ",
           "worst_repeat_count": 1,
-          "repeated_span_token_share": 0.1167,
+          "repeated_span_token_share": 0.1164,
           "judged": true,
           "filler_suspect": false
         },
@@ -2235,7 +2269,7 @@
       }
     },
     "solar_panels_and_home_batteries_fo_ab6768_solar_vs_battery_vs_both_04688d": {
-      "fingerprint": "3a3384f822a12ea374bbe8c7513f30152ce1b330e3e45eb369afa8ecc7c01856",
+      "fingerprint": "babfef763573ea5a42a805134c3c1ab373165dc1a4a46c3f4df72f20a912bf5d",
       "fingerprint_debug": {
         "version": 10,
         "base_name": "solar_panels_and_home_batteries_fo_ab6768_solar_vs_battery_vs_both_04688d",
@@ -2251,7 +2285,7 @@
         "settings_hash": "721f9422f2da5e14d3b500236ac8c149f82a1923faec4482aabbc5588040dc3f",
         "dependency_count": 12,
         "dependencies": {
-          "solar_panels_and_home_batteries_fo_ab6768_solar_vs_battery_vs_both_04688d.md": "3b999617fa86b811d61b975c4ca43d7c3bb9026359eeacc2a3903845ee474ea9",
+          "solar_panels_and_home_batteries_fo_ab6768_solar_vs_battery_vs_both_04688d.md": "c4661ded7a0e100f061e481c3c320523cff6d4c764da6c560e845221ec2d33ec",
           "solar_panels_and_home_batteries_fo_ab6768_solar_vs_battery_vs_both_04688d.manifest.json": "22457879b58ddbc2fc2174ac4cb41f565da660fe6906601cff4477b87b575077",
           "solar_panels_and_home_batteries_fo_ab6768_solar_vs_battery_vs_both_04688d_sources_panel.json": "100626600307bbf737556216e66ef6869f3d3d1154c404bd92c33f10788f05ac",
           "solar_panels_and_home_batteries_fo_ab6768_solar_vs_battery_vs_both_04688d_metadata.json": "ee871a4b9d60d635549275346dfa0563e648cb6f5a0807a8c2c451a35117c103",
@@ -2266,17 +2300,17 @@
         }
       },
       "output_page": "pages/solar_panels_and_home_batteries_fo_ab6768_solar_vs_battery_vs_both_04688d.md",
-      "artifact_sha256": "3e2e1e87503736c93b531bff3fe33d9a7e499763b35a7ff36e4e0cc3b13a7d07",
+      "artifact_sha256": "5144ba56c5972d49db7248ee08cd121135de4f5905b61dbb2225ab1c002dc61f",
       "quality_record": {
         "basename": "solar_panels_and_home_batteries_fo_ab6768_solar_vs_battery_vs_both_04688d",
         "title": "Solar only vs solar plus battery vs battery only",
         "permalink": "/solar-only-vs-solar-plus-battery-vs/",
-        "word_count": 3428,
+        "word_count": 3402,
         "word_count_source": "joined_page_body_lines_visible_text",
-        "word_count_input_sha256": "ffe3370072af296c2e83f3399f3e739c4b2be706fedd735cf6ed8369409b1ca6",
-        "char_count": 38955,
-        "readability_grade": 22.861695912356726,
-        "line_count": 82,
+        "word_count_input_sha256": "02d623826b31858da81fac445bb5d9eccedba2397a06c5bd0062defed1e088d2",
+        "char_count": 38275,
+        "readability_grade": 22.583254571026725,
+        "line_count": 81,
         "heading_count": 8,
         "h2_count": 8,
         "h3_count": 0,
@@ -2289,7 +2323,7 @@
         "content_callout_panel_count": 0,
         "takeaway_panel_count": 0,
         "infographic_count": 3,
-        "overview_image_count": 1,
+        "overview_image_count": 0,
         "amazon_book_card_count": 0,
         "untracked_book_cards_suppressed": 0,
         "ebay_listing_card_count": 0,
@@ -2297,26 +2331,26 @@
         "conclusion_sentence_count": 55,
         "conclusion_repeats_introduction": false,
         "conclusion_repeats_earlier_prose": false,
-        "conclusion_intro_jaccard": 0.082,
-        "conclusion_lexical_yield": 85,
+        "conclusion_intro_jaccard": 0.089,
+        "conclusion_lexical_yield": 90,
         "conclusion_synthesis_marked": false,
         "conclusion_uncertainty_marked": false,
         "conclusion_certainty_marked": false,
-        "conclusion_novel_token_ratio": 0.567,
+        "conclusion_novel_token_ratio": 0.6,
         "conclusion_ungrounded": true,
         "conclusion_unsupported_certainty": false,
         "evidence_table_candidate_regions": 0,
         "source_conflict_status": "no_conflict_signals",
         "source_conflict_signal_count": 0,
         "source_conflict_unattributed_count": 0,
-        "source_conflict_sentences_below_floor": 9,
+        "source_conflict_sentences_below_floor": 10,
         "source_conflict_conflict_signals_below_floor": 0,
         "source_labels_outside_conflict_sentences": 3,
-        "markup_spans_removed": 313,
-        "markup_chars_removed": 13386,
+        "markup_spans_removed": 307,
+        "markup_chars_removed": 13205,
         "source_conflict_uncertainty_marked_count": 0,
         "source_conflict_uncertainty_hedges_outside_count": 0,
-        "surface_chars_removed": 20309,
+        "surface_chars_removed": 19649,
         "reference_block_sentences_removed": 21,
         "reference_block_source_labels_removed": 1,
         "doi_destinations_checked": 0,
@@ -2330,13 +2364,13 @@
         "commercial_landing_marker": false,
         "commercial_unit_count": 0,
         "commercial_unit_density_per_1k": 0.0,
-        "commercial_word_count": 3428,
+        "commercial_word_count": 3402,
         "measurement": "measured_clear",
         "measurement_reason": "",
         "density_word_count_basis": {
           "field": "commercial_word_count",
           "source": "count_visible_words",
-          "raw_word_count": 3428
+          "raw_word_count": 3402
         },
         "density_unit_count_basis": {
           "field": "commercial_unit_count",
@@ -2346,8 +2380,8 @@
         "selected_youtube_video_count": 3,
         "selected_youtube_video_ids": [
           "EYeHB3CC9L8",
-          "e3QvXI9s-Rg",
-          "C5uTWDH4bb8"
+          "HLsz18oXEgo",
+          "e3QvXI9s-Rg"
         ],
         "selected_youtube_videos": [
           {
@@ -2380,8 +2414,8 @@
             "region_restricted_us_uk": false
           },
           {
-            "vid_id": "e3QvXI9s-Rg",
-            "title": "Home Battery Storage - What They Don't Want You to Know",
+            "vid_id": "HLsz18oXEgo",
+            "title": "100W Flexible Vs 100W Rigid Solar Panels | Don't Buy Until You Watch!",
             "source_kind": "panel_main",
             "origin": "public_youtube_search_fallback",
             "selection_score": 1.95,
@@ -2411,8 +2445,8 @@
             "region_restricted_us_uk": false
           },
           {
-            "vid_id": "C5uTWDH4bb8",
-            "title": "STOP Buying HUGE Home Batteries Until You Watch This | Sigenergy SigenStor Review 2026",
+            "vid_id": "e3QvXI9s-Rg",
+            "title": "Home Battery Storage - What They Don't Want You to Know",
             "source_kind": "panel_main",
             "origin": "public_youtube_search_fallback",
             "selection_score": 1.95,
@@ -2436,7 +2470,7 @@
             "exact_focus_title_overlap": 2,
             "exact_focus_token_count": 10,
             "focus_overlap": 2,
-            "article_overlap": 10,
+            "article_overlap": 7,
             "fallback_reason": "",
             "fallback_display_mode": "",
             "region_restricted_us_uk": false
@@ -2517,13 +2551,13 @@
         },
         "citation_balance_grants_authority": false,
         "content_distinctiveness": {
-          "tokens": 3563,
-          "type_token_ratio": 0.1855,
-          "prose_sentences": 81,
-          "distinct_prose_sentences": 81,
+          "tokens": 3552,
+          "type_token_ratio": 0.1861,
+          "prose_sentences": 82,
+          "distinct_prose_sentences": 82,
           "worst_repeated_sentence": "upfront costs and payback depend on system size  roof  tariff and installer quote  the table does not assume a universal battery price highlight solar only opti",
           "worst_repeat_count": 1,
-          "repeated_span_token_share": 0.1855,
+          "repeated_span_token_share": 0.1861,
           "judged": true,
           "filler_suspect": false
         },
@@ -2532,7 +2566,7 @@
       }
     },
     "solar_panels_and_home_batteries_fo_ab6768_how_solar_and_batteries_work_43db30": {
-      "fingerprint": "d9cbdf1272bb02b014c6569f2031d7437683e8c94550635f03688e081b7afc83",
+      "fingerprint": "bf5d9027919f518ba92e33d93b2adf0f06b0e797517216cc107c296be842bd7f",
       "fingerprint_debug": {
         "version": 10,
         "base_name": "solar_panels_and_home_batteries_fo_ab6768_how_solar_and_batteries_work_43db30",
@@ -2548,7 +2582,7 @@
         "settings_hash": "721f9422f2da5e14d3b500236ac8c149f82a1923faec4482aabbc5588040dc3f",
         "dependency_count": 12,
         "dependencies": {
-          "solar_panels_and_home_batteries_fo_ab6768_how_solar_and_batteries_work_43db30.md": "92a4254369c75a142479710d5c7207f49e5d98a5fbd03cb1e0af6d089386042a",
+          "solar_panels_and_home_batteries_fo_ab6768_how_solar_and_batteries_work_43db30.md": "137693985638137bf48eb34632aa8dbb1ca93991ed285d46b9238ae7ced8bb4b",
           "solar_panels_and_home_batteries_fo_ab6768_how_solar_and_batteries_work_43db30.manifest.json": "58eee68268a4d85a7fc9b3521b2304006b99f27a9fa0e78a2a1ffce4e54c21ed",
           "solar_panels_and_home_batteries_fo_ab6768_how_solar_and_batteries_work_43db30_sources_panel.json": "100626600307bbf737556216e66ef6869f3d3d1154c404bd92c33f10788f05ac",
           "solar_panels_and_home_batteries_fo_ab6768_how_solar_and_batteries_work_43db30_metadata.json": "d5c71865037eea9c39267e952642c554230e459c8cbe97a34a678f2767d9b38d",
@@ -2563,16 +2597,16 @@
         }
       },
       "output_page": "pages/solar_panels_and_home_batteries_fo_ab6768_how_solar_and_batteries_work_43db30.md",
-      "artifact_sha256": "8eb7db6787bdfbe3553ab70fffc416228265f7c2d17e943f1a80dd060474f989",
+      "artifact_sha256": "0a79e51bca2b3e6ab5cae038f7c0679d20570339d634f6c62987b7f390b03adb",
       "quality_record": {
         "basename": "solar_panels_and_home_batteries_fo_ab6768_how_solar_and_batteries_work_43db30",
         "title": "How solar panels and home batteries work in a UK home",
         "permalink": "/how-solar-panels-and-home-batteries-work/",
-        "word_count": 3605,
+        "word_count": 3580,
         "word_count_source": "joined_page_body_lines_visible_text",
-        "word_count_input_sha256": "9de4519078a6f33e7a1329921caf25b9f69658113a70b94d7d1bf6e227c6001e",
-        "char_count": 47922,
-        "readability_grade": 18.73720165652468,
+        "word_count_input_sha256": "baa28ff6b0c49610b0dda8691bddf145777441e76afc9d305b279a2032f9347f",
+        "char_count": 47814,
+        "readability_grade": 18.692159121530583,
         "line_count": 85,
         "heading_count": 8,
         "h2_count": 8,
@@ -2591,11 +2625,11 @@
         "untracked_book_cards_suppressed": 0,
         "ebay_listing_card_count": 0,
         "affiliate_search_block_count": 0,
-        "conclusion_sentence_count": 65,
+        "conclusion_sentence_count": 66,
         "conclusion_repeats_introduction": false,
         "conclusion_repeats_earlier_prose": true,
-        "conclusion_intro_jaccard": 0.044,
-        "conclusion_lexical_yield": 159,
+        "conclusion_intro_jaccard": 0.052,
+        "conclusion_lexical_yield": 155,
         "conclusion_synthesis_marked": false,
         "conclusion_uncertainty_marked": false,
         "conclusion_certainty_marked": false,
@@ -2609,11 +2643,11 @@
         "source_conflict_sentences_below_floor": 5,
         "source_conflict_conflict_signals_below_floor": 0,
         "source_labels_outside_conflict_sentences": 2,
-        "markup_spans_removed": 473,
-        "markup_chars_removed": 21089,
+        "markup_spans_removed": 475,
+        "markup_chars_removed": 21114,
         "source_conflict_uncertainty_marked_count": 0,
         "source_conflict_uncertainty_hedges_outside_count": 0,
-        "surface_chars_removed": 30844,
+        "surface_chars_removed": 30574,
         "reference_block_sentences_removed": 56,
         "reference_block_source_labels_removed": 0,
         "doi_destinations_checked": 0,
@@ -2627,13 +2661,13 @@
         "commercial_landing_marker": false,
         "commercial_unit_count": 0,
         "commercial_unit_density_per_1k": 0.0,
-        "commercial_word_count": 3605,
+        "commercial_word_count": 3580,
         "measurement": "measured_clear",
         "measurement_reason": "",
         "density_word_count_basis": {
           "field": "commercial_word_count",
           "source": "count_visible_words",
-          "raw_word_count": 3605
+          "raw_word_count": 3580
         },
         "density_unit_count_basis": {
           "field": "commercial_unit_count",
@@ -2643,7 +2677,7 @@
         "selected_youtube_video_count": 3,
         "selected_youtube_video_ids": [
           "EYeHB3CC9L8",
-          "C5uTWDH4bb8",
+          "HLsz18oXEgo",
           "e3QvXI9s-Rg"
         ],
         "selected_youtube_videos": [
@@ -2677,8 +2711,8 @@
             "region_restricted_us_uk": false
           },
           {
-            "vid_id": "C5uTWDH4bb8",
-            "title": "STOP Buying HUGE Home Batteries Until You Watch This | Sigenergy SigenStor Review 2026",
+            "vid_id": "HLsz18oXEgo",
+            "title": "100W Flexible Vs 100W Rigid Solar Panels | Don't Buy Until You Watch!",
             "source_kind": "panel_main",
             "origin": "public_youtube_search_fallback",
             "selection_score": 1.95,
@@ -2702,7 +2736,7 @@
             "exact_focus_title_overlap": 2,
             "exact_focus_token_count": 11,
             "focus_overlap": 2,
-            "article_overlap": 8,
+            "article_overlap": 7,
             "fallback_reason": "",
             "fallback_display_mode": "",
             "region_restricted_us_uk": false
@@ -2822,10 +2856,10 @@
         },
         "citation_balance_grants_authority": false,
         "content_distinctiveness": {
-          "tokens": 3900,
-          "type_token_ratio": 0.1974,
-          "prose_sentences": 98,
-          "distinct_prose_sentences": 97,
+          "tokens": 3905,
+          "type_token_ratio": 0.1964,
+          "prose_sentences": 102,
+          "distinct_prose_sentences": 101,
           "worst_repeated_sentence": "verdict a rooftop solar pv system is the core generator  a home battery is an optional time shifting device  not a second source of electricity recommendation s",
           "worst_repeat_count": 1,
           "repeated_span_token_share": 0.0351,
@@ -2837,7 +2871,7 @@
       }
     },
     "solar_panels_and_home_batteries_fo_ab6768_flats_renters_and_leaseholders_99c8e7": {
-      "fingerprint": "c98d47d27d70a5eeb3fd25b186971234d87cd12accc39efa22f1d31f87d5335a",
+      "fingerprint": "88551ed33b465ae909decffebc4425e77a8b4b483faa59e4d187270d1cd4e9c3",
       "fingerprint_debug": {
         "version": 10,
         "base_name": "solar_panels_and_home_batteries_fo_ab6768_flats_renters_and_leaseholders_99c8e7",
@@ -2853,7 +2887,7 @@
         "settings_hash": "721f9422f2da5e14d3b500236ac8c149f82a1923faec4482aabbc5588040dc3f",
         "dependency_count": 12,
         "dependencies": {
-          "solar_panels_and_home_batteries_fo_ab6768_flats_renters_and_leaseholders_99c8e7.md": "b7ec219566856afd9023cb9509eae231a2830923e6c04cf3acab6a7a7f6b5035",
+          "solar_panels_and_home_batteries_fo_ab6768_flats_renters_and_leaseholders_99c8e7.md": "8ce9f4d9aab95047bf4e2d1df7873e4675c51919f74b91fd2aaa70d0975df331",
           "solar_panels_and_home_batteries_fo_ab6768_flats_renters_and_leaseholders_99c8e7.manifest.json": "6d10683922a7bd029ac1adece4e7be2ca045db47a7e0a71d9ab55463cef94f93",
           "solar_panels_and_home_batteries_fo_ab6768_flats_renters_and_leaseholders_99c8e7_sources_panel.json": "100626600307bbf737556216e66ef6869f3d3d1154c404bd92c33f10788f05ac",
           "solar_panels_and_home_batteries_fo_ab6768_flats_renters_and_leaseholders_99c8e7_metadata.json": "0079aec07f504184ccfa9358e58430440af59ccd7d011c22f3d4b9e3e68a2836",
@@ -2868,16 +2902,16 @@
         }
       },
       "output_page": "pages/solar_panels_and_home_batteries_fo_ab6768_flats_renters_and_leaseholders_99c8e7.md",
-      "artifact_sha256": "b310407ffbf0ff06488df753bf3887abbd21ce0fc7ef73bbed2ac02d4e475dd6",
+      "artifact_sha256": "18fd262884682fe4a8a8f07f96d95230fd32bb9c166eebe429646fa64ffbb6c3",
       "quality_record": {
         "basename": "solar_panels_and_home_batteries_fo_ab6768_flats_renters_and_leaseholders_99c8e7",
         "title": "Solar and batteries for flats, renters, leaseholders",
         "permalink": "/solar-and-batteries-for-flats-renters/",
-        "word_count": 4110,
+        "word_count": 4080,
         "word_count_source": "joined_page_body_lines_visible_text",
-        "word_count_input_sha256": "5c8799204731a2de0a95c355d9655e92f0ac8c0f4565550b7f4f52a5af54b347",
-        "char_count": 53777,
-        "readability_grade": 19.427062628332298,
+        "word_count_input_sha256": "dd9f32912b7bc8f97ae7327b92fabe713aa5f28612ce5721ec82eadf8d09e7c1",
+        "char_count": 53703,
+        "readability_grade": 19.421603299998214,
         "line_count": 104,
         "heading_count": 9,
         "h2_count": 9,
@@ -2896,11 +2930,11 @@
         "untracked_book_cards_suppressed": 0,
         "ebay_listing_card_count": 0,
         "affiliate_search_block_count": 0,
-        "conclusion_sentence_count": 65,
+        "conclusion_sentence_count": 66,
         "conclusion_repeats_introduction": false,
         "conclusion_repeats_earlier_prose": true,
-        "conclusion_intro_jaccard": 0.092,
-        "conclusion_lexical_yield": 120,
+        "conclusion_intro_jaccard": 0.109,
+        "conclusion_lexical_yield": 128,
         "conclusion_synthesis_marked": false,
         "conclusion_uncertainty_marked": false,
         "conclusion_certainty_marked": false,
@@ -2914,11 +2948,11 @@
         "source_conflict_sentences_below_floor": 4,
         "source_conflict_conflict_signals_below_floor": 0,
         "source_labels_outside_conflict_sentences": 2,
-        "markup_spans_removed": 489,
-        "markup_chars_removed": 23264,
+        "markup_spans_removed": 491,
+        "markup_chars_removed": 23287,
         "source_conflict_uncertainty_marked_count": 0,
         "source_conflict_uncertainty_hedges_outside_count": 1,
-        "surface_chars_removed": 34143,
+        "surface_chars_removed": 33903,
         "reference_block_sentences_removed": 51,
         "reference_block_source_labels_removed": 0,
         "doi_destinations_checked": 0,
@@ -2932,13 +2966,13 @@
         "commercial_landing_marker": false,
         "commercial_unit_count": 0,
         "commercial_unit_density_per_1k": 0.0,
-        "commercial_word_count": 4110,
+        "commercial_word_count": 4080,
         "measurement": "measured_clear",
         "measurement_reason": "",
         "density_word_count_basis": {
           "field": "commercial_word_count",
           "source": "count_visible_words",
-          "raw_word_count": 4110
+          "raw_word_count": 4080
         },
         "density_unit_count_basis": {
           "field": "commercial_unit_count",
@@ -2948,7 +2982,7 @@
         "selected_youtube_video_count": 3,
         "selected_youtube_video_ids": [
           "EYeHB3CC9L8",
-          "C5uTWDH4bb8",
+          "HLsz18oXEgo",
           "e3QvXI9s-Rg"
         ],
         "selected_youtube_videos": [
@@ -2982,8 +3016,8 @@
             "region_restricted_us_uk": false
           },
           {
-            "vid_id": "C5uTWDH4bb8",
-            "title": "STOP Buying HUGE Home Batteries Until You Watch This | Sigenergy SigenStor Review 2026",
+            "vid_id": "HLsz18oXEgo",
+            "title": "100W Flexible Vs 100W Rigid Solar Panels | Don't Buy Until You Watch!",
             "source_kind": "panel_main",
             "origin": "public_youtube_search_fallback",
             "selection_score": 1.95,
@@ -3007,7 +3041,7 @@
             "exact_focus_title_overlap": 2,
             "exact_focus_token_count": 12,
             "focus_overlap": 2,
-            "article_overlap": 9,
+            "article_overlap": 8,
             "fallback_reason": "",
             "fallback_display_mode": "",
             "region_restricted_us_uk": false
@@ -3123,10 +3157,10 @@
         },
         "citation_balance_grants_authority": false,
         "content_distinctiveness": {
-          "tokens": 4414,
-          "type_token_ratio": 0.1817,
-          "prose_sentences": 105,
-          "distinct_prose_sentences": 105,
+          "tokens": 4417,
+          "type_token_ratio": 0.1816,
+          "prose_sentences": 108,
+          "distinct_prose_sentences": 108,
           "worst_repeated_sentence": "only pursue rooftop solar if the freeholder or landlord leads it and shared metering and export arrangements are settled best for flat owners and renters with a",
           "worst_repeat_count": 1,
           "repeated_span_token_share": 0.0521,
@@ -3138,7 +3172,7 @@
       }
     },
     "solar_panels_and_home_batteries_fo_ab6768_grants_vat_and_export_payments_480d3b": {
-      "fingerprint": "84bcb093b53de1c8f67464e2018cfdfd873b819e958ec664c4580c2042d69cda",
+      "fingerprint": "4e94c8112b6bfe6acee104607bca4ad6a85df84ae20ed59d22f36613b4569015",
       "fingerprint_debug": {
         "version": 10,
         "base_name": "solar_panels_and_home_batteries_fo_ab6768_grants_vat_and_export_payments_480d3b",
@@ -3154,7 +3188,7 @@
         "settings_hash": "721f9422f2da5e14d3b500236ac8c149f82a1923faec4482aabbc5588040dc3f",
         "dependency_count": 12,
         "dependencies": {
-          "solar_panels_and_home_batteries_fo_ab6768_grants_vat_and_export_payments_480d3b.md": "88964d84a93858402f7b5c2d397d8b23b547759f9e71baac08604a7d90184225",
+          "solar_panels_and_home_batteries_fo_ab6768_grants_vat_and_export_payments_480d3b.md": "67a70c395162b59e910fcb1d884f55c7c09248cf68f0480c7f8acafed2b01dae",
           "solar_panels_and_home_batteries_fo_ab6768_grants_vat_and_export_payments_480d3b.manifest.json": "868486a01eaa372caca518b5cfecca1f4ebf220920993638426913d793be8e79",
           "solar_panels_and_home_batteries_fo_ab6768_grants_vat_and_export_payments_480d3b_sources_panel.json": "100626600307bbf737556216e66ef6869f3d3d1154c404bd92c33f10788f05ac",
           "solar_panels_and_home_batteries_fo_ab6768_grants_vat_and_export_payments_480d3b_metadata.json": "7df78d8c37a11fe11bb1fec0700f8444e025bb3a5b557e159277cbdd3da1ab2b",
@@ -3169,16 +3203,16 @@
         }
       },
       "output_page": "pages/solar_panels_and_home_batteries_fo_ab6768_grants_vat_and_export_payments_480d3b.md",
-      "artifact_sha256": "ea54b40e0bed00a2beb07638ce899af9e784b37f1c0ae50c04eb1d3457c1278a",
+      "artifact_sha256": "b45008ea38e7cede5deacf45fa6f2924c4bbd4d903ba97db06d6898b567b456e",
       "quality_record": {
         "basename": "solar_panels_and_home_batteries_fo_ab6768_grants_vat_and_export_payments_480d3b",
         "title": "Grants, VAT relief and export payments for solar 2026",
         "permalink": "/grants-vat-relief-and-export-payments/",
-        "word_count": 3747,
+        "word_count": 3751,
         "word_count_source": "joined_page_body_lines_visible_text",
-        "word_count_input_sha256": "f3399ebc3c04f612aad2e89e519475c2a4fde2cecb2aede5680c9cec67a44f77",
-        "char_count": 40016,
-        "readability_grade": 21.68731474032359,
+        "word_count_input_sha256": "5fbd7f54822649f579ba89dfbf2cd3336751218e4c7b81fc732b91354391d622",
+        "char_count": 40161,
+        "readability_grade": 21.76777370319986,
         "line_count": 93,
         "heading_count": 8,
         "h2_count": 8,
@@ -3197,11 +3231,11 @@
         "untracked_book_cards_suppressed": 0,
         "ebay_listing_card_count": 0,
         "affiliate_search_block_count": 0,
-        "conclusion_sentence_count": 64,
+        "conclusion_sentence_count": 65,
         "conclusion_repeats_introduction": false,
         "conclusion_repeats_earlier_prose": true,
-        "conclusion_intro_jaccard": 0.082,
-        "conclusion_lexical_yield": 98,
+        "conclusion_intro_jaccard": 0.11,
+        "conclusion_lexical_yield": 91,
         "conclusion_synthesis_marked": false,
         "conclusion_uncertainty_marked": false,
         "conclusion_certainty_marked": false,
@@ -3215,11 +3249,11 @@
         "source_conflict_sentences_below_floor": 6,
         "source_conflict_conflict_signals_below_floor": 0,
         "source_labels_outside_conflict_sentences": 2,
-        "markup_spans_removed": 311,
-        "markup_chars_removed": 12285,
+        "markup_spans_removed": 313,
+        "markup_chars_removed": 12332,
         "source_conflict_uncertainty_marked_count": 0,
         "source_conflict_uncertainty_hedges_outside_count": 0,
-        "surface_chars_removed": 18634,
+        "surface_chars_removed": 18612,
         "reference_block_sentences_removed": 36,
         "reference_block_source_labels_removed": 0,
         "doi_destinations_checked": 0,
@@ -3233,13 +3267,13 @@
         "commercial_landing_marker": false,
         "commercial_unit_count": 0,
         "commercial_unit_density_per_1k": 0.0,
-        "commercial_word_count": 3747,
+        "commercial_word_count": 3751,
         "measurement": "measured_clear",
         "measurement_reason": "",
         "density_word_count_basis": {
           "field": "commercial_word_count",
           "source": "count_visible_words",
-          "raw_word_count": 3747
+          "raw_word_count": 3751
         },
         "density_unit_count_basis": {
           "field": "commercial_unit_count",
@@ -3249,7 +3283,7 @@
         "selected_youtube_video_count": 3,
         "selected_youtube_video_ids": [
           "EYeHB3CC9L8",
-          "C5uTWDH4bb8",
+          "HLsz18oXEgo",
           "e3QvXI9s-Rg"
         ],
         "selected_youtube_videos": [
@@ -3283,8 +3317,8 @@
             "region_restricted_us_uk": false
           },
           {
-            "vid_id": "C5uTWDH4bb8",
-            "title": "STOP Buying HUGE Home Batteries Until You Watch This | Sigenergy SigenStor Review 2026",
+            "vid_id": "HLsz18oXEgo",
+            "title": "100W Flexible Vs 100W Rigid Solar Panels | Don't Buy Until You Watch!",
             "source_kind": "panel_main",
             "origin": "public_youtube_search_fallback",
             "selection_score": 1.95,
@@ -3308,7 +3342,7 @@
             "exact_focus_title_overlap": 2,
             "exact_focus_token_count": 13,
             "focus_overlap": 2,
-            "article_overlap": 8,
+            "article_overlap": 7,
             "fallback_reason": "",
             "fallback_display_mode": "",
             "region_restricted_us_uk": false
@@ -3438,13 +3472,13 @@
         },
         "citation_balance_grants_authority": false,
         "content_distinctiveness": {
-          "tokens": 3916,
-          "type_token_ratio": 0.2045,
-          "prose_sentences": 99,
-          "distinct_prose_sentences": 98,
+          "tokens": 3935,
+          "type_token_ratio": 0.203,
+          "prose_sentences": 101,
+          "distinct_prose_sentences": 100,
           "worst_repeated_sentence": "rates vary by supplier and change over time  the evidence available for this page did not verify current per kwh figures  so confirm rates  contract length and ",
           "worst_repeat_count": 1,
-          "repeated_span_token_share": 0.1793,
+          "repeated_span_token_share": 0.1784,
           "judged": true,
           "filler_suspect": false
         },
@@ -3453,7 +3487,7 @@
       }
     },
     "solar_panels_and_home_batteries_fo_ab6768_ev_owners_and_time_of_use_tariffs_4838dd": {
-      "fingerprint": "b44f29c830231be9f18a6fa19b9112c93b00f3b143a3f47f956d7e8e59e489cf",
+      "fingerprint": "2095a784a8aeca3840de9efaa09d5452d8e1c034330b3eddceba50f2bab4b808",
       "fingerprint_debug": {
         "version": 10,
         "base_name": "solar_panels_and_home_batteries_fo_ab6768_ev_owners_and_time_of_use_tariffs_4838dd",
@@ -3469,7 +3503,7 @@
         "settings_hash": "721f9422f2da5e14d3b500236ac8c149f82a1923faec4482aabbc5588040dc3f",
         "dependency_count": 12,
         "dependencies": {
-          "solar_panels_and_home_batteries_fo_ab6768_ev_owners_and_time_of_use_tariffs_4838dd.md": "1b418dd6a66f404206748aa9fdc60ee3124174407adf436e6fd1bff5b8d4ffa1",
+          "solar_panels_and_home_batteries_fo_ab6768_ev_owners_and_time_of_use_tariffs_4838dd.md": "0e156fba3b5e9b434752f417be5fcf551e64ec9243f2c5106efc3de097ac181f",
           "solar_panels_and_home_batteries_fo_ab6768_ev_owners_and_time_of_use_tariffs_4838dd.manifest.json": "508ed783590fb1601013675e033183a1294d0615368db4f07fcd221c4da327d0",
           "solar_panels_and_home_batteries_fo_ab6768_ev_owners_and_time_of_use_tariffs_4838dd_sources_panel.json": "100626600307bbf737556216e66ef6869f3d3d1154c404bd92c33f10788f05ac",
           "solar_panels_and_home_batteries_fo_ab6768_ev_owners_and_time_of_use_tariffs_4838dd_metadata.json": "60188f744973fbf7bd81db0237d6ebd2fba2c00824ede7def33bdfa1796fe5c1",
@@ -3484,16 +3518,16 @@
         }
       },
       "output_page": "pages/solar_panels_and_home_batteries_fo_ab6768_ev_owners_and_time_of_use_tariffs_4838dd.md",
-      "artifact_sha256": "b2ee2c03fc040852ccb72532181e07ee1871448ef965fc6815d1d189dae584f6",
+      "artifact_sha256": "04be3bcbf31b169d60c851c3346c824c69f7055d1965b875bcc4f18a23276923",
       "quality_record": {
         "basename": "solar_panels_and_home_batteries_fo_ab6768_ev_owners_and_time_of_use_tariffs_4838dd",
         "title": "EV owners, time of use tariffs and home batteries",
         "permalink": "/ev-owners-and-smart-tariffs/",
-        "word_count": 3908,
+        "word_count": 3888,
         "word_count_source": "joined_page_body_lines_visible_text",
-        "word_count_input_sha256": "e99fd7dd73819c1d823ac3679dbcdabb23d44b9d512c33b40ba8956b40cafcb8",
-        "char_count": 45883,
-        "readability_grade": 22.57937106918239,
+        "word_count_input_sha256": "a72feed8a9f8677622e12e1ea8bacbb44e7bc1b9a54fc04f290198c02f04b7d9",
+        "char_count": 45797,
+        "readability_grade": 22.55347211781363,
         "line_count": 100,
         "heading_count": 9,
         "h2_count": 9,
@@ -3512,11 +3546,11 @@
         "untracked_book_cards_suppressed": 0,
         "ebay_listing_card_count": 0,
         "affiliate_search_block_count": 0,
-        "conclusion_sentence_count": 68,
+        "conclusion_sentence_count": 69,
         "conclusion_repeats_introduction": false,
         "conclusion_repeats_earlier_prose": true,
-        "conclusion_intro_jaccard": 0.17,
-        "conclusion_lexical_yield": 100,
+        "conclusion_intro_jaccard": 0.167,
+        "conclusion_lexical_yield": 96,
         "conclusion_synthesis_marked": false,
         "conclusion_uncertainty_marked": false,
         "conclusion_certainty_marked": false,
@@ -3531,10 +3565,10 @@
         "source_conflict_conflict_signals_below_floor": 0,
         "source_labels_outside_conflict_sentences": 2,
         "markup_spans_removed": 379,
-        "markup_chars_removed": 17311,
+        "markup_chars_removed": 17287,
         "source_conflict_uncertainty_marked_count": 0,
         "source_conflict_uncertainty_hedges_outside_count": 0,
-        "surface_chars_removed": 25778,
+        "surface_chars_removed": 25532,
         "reference_block_sentences_removed": 27,
         "reference_block_source_labels_removed": 0,
         "doi_destinations_checked": 0,
@@ -3548,13 +3582,13 @@
         "commercial_landing_marker": false,
         "commercial_unit_count": 0,
         "commercial_unit_density_per_1k": 0.0,
-        "commercial_word_count": 3908,
+        "commercial_word_count": 3888,
         "measurement": "measured_clear",
         "measurement_reason": "",
         "density_word_count_basis": {
           "field": "commercial_word_count",
           "source": "count_visible_words",
-          "raw_word_count": 3908
+          "raw_word_count": 3888
         },
         "density_unit_count_basis": {
           "field": "commercial_unit_count",
@@ -3564,8 +3598,8 @@
         "selected_youtube_video_count": 3,
         "selected_youtube_video_ids": [
           "EYeHB3CC9L8",
-          "e3QvXI9s-Rg",
-          "C5uTWDH4bb8"
+          "HLsz18oXEgo",
+          "e3QvXI9s-Rg"
         ],
         "selected_youtube_videos": [
           {
@@ -3598,6 +3632,37 @@
             "region_restricted_us_uk": false
           },
           {
+            "vid_id": "HLsz18oXEgo",
+            "title": "100W Flexible Vs 100W Rigid Solar Panels | Don't Buy Until You Watch!",
+            "source_kind": "panel_main",
+            "origin": "public_youtube_search_fallback",
+            "selection_score": 1.95,
+            "selection_adjusted_score": 1.95,
+            "selection_score_breakdown": {
+              "source": 1.8,
+              "relevance": 3.6,
+              "relevance_floor": -3.45,
+              "popularity": 0.0,
+              "channel": 0.0,
+              "age": 0.0,
+              "duration": 0.0,
+              "language": 0.0,
+              "editorial_quality": 0.0,
+              "traction_floor": 0.0
+            },
+            "relevance_floor_flags": [
+              "partial_focus_title_match"
+            ],
+            "editorial_quality_flags": [],
+            "exact_focus_title_overlap": 2,
+            "exact_focus_token_count": 13,
+            "focus_overlap": 2,
+            "article_overlap": 7,
+            "fallback_reason": "",
+            "fallback_display_mode": "",
+            "region_restricted_us_uk": false
+          },
+          {
             "vid_id": "e3QvXI9s-Rg",
             "title": "Home Battery Storage - What They Don't Want You to Know",
             "source_kind": "panel_main",
@@ -3624,37 +3689,6 @@
             "exact_focus_token_count": 13,
             "focus_overlap": 1,
             "article_overlap": 8,
-            "fallback_reason": "",
-            "fallback_display_mode": "",
-            "region_restricted_us_uk": false
-          },
-          {
-            "vid_id": "C5uTWDH4bb8",
-            "title": "STOP Buying HUGE Home Batteries Until You Watch This | Sigenergy SigenStor Review 2026",
-            "source_kind": "panel_main",
-            "origin": "public_youtube_search_fallback",
-            "selection_score": 1.95,
-            "selection_adjusted_score": 1.95,
-            "selection_score_breakdown": {
-              "source": 1.8,
-              "relevance": 3.6,
-              "relevance_floor": -3.45,
-              "popularity": 0.0,
-              "channel": 0.0,
-              "age": 0.0,
-              "duration": 0.0,
-              "language": 0.0,
-              "editorial_quality": 0.0,
-              "traction_floor": 0.0
-            },
-            "relevance_floor_flags": [
-              "partial_focus_title_match"
-            ],
-            "editorial_quality_flags": [],
-            "exact_focus_title_overlap": 2,
-            "exact_focus_token_count": 13,
-            "focus_overlap": 2,
-            "article_overlap": 9,
             "fallback_reason": "",
             "fallback_display_mode": "",
             "region_restricted_us_uk": false
@@ -3752,13 +3786,13 @@
         },
         "citation_balance_grants_authority": false,
         "content_distinctiveness": {
-          "tokens": 4118,
-          "type_token_ratio": 0.1855,
-          "prose_sentences": 105,
-          "distinct_prose_sentences": 99,
+          "tokens": 4120,
+          "type_token_ratio": 0.184,
+          "prose_sentences": 109,
+          "distinct_prose_sentences": 103,
           "worst_repeated_sentence": "the evidence available for this page did not verify 2026 per kwh rates  confirm off peak windows  rates  export terms and eligibility with the supplier before s",
           "worst_repeat_count": 1,
-          "repeated_span_token_share": 0.1676,
+          "repeated_span_token_share": 0.1675,
           "judged": true,
           "filler_suspect": false
         },
@@ -3767,7 +3801,7 @@
       }
     },
     "solar_panels_and_home_batteries_fo_ab6768_battery_lifespan_safety_and_mainte_71930b": {
-      "fingerprint": "168238f45bfb88ce1eed4b50c0b6901efe13e125662e1ef8f76880e69107b5c2",
+      "fingerprint": "007e2ec1c40a7ae954461260e1d8a2f3e1ee39d65d227e17775b8f047be2e0f6",
       "fingerprint_debug": {
         "version": 10,
         "base_name": "solar_panels_and_home_batteries_fo_ab6768_battery_lifespan_safety_and_mainte_71930b",
@@ -3783,7 +3817,7 @@
         "settings_hash": "721f9422f2da5e14d3b500236ac8c149f82a1923faec4482aabbc5588040dc3f",
         "dependency_count": 12,
         "dependencies": {
-          "solar_panels_and_home_batteries_fo_ab6768_battery_lifespan_safety_and_mainte_71930b.md": "81faecdd5ee1391ecae6f7b22c614f998487b3ec9884296ab6d7d048cac1efc0",
+          "solar_panels_and_home_batteries_fo_ab6768_battery_lifespan_safety_and_mainte_71930b.md": "14f5a97000f8fb66a7ad771f82d7de9cd5bd4b71ccc71ec8799d42386e09be45",
           "solar_panels_and_home_batteries_fo_ab6768_battery_lifespan_safety_and_mainte_71930b.manifest.json": "7b6a4084031bcc1b425854258bb349dc683da87d374359f43bad1d14247efb2b",
           "solar_panels_and_home_batteries_fo_ab6768_battery_lifespan_safety_and_mainte_71930b_sources_panel.json": "100626600307bbf737556216e66ef6869f3d3d1154c404bd92c33f10788f05ac",
           "solar_panels_and_home_batteries_fo_ab6768_battery_lifespan_safety_and_mainte_71930b_metadata.json": "7094a4c5acb71e6a296068c37e4fc13dbb966875cc37d9e295aa640e5b72ec4e",
@@ -3798,16 +3832,16 @@
         }
       },
       "output_page": "pages/solar_panels_and_home_batteries_fo_ab6768_battery_lifespan_safety_and_mainte_71930b.md",
-      "artifact_sha256": "4c069552dd61661f51d30495238d2abf10e613213bd8bc92f83bc238c2dee9ee",
+      "artifact_sha256": "30e6b82d781d13cc99aec428ddb003735fefc9bfd1f9e1f3c20464bc63f54a20",
       "quality_record": {
         "basename": "solar_panels_and_home_batteries_fo_ab6768_battery_lifespan_safety_and_mainte_71930b",
         "title": "Home battery lifespan, degradation and safety in 2026",
         "permalink": "/home-battery-lifespan-degradation/",
-        "word_count": 4416,
+        "word_count": 4392,
         "word_count_source": "joined_page_body_lines_visible_text",
-        "word_count_input_sha256": "53a8ca3926e600e39dab0c9524c6559f4e05b5e67a56f69bbf7677588d69ae96",
-        "char_count": 56511,
-        "readability_grade": 19.51156856288942,
+        "word_count_input_sha256": "f05db96035224b2fc1c1366107c5d617a9ffb5a0c23b454897aa8f8126a1f235",
+        "char_count": 56469,
+        "readability_grade": 19.489802394982906,
         "line_count": 109,
         "heading_count": 8,
         "h2_count": 8,
@@ -3826,11 +3860,11 @@
         "untracked_book_cards_suppressed": 0,
         "ebay_listing_card_count": 0,
         "affiliate_search_block_count": 0,
-        "conclusion_sentence_count": 74,
+        "conclusion_sentence_count": 75,
         "conclusion_repeats_introduction": false,
         "conclusion_repeats_earlier_prose": true,
-        "conclusion_intro_jaccard": 0.036,
-        "conclusion_lexical_yield": 165,
+        "conclusion_intro_jaccard": 0.042,
+        "conclusion_lexical_yield": 167,
         "conclusion_synthesis_marked": false,
         "conclusion_uncertainty_marked": false,
         "conclusion_certainty_marked": false,
@@ -3844,11 +3878,11 @@
         "source_conflict_sentences_below_floor": 8,
         "source_conflict_conflict_signals_below_floor": 0,
         "source_labels_outside_conflict_sentences": 2,
-        "markup_spans_removed": 499,
-        "markup_chars_removed": 21959,
+        "markup_spans_removed": 501,
+        "markup_chars_removed": 21987,
         "source_conflict_uncertainty_marked_count": 1,
         "source_conflict_uncertainty_hedges_outside_count": 1,
-        "surface_chars_removed": 31979,
+        "surface_chars_removed": 31773,
         "reference_block_sentences_removed": 82,
         "reference_block_source_labels_removed": 0,
         "doi_destinations_checked": 0,
@@ -3862,13 +3896,13 @@
         "commercial_landing_marker": false,
         "commercial_unit_count": 0,
         "commercial_unit_density_per_1k": 0.0,
-        "commercial_word_count": 4416,
+        "commercial_word_count": 4392,
         "measurement": "measured_clear",
         "measurement_reason": "",
         "density_word_count_basis": {
           "field": "commercial_word_count",
           "source": "count_visible_words",
-          "raw_word_count": 4416
+          "raw_word_count": 4392
         },
         "density_unit_count_basis": {
           "field": "commercial_unit_count",
@@ -3878,8 +3912,8 @@
         "selected_youtube_video_count": 3,
         "selected_youtube_video_ids": [
           "EYeHB3CC9L8",
-          "e3QvXI9s-Rg",
-          "C5uTWDH4bb8"
+          "HLsz18oXEgo",
+          "e3QvXI9s-Rg"
         ],
         "selected_youtube_videos": [
           {
@@ -3912,8 +3946,8 @@
             "region_restricted_us_uk": false
           },
           {
-            "vid_id": "e3QvXI9s-Rg",
-            "title": "Home Battery Storage - What They Don't Want You to Know",
+            "vid_id": "HLsz18oXEgo",
+            "title": "100W Flexible Vs 100W Rigid Solar Panels | Don't Buy Until You Watch!",
             "source_kind": "panel_main",
             "origin": "public_youtube_search_fallback",
             "selection_score": 1.95,
@@ -3943,8 +3977,8 @@
             "region_restricted_us_uk": false
           },
           {
-            "vid_id": "C5uTWDH4bb8",
-            "title": "STOP Buying HUGE Home Batteries Until You Watch This | Sigenergy SigenStor Review 2026",
+            "vid_id": "e3QvXI9s-Rg",
+            "title": "Home Battery Storage - What They Don't Want You to Know",
             "source_kind": "panel_main",
             "origin": "public_youtube_search_fallback",
             "selection_score": 1.95,
@@ -3968,7 +4002,7 @@
             "exact_focus_title_overlap": 2,
             "exact_focus_token_count": 13,
             "focus_overlap": 2,
-            "article_overlap": 8,
+            "article_overlap": 6,
             "fallback_reason": "",
             "fallback_display_mode": "",
             "region_restricted_us_uk": false
@@ -4045,13 +4079,13 @@
         },
         "citation_balance_grants_authority": false,
         "content_distinctiveness": {
-          "tokens": 4774,
-          "type_token_ratio": 0.2158,
-          "prose_sentences": 120,
-          "distinct_prose_sentences": 118,
+          "tokens": 4782,
+          "type_token_ratio": 0.2166,
+          "prose_sentences": 123,
+          "distinct_prose_sentences": 121,
           "worst_repeated_sentence": "values describe general characteristics  the specific warranty  cycle count and safety documents must come from the individual product datasheet highlight lfp  ",
           "worst_repeat_count": 1,
-          "repeated_span_token_share": 0.1154,
+          "repeated_span_token_share": 0.1152,
           "judged": true,
           "filler_suspect": false
         },
@@ -4060,7 +4094,7 @@
       }
     },
     "solar_panels_and_home_batteries_fo_ab6768_the_big_picture_how_solar_panels_a_342c25": {
-      "fingerprint": "1e66665bf8ceb82d4f1f72114b76314269d3d82863791618cb92a5f5790e505d",
+      "fingerprint": "3e2c68e51376c42630dbcfc9d527b199dfe1274af6447741fdd668257283d3c5",
       "fingerprint_debug": {
         "version": 10,
         "base_name": "solar_panels_and_home_batteries_fo_ab6768_the_big_picture_how_solar_panels_a_342c25",
@@ -4076,7 +4110,7 @@
         "settings_hash": "721f9422f2da5e14d3b500236ac8c149f82a1923faec4482aabbc5588040dc3f",
         "dependency_count": 16,
         "dependencies": {
-          "solar_panels_and_home_batteries_fo_ab6768_the_big_picture_how_solar_panels_a_342c25.md": "590553c56ce819b1e59f2295aaeb0c32598a46a97f29ca07b17046706f9a23bc",
+          "solar_panels_and_home_batteries_fo_ab6768_the_big_picture_how_solar_panels_a_342c25.md": "dd0223d66a8307e433d9ca25d00f4ff6cc9f24b5938bc30bc75b8d1c63c9d9b6",
           "solar_panels_and_home_batteries_fo_ab6768_the_big_picture_how_solar_panels_a_342c25.manifest.json": "5be02a268b557fe2360be42af39df4ddda32c8fb1616fcce50ea1276e28f4841",
           "solar_panels_and_home_batteries_fo_ab6768_the_big_picture_how_solar_panels_a_342c25_sources_panel.json": "100626600307bbf737556216e66ef6869f3d3d1154c404bd92c33f10788f05ac",
           "solar_panels_and_home_batteries_fo_ab6768_the_big_picture_how_solar_panels_a_342c25_metadata.json": "cead58e7b859f424b0855254244ca9e9c969205b211a0c7a5612f7b3c381d207",
@@ -4095,16 +4129,16 @@
         }
       },
       "output_page": "pages/solar_panels_and_home_batteries_fo_ab6768_the_big_picture_how_solar_panels_a_342c25.md",
-      "artifact_sha256": "0d2281f04e73d0085bc19bbd9484326b1aefb3aaddae2d8e2761815e47ebbe60",
+      "artifact_sha256": "6dac8d4e3c898eaa58785b804d6011ff85d7f2a0c22b8c6bc67dcab0e7022765",
       "quality_record": {
         "basename": "solar_panels_and_home_batteries_fo_ab6768_the_big_picture_how_solar_panels_a_342c25",
         "title": "The big picture: how solar and batteries fit together",
         "permalink": "/the-big-picture-how-solar-and-batteries/",
-        "word_count": 2733,
+        "word_count": 2728,
         "word_count_source": "joined_page_body_lines_visible_text",
-        "word_count_input_sha256": "751cf53d9ce13da409bc41ce59b5cf9b9d20ac93ed75b5e75f91955b1e0dabe0",
-        "char_count": 35656,
-        "readability_grade": 21.36427009128334,
+        "word_count_input_sha256": "8dd03582812049bacca5e0943d32459c32fb760ed2a26733436af948db84eac7",
+        "char_count": 35731,
+        "readability_grade": 21.446662869348526,
         "line_count": 81,
         "heading_count": 6,
         "h2_count": 6,
@@ -4123,11 +4157,11 @@
         "untracked_book_cards_suppressed": 0,
         "ebay_listing_card_count": 0,
         "affiliate_search_block_count": 0,
-        "conclusion_sentence_count": 43,
+        "conclusion_sentence_count": 44,
         "conclusion_repeats_introduction": false,
         "conclusion_repeats_earlier_prose": false,
-        "conclusion_intro_jaccard": 0.045,
-        "conclusion_lexical_yield": 112,
+        "conclusion_intro_jaccard": 0.055,
+        "conclusion_lexical_yield": 109,
         "conclusion_synthesis_marked": false,
         "conclusion_uncertainty_marked": false,
         "conclusion_certainty_marked": false,
@@ -4141,11 +4175,11 @@
         "source_conflict_sentences_below_floor": 6,
         "source_conflict_conflict_signals_below_floor": 0,
         "source_labels_outside_conflict_sentences": 1,
-        "markup_spans_removed": 337,
-        "markup_chars_removed": 15007,
+        "markup_spans_removed": 339,
+        "markup_chars_removed": 15054,
         "source_conflict_uncertainty_marked_count": 0,
         "source_conflict_uncertainty_hedges_outside_count": 0,
-        "surface_chars_removed": 22792,
+        "surface_chars_removed": 22706,
         "reference_block_sentences_removed": 33,
         "reference_block_source_labels_removed": 0,
         "doi_destinations_checked": 0,
@@ -4159,13 +4193,13 @@
         "commercial_landing_marker": false,
         "commercial_unit_count": 0,
         "commercial_unit_density_per_1k": 0.0,
-        "commercial_word_count": 2733,
+        "commercial_word_count": 2728,
         "measurement": "measured_clear",
         "measurement_reason": "",
         "density_word_count_basis": {
           "field": "commercial_word_count",
           "source": "count_visible_words",
-          "raw_word_count": 2733
+          "raw_word_count": 2728
         },
         "density_unit_count_basis": {
           "field": "commercial_unit_count",
@@ -4175,8 +4209,8 @@
         "selected_youtube_video_count": 3,
         "selected_youtube_video_ids": [
           "EYeHB3CC9L8",
-          "e3QvXI9s-Rg",
-          "C5uTWDH4bb8"
+          "HLsz18oXEgo",
+          "e3QvXI9s-Rg"
         ],
         "selected_youtube_videos": [
           {
@@ -4209,6 +4243,37 @@
             "region_restricted_us_uk": false
           },
           {
+            "vid_id": "HLsz18oXEgo",
+            "title": "100W Flexible Vs 100W Rigid Solar Panels | Don't Buy Until You Watch!",
+            "source_kind": "panel_main",
+            "origin": "public_youtube_search_fallback",
+            "selection_score": 1.95,
+            "selection_adjusted_score": 1.95,
+            "selection_score_breakdown": {
+              "source": 1.8,
+              "relevance": 3.6,
+              "relevance_floor": -3.45,
+              "popularity": 0.0,
+              "channel": 0.0,
+              "age": 0.0,
+              "duration": 0.0,
+              "language": 0.0,
+              "editorial_quality": 0.0,
+              "traction_floor": 0.0
+            },
+            "relevance_floor_flags": [
+              "partial_focus_title_match"
+            ],
+            "editorial_quality_flags": [],
+            "exact_focus_title_overlap": 2,
+            "exact_focus_token_count": 13,
+            "focus_overlap": 2,
+            "article_overlap": 7,
+            "fallback_reason": "",
+            "fallback_display_mode": "",
+            "region_restricted_us_uk": false
+          },
+          {
             "vid_id": "e3QvXI9s-Rg",
             "title": "Home Battery Storage - What They Don't Want You to Know",
             "source_kind": "panel_main",
@@ -4235,37 +4300,6 @@
             "exact_focus_token_count": 13,
             "focus_overlap": 1,
             "article_overlap": 8,
-            "fallback_reason": "",
-            "fallback_display_mode": "",
-            "region_restricted_us_uk": false
-          },
-          {
-            "vid_id": "C5uTWDH4bb8",
-            "title": "STOP Buying HUGE Home Batteries Until You Watch This | Sigenergy SigenStor Review 2026",
-            "source_kind": "panel_main",
-            "origin": "public_youtube_search_fallback",
-            "selection_score": 1.95,
-            "selection_adjusted_score": 1.95,
-            "selection_score_breakdown": {
-              "source": 1.8,
-              "relevance": 3.6,
-              "relevance_floor": -3.45,
-              "popularity": 0.0,
-              "channel": 0.0,
-              "age": 0.0,
-              "duration": 0.0,
-              "language": 0.0,
-              "editorial_quality": 0.0,
-              "traction_floor": 0.0
-            },
-            "relevance_floor_flags": [
-              "partial_focus_title_match"
-            ],
-            "editorial_quality_flags": [],
-            "exact_focus_title_overlap": 2,
-            "exact_focus_token_count": 13,
-            "focus_overlap": 2,
-            "article_overlap": 11,
             "fallback_reason": "",
             "fallback_display_mode": "",
             "region_restricted_us_uk": false
@@ -4364,13 +4398,13 @@
         },
         "citation_balance_grants_authority": false,
         "content_distinctiveness": {
-          "tokens": 2915,
-          "type_token_ratio": 0.2233,
-          "prose_sentences": 75,
-          "distinct_prose_sentences": 73,
+          "tokens": 2927,
+          "type_token_ratio": 0.2234,
+          "prose_sentences": 77,
+          "distinct_prose_sentences": 75,
           "worst_repeated_sentence": "verdict solar generation is the core decision for a typical uk home in 2026  a battery is an optional time shifting upgrade justified by tariff spread and eveni",
           "worst_repeat_count": 1,
-          "repeated_span_token_share": 0.0967,
+          "repeated_span_token_share": 0.0963,
           "judged": true,
           "filler_suspect": false
         },
@@ -4381,8 +4415,8 @@
   },
   "resume_context": {
     "schema_version": 2,
-    "generator_commit": "2835b8d62a57cb95b2782482e180baf922425d94",
-    "generator_dirty": false,
+    "generator_commit": "ecaf0f231d8c2551a177321030b83ca1af197c7b",
+    "generator_dirty": true,
     "hash_version": 10,
     "workflow_config_digest": ""
   },
@@ -4392,15 +4426,15 @@
     "status": "drift",
     "drift_fields": [
       {
-        "field": "generator_commit",
-        "previous_digest": "1f178031cbf8d2fc1a9dfbe48127db1d53d51141948543cacc0089a3bc89da12",
-        "current_digest": "a4c876db6a8652cc0101715d15a533f805aa291e022a690cbdeb89310624587d"
+        "field": "generator_dirty",
+        "previous_digest": "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa",
+        "current_digest": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
       }
     ],
     "current_context_digests": {
       "schema_version": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
-      "generator_commit": "a4c876db6a8652cc0101715d15a533f805aa291e022a690cbdeb89310624587d",
-      "generator_dirty": "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa",
+      "generator_commit": "26ffe894f5575da17a3d6d678ba9c5c079da090d5e0748f65593e18f14c0f574",
+      "generator_dirty": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
       "hash_version": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
       "workflow_config_digest": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
     }
@@ -4411,7 +4445,7 @@
     "rebuilt_pages": 14,
     "error_pages": 0,
     "removed_stale_pages": 0,
-    "removed_superseded_png_assets": 56,
+    "removed_superseded_png_assets": 46,
     "partial": false,
     "total_tracked_pages": 14,
     "other_pages": 0,
@@ -4422,7 +4456,8 @@
     "previous_run_accounting": {
       "other_pages": 0,
       "outcome_counts": {
-        "rebuilt": 14
+        "error": 5,
+        "rebuilt": 9
       },
       "unplanned_levels": {}
     }

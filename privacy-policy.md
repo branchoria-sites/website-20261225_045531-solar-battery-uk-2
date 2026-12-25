@@ -3,7 +3,7 @@ layout: default
 title: "Privacy Policy"
 permalink: /privacy-policy/
 description: "How this site handles privacy, analytics, cookies and affiliate links."
-last_modified_at: "2026-12-25 14:52:24"
+last_modified_at: "2026-12-25 19:45:33"
 structured_data_article: false
 toc_items:
   - level: 2
@@ -27,6 +27,16 @@ toc_items:
   - level: 2
     text: "Questions"
     id: "questions"
+overview_data:
+  heading: "Privacy Policy"
+  intro: "The site is served as static files by GitHub Pages. GitHub's own privacy policy governs the hosting service; this site does not run a server of its own and does not store visitor data."
+  summary: "The site is served as static files by GitHub Pages. GitHub's own privacy policy governs the hosting service; this site does not run a server of its own and does not store visitor data."
+  key_facts:
+    - "The site is served as static files by GitHub Pages."
+    - "GitHub's own privacy policy governs the hosting service; this site does not run a server of its own and does not store visitor data."
+    - "This site uses Google Analytics 4 to understand aggregate usage, such as which pages are visited and for how long."
+    - "Google Analytics sets cookies (for example the `_ga` cookie) in your browser for this purpose."
+    - "You can block or delete these cookies in your browser settings, or use Google's opt-out mechanisms for Google Analytics."
 ---
 UK Solar & Battery Guide 2026 is a static, informational reference site. It has no accounts, no registration, no comments and no newsletter, and it does not ask visitors for personal information.
 

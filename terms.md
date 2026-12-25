@@ -3,7 +3,7 @@ layout: default
 title: "Terms"
 permalink: /terms/
 description: "Terms of use for this informational site."
-last_modified_at: "2026-12-25 14:52:24"
+last_modified_at: "2026-12-25 19:45:33"
 structured_data_article: false
 toc_items:
   - level: 2
@@ -27,6 +27,16 @@ toc_items:
   - level: 2
     text: "Questions"
     id: "questions"
+overview_data:
+  heading: "Terms"
+  intro: "Content on this site is not professional, legal, medical, financial or other specialist advice. Consult a qualified professional before making decisions that could have significant consequences."
+  summary: "Content on this site is not professional, legal, medical, financial or other specialist advice. Consult a qualified professional before making decisions that could have significant consequences."
+  key_facts:
+    - "Content on this site is not professional, legal, medical, financial or other specialist advice."
+    - "Consult a qualified professional before making decisions that could have significant consequences."
+    - "Articles are researched and drafted with AI assistance and may contain errors or omissions, despite review."
+    - "Wherever practical, sources are cited so that claims can be checked against the original material."
+    - "Links to third-party sites (including retailer and video sites) are provided for convenience."
 ---
 The information on UK Solar & Battery Guide 2026 is published for general informational and educational purposes. It is provided as-is, without warranties of any kind, and your use of the site is at your own discretion.
 

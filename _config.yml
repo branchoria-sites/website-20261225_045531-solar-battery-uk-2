@@ -47,7 +47,7 @@ homepage_copy_policy: 'polished'
 home_layout_mode: 'vertical'
 auto_home_layout_mode: 'catalog'
 hierarchy_viz_mode: 'cluster-diagram'
-ui_bundle_version: 'build-1798210340'
+ui_bundle_version: 'build-1798227931'
 google_site_verification: ''
 phoenix_network_hub_url: ''
 phoenix_network_hub_label: ''
@@ -63,7 +63,7 @@ defaults:
       path: ""
     values:
       layout: default
-      image: '/assets/images/social-preview-social-fc6e281a10.jpg'
+      image: '/assets/images/social-preview-social-2462c8b9ef.jpg'
 ui_strings:
   home: Home
   overview: Overview
@@ -77,7 +77,7 @@ ui_strings:
   citation_meta_published: 'Published: {text}'
   citation_meta_accessed: 'Accessed: {text}'
   citation_view_source: 'View source: {text}'
-  citation_snippet_endnote_fallback: Source details in endnotes.
+  citation_snippet_endnote_fallback: See endnote {number}.
   citation_open_source_on: Open source on {text}.
   show_appearance_settings: Show appearance settings
   appearance_menu_moved_here: The appearance menu has moved here.

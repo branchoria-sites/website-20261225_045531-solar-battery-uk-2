@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-25T14:54:18.749649Z",
+  "generated_at_utc": "2026-12-25T19:47:10.407898Z",
   "report_schema_version": 1,
   "summary": {
     "total_pages_with_permalink": 15,
@@ -139,52 +139,58 @@
     ],
     "top_related_report_targets": [
       {
-        "basename": "solar_panels_and_home_batteries_fo_ab6768_how_solar_and_batteries_work_43db30",
-        "title": "How solar panels and home batteries work in a UK home",
-        "permalink": "/how-solar-panels-and-home-batteries-work/",
+        "basename": "solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4",
+        "title": "Solar and battery costs, payback and savings in 2026",
+        "permalink": "/solar-and-battery-costs-payback/",
         "related_panel_inbound_count": 12
       },
       {
         "basename": "solar_panels_and_home_batteries_fo_ab6768_solar_vs_battery_vs_both_04688d",
         "title": "Solar only vs solar plus battery vs battery only",
         "permalink": "/solar-only-vs-solar-plus-battery-vs/",
-        "related_panel_inbound_count": 12
-      },
-      {
-        "basename": "solar_panels_and_home_batteries_fo_ab6768_which_household_are_you_54f29f",
-        "title": "Which household are you?",
-        "permalink": "/which-solar-and-battery-setup-suits/",
-        "related_panel_inbound_count": 10
-      },
-      {
-        "basename": "solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4",
-        "title": "Solar and battery costs, payback and savings in 2026",
-        "permalink": "/solar-and-battery-costs-payback/",
-        "related_panel_inbound_count": 9
+        "related_panel_inbound_count": 11
       },
       {
         "basename": "solar_panels_and_home_batteries_fo_ab6768_glossary_407257",
         "title": "Solar and home battery glossary: key terms and units",
         "permalink": "/solar-and-home-battery-glossary-key/",
-        "related_panel_inbound_count": 9
+        "related_panel_inbound_count": 10
+      },
+      {
+        "basename": "solar_panels_and_home_batteries_fo_ab6768_how_solar_and_batteries_work_43db30",
+        "title": "How solar panels and home batteries work in a UK home",
+        "permalink": "/how-solar-panels-and-home-batteries-work/",
+        "related_panel_inbound_count": 10
+      },
+      {
+        "basename": "solar_panels_and_home_batteries_fo_ab6768_which_household_are_you_54f29f",
+        "title": "Which household are you?",
+        "permalink": "/which-solar-and-battery-setup-suits/",
+        "related_panel_inbound_count": 8
       },
       {
         "basename": "solar_panels_and_home_batteries_fo_ab6768",
         "title": "Solar Panels and Home Batteries for UK Homes in 2026",
         "permalink": "/solar-panels-and-home-batteries/",
-        "related_panel_inbound_count": 5
+        "related_panel_inbound_count": 6
       },
       {
         "basename": "solar_panels_and_home_batteries_fo_ab6768_faq_e75bc0",
         "title": "FAQ and myths",
         "permalink": "/faq-and-myths/",
-        "related_panel_inbound_count": 4
+        "related_panel_inbound_count": 3
       },
       {
         "basename": "solar_panels_and_home_batteries_fo_ab6768_sources_bce16d",
         "title": "Sources and verification",
         "permalink": "/sources-and-verification/",
         "related_panel_inbound_count": 3
+      },
+      {
+        "basename": "solar_panels_and_home_batteries_fo_ab6768_flats_renters_and_leaseholders_99c8e7",
+        "title": "Flats, renters and leaseholders",
+        "permalink": "/solar-and-batteries-for-flats-renters/",
+        "related_panel_inbound_count": 2
       },
       {
         "basename": "solar_panels_and_home_batteries_fo_ab6768_installers_mcs_and_scams_a9ca4f",
@@ -196,12 +202,6 @@
         "basename": "solar_panels_and_home_batteries_fo_ab6768_battery_lifespan_safety_and_mainte_71930b",
         "title": "Battery lifespan and safety",
         "permalink": "/home-battery-lifespan-degradation/",
-        "related_panel_inbound_count": 1
-      },
-      {
-        "basename": "solar_panels_and_home_batteries_fo_ab6768_flats_renters_and_leaseholders_99c8e7",
-        "title": "Flats, renters and leaseholders",
-        "permalink": "/solar-and-batteries-for-flats-renters/",
         "related_panel_inbound_count": 1
       },
       {
@@ -1831,12 +1831,6 @@
       },
       {
         "from": "solar_panels_and_home_batteries_fo_ab6768_sources_bce16d",
-        "to": "solar_panels_and_home_batteries_fo_ab6768",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "solar_panels_and_home_batteries_fo_ab6768_sources_bce16d",
         "to": "solar_panels_and_home_batteries_fo_ab6768_solar_vs_battery_vs_both_04688d",
         "type": "related_report",
         "cross_root": false
@@ -1860,6 +1854,18 @@
         "cross_root": false
       },
       {
+        "from": "solar_panels_and_home_batteries_fo_ab6768_sources_bce16d",
+        "to": "solar_panels_and_home_batteries_fo_ab6768_glossary_407257",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "solar_panels_and_home_batteries_fo_ab6768_glossary_407257",
+        "to": "solar_panels_and_home_batteries_fo_ab6768",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
         "from": "solar_panels_and_home_batteries_fo_ab6768_glossary_407257",
         "to": "solar_panels_and_home_batteries_fo_ab6768_solar_vs_battery_vs_both_04688d",
         "type": "related_report",
@@ -1880,30 +1886,6 @@
       {
         "from": "solar_panels_and_home_batteries_fo_ab6768_glossary_407257",
         "to": "solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "solar_panels_and_home_batteries_fo_ab6768_glossary_407257",
-        "to": "solar_panels_and_home_batteries_fo_ab6768",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4",
-        "to": "solar_panels_and_home_batteries_fo_ab6768_faq_e75bc0",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4",
-        "to": "solar_panels_and_home_batteries_fo_ab6768_solar_vs_battery_vs_both_04688d",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4",
-        "to": "solar_panels_and_home_batteries_fo_ab6768_which_household_are_you_54f29f",
         "type": "related_report",
         "cross_root": false
       },
@@ -1915,79 +1897,97 @@
       },
       {
         "from": "solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4",
+        "to": "solar_panels_and_home_batteries_fo_ab6768",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4",
+        "to": "solar_panels_and_home_batteries_fo_ab6768_solar_vs_battery_vs_both_04688d",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4",
+        "to": "solar_panels_and_home_batteries_fo_ab6768_which_household_are_you_54f29f",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4",
         "to": "solar_panels_and_home_batteries_fo_ab6768_how_solar_and_batteries_work_43db30",
         "type": "related_report",
         "cross_root": false
       },
       {
         "from": "solar_panels_and_home_batteries_fo_ab6768_which_household_are_you_54f29f",
+        "to": "solar_panels_and_home_batteries_fo_ab6768_faq_e75bc0",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "solar_panels_and_home_batteries_fo_ab6768_which_household_are_you_54f29f",
+        "to": "solar_panels_and_home_batteries_fo_ab6768_how_solar_and_batteries_work_43db30",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "solar_panels_and_home_batteries_fo_ab6768_which_household_are_you_54f29f",
+        "to": "solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "solar_panels_and_home_batteries_fo_ab6768_which_household_are_you_54f29f",
+        "to": "solar_panels_and_home_batteries_fo_ab6768_glossary_407257",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "solar_panels_and_home_batteries_fo_ab6768_which_household_are_you_54f29f",
+        "to": "solar_panels_and_home_batteries_fo_ab6768_flats_renters_and_leaseholders_99c8e7",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "solar_panels_and_home_batteries_fo_ab6768_installers_mcs_and_scams_a9ca4f",
+        "to": "solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "solar_panels_and_home_batteries_fo_ab6768_installers_mcs_and_scams_a9ca4f",
+        "to": "solar_panels_and_home_batteries_fo_ab6768_glossary_407257",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "solar_panels_and_home_batteries_fo_ab6768_installers_mcs_and_scams_a9ca4f",
+        "to": "solar_panels_and_home_batteries_fo_ab6768",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "solar_panels_and_home_batteries_fo_ab6768_installers_mcs_and_scams_a9ca4f",
+        "to": "solar_panels_and_home_batteries_fo_ab6768_solar_vs_battery_vs_both_04688d",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "solar_panels_and_home_batteries_fo_ab6768_installers_mcs_and_scams_a9ca4f",
+        "to": "solar_panels_and_home_batteries_fo_ab6768_which_household_are_you_54f29f",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "solar_panels_and_home_batteries_fo_ab6768_solar_vs_battery_vs_both_04688d",
         "to": "solar_panels_and_home_batteries_fo_ab6768_sources_bce16d",
         "type": "related_report",
         "cross_root": false
       },
       {
-        "from": "solar_panels_and_home_batteries_fo_ab6768_which_household_are_you_54f29f",
-        "to": "solar_panels_and_home_batteries_fo_ab6768",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "solar_panels_and_home_batteries_fo_ab6768_which_household_are_you_54f29f",
-        "to": "solar_panels_and_home_batteries_fo_ab6768_how_solar_and_batteries_work_43db30",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "solar_panels_and_home_batteries_fo_ab6768_which_household_are_you_54f29f",
-        "to": "solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "solar_panels_and_home_batteries_fo_ab6768_which_household_are_you_54f29f",
-        "to": "solar_panels_and_home_batteries_fo_ab6768_glossary_407257",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "solar_panels_and_home_batteries_fo_ab6768_installers_mcs_and_scams_a9ca4f",
-        "to": "solar_panels_and_home_batteries_fo_ab6768_glossary_407257",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "solar_panels_and_home_batteries_fo_ab6768_installers_mcs_and_scams_a9ca4f",
-        "to": "solar_panels_and_home_batteries_fo_ab6768_solar_vs_battery_vs_both_04688d",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "solar_panels_and_home_batteries_fo_ab6768_installers_mcs_and_scams_a9ca4f",
-        "to": "solar_panels_and_home_batteries_fo_ab6768_which_household_are_you_54f29f",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "solar_panels_and_home_batteries_fo_ab6768_installers_mcs_and_scams_a9ca4f",
-        "to": "solar_panels_and_home_batteries_fo_ab6768_how_solar_and_batteries_work_43db30",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "solar_panels_and_home_batteries_fo_ab6768_installers_mcs_and_scams_a9ca4f",
-        "to": "solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
         "from": "solar_panels_and_home_batteries_fo_ab6768_solar_vs_battery_vs_both_04688d",
         "to": "solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "solar_panels_and_home_batteries_fo_ab6768_solar_vs_battery_vs_both_04688d",
-        "to": "solar_panels_and_home_batteries_fo_ab6768_faq_e75bc0",
         "type": "related_report",
         "cross_root": false
       },
@@ -2011,19 +2011,19 @@
       },
       {
         "from": "solar_panels_and_home_batteries_fo_ab6768_how_solar_and_batteries_work_43db30",
-        "to": "solar_panels_and_home_batteries_fo_ab6768",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "solar_panels_and_home_batteries_fo_ab6768_how_solar_and_batteries_work_43db30",
         "to": "solar_panels_and_home_batteries_fo_ab6768_which_household_are_you_54f29f",
         "type": "related_report",
         "cross_root": false
       },
       {
         "from": "solar_panels_and_home_batteries_fo_ab6768_how_solar_and_batteries_work_43db30",
-        "to": "solar_panels_and_home_batteries_fo_ab6768_sources_bce16d",
+        "to": "solar_panels_and_home_batteries_fo_ab6768_faq_e75bc0",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "solar_panels_and_home_batteries_fo_ab6768_how_solar_and_batteries_work_43db30",
+        "to": "solar_panels_and_home_batteries_fo_ab6768",
         "type": "related_report",
         "cross_root": false
       },
@@ -2036,6 +2036,12 @@
       {
         "from": "solar_panels_and_home_batteries_fo_ab6768_how_solar_and_batteries_work_43db30",
         "to": "solar_panels_and_home_batteries_fo_ab6768_glossary_407257",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "solar_panels_and_home_batteries_fo_ab6768_flats_renters_and_leaseholders_99c8e7",
+        "to": "solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4",
         "type": "related_report",
         "cross_root": false
       },
@@ -2053,25 +2059,37 @@
       },
       {
         "from": "solar_panels_and_home_batteries_fo_ab6768_flats_renters_and_leaseholders_99c8e7",
+        "to": "solar_panels_and_home_batteries_fo_ab6768",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "solar_panels_and_home_batteries_fo_ab6768_flats_renters_and_leaseholders_99c8e7",
         "to": "solar_panels_and_home_batteries_fo_ab6768_solar_vs_battery_vs_both_04688d",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "solar_panels_and_home_batteries_fo_ab6768_flats_renters_and_leaseholders_99c8e7",
-        "to": "solar_panels_and_home_batteries_fo_ab6768_which_household_are_you_54f29f",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "solar_panels_and_home_batteries_fo_ab6768_flats_renters_and_leaseholders_99c8e7",
-        "to": "solar_panels_and_home_batteries_fo_ab6768_how_solar_and_batteries_work_43db30",
         "type": "related_report",
         "cross_root": false
       },
       {
         "from": "solar_panels_and_home_batteries_fo_ab6768_grants_vat_and_export_payments_480d3b",
         "to": "solar_panels_and_home_batteries_fo_ab6768_solar_vs_battery_vs_both_04688d",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "solar_panels_and_home_batteries_fo_ab6768_grants_vat_and_export_payments_480d3b",
+        "to": "solar_panels_and_home_batteries_fo_ab6768_sources_bce16d",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "solar_panels_and_home_batteries_fo_ab6768_grants_vat_and_export_payments_480d3b",
+        "to": "solar_panels_and_home_batteries_fo_ab6768_which_household_are_you_54f29f",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "solar_panels_and_home_batteries_fo_ab6768_grants_vat_and_export_payments_480d3b",
+        "to": "solar_panels_and_home_batteries_fo_ab6768_how_solar_and_batteries_work_43db30",
         "type": "related_report",
         "cross_root": false
       },
@@ -2082,50 +2100,38 @@
         "cross_root": false
       },
       {
-        "from": "solar_panels_and_home_batteries_fo_ab6768_grants_vat_and_export_payments_480d3b",
+        "from": "solar_panels_and_home_batteries_fo_ab6768_ev_owners_and_time_of_use_tariffs_4838dd",
+        "to": "solar_panels_and_home_batteries_fo_ab6768_which_household_are_you_54f29f",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "solar_panels_and_home_batteries_fo_ab6768_ev_owners_and_time_of_use_tariffs_4838dd",
+        "to": "solar_panels_and_home_batteries_fo_ab6768_how_solar_and_batteries_work_43db30",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "solar_panels_and_home_batteries_fo_ab6768_ev_owners_and_time_of_use_tariffs_4838dd",
         "to": "solar_panels_and_home_batteries_fo_ab6768_faq_e75bc0",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "solar_panels_and_home_batteries_fo_ab6768_grants_vat_and_export_payments_480d3b",
-        "to": "solar_panels_and_home_batteries_fo_ab6768_which_household_are_you_54f29f",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "solar_panels_and_home_batteries_fo_ab6768_grants_vat_and_export_payments_480d3b",
-        "to": "solar_panels_and_home_batteries_fo_ab6768_how_solar_and_batteries_work_43db30",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "solar_panels_and_home_batteries_fo_ab6768_ev_owners_and_time_of_use_tariffs_4838dd",
-        "to": "solar_panels_and_home_batteries_fo_ab6768_which_household_are_you_54f29f",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "solar_panels_and_home_batteries_fo_ab6768_ev_owners_and_time_of_use_tariffs_4838dd",
-        "to": "solar_panels_and_home_batteries_fo_ab6768_how_solar_and_batteries_work_43db30",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "solar_panels_and_home_batteries_fo_ab6768_ev_owners_and_time_of_use_tariffs_4838dd",
-        "to": "solar_panels_and_home_batteries_fo_ab6768_sources_bce16d",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "solar_panels_and_home_batteries_fo_ab6768_ev_owners_and_time_of_use_tariffs_4838dd",
-        "to": "solar_panels_and_home_batteries_fo_ab6768",
         "type": "related_report",
         "cross_root": false
       },
       {
         "from": "solar_panels_and_home_batteries_fo_ab6768_ev_owners_and_time_of_use_tariffs_4838dd",
         "to": "solar_panels_and_home_batteries_fo_ab6768_solar_vs_battery_vs_both_04688d",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "solar_panels_and_home_batteries_fo_ab6768_ev_owners_and_time_of_use_tariffs_4838dd",
+        "to": "solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "solar_panels_and_home_batteries_fo_ab6768_battery_lifespan_safety_and_mainte_71930b",
+        "to": "solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4",
         "type": "related_report",
         "cross_root": false
       },
@@ -2149,19 +2155,7 @@
       },
       {
         "from": "solar_panels_and_home_batteries_fo_ab6768_battery_lifespan_safety_and_mainte_71930b",
-        "to": "solar_panels_and_home_batteries_fo_ab6768_solar_vs_battery_vs_both_04688d",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "solar_panels_and_home_batteries_fo_ab6768_battery_lifespan_safety_and_mainte_71930b",
-        "to": "solar_panels_and_home_batteries_fo_ab6768_which_household_are_you_54f29f",
-        "type": "related_report",
-        "cross_root": false
-      },
-      {
-        "from": "solar_panels_and_home_batteries_fo_ab6768_the_big_picture_how_solar_panels_a_342c25",
-        "to": "solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4",
+        "to": "solar_panels_and_home_batteries_fo_ab6768",
         "type": "related_report",
         "cross_root": false
       },
@@ -2179,13 +2173,19 @@
       },
       {
         "from": "solar_panels_and_home_batteries_fo_ab6768_the_big_picture_how_solar_panels_a_342c25",
-        "to": "solar_panels_and_home_batteries_fo_ab6768_faq_e75bc0",
+        "to": "solar_panels_and_home_batteries_fo_ab6768_sources_bce16d",
         "type": "related_report",
         "cross_root": false
       },
       {
         "from": "solar_panels_and_home_batteries_fo_ab6768_the_big_picture_how_solar_panels_a_342c25",
         "to": "solar_panels_and_home_batteries_fo_ab6768_how_solar_and_batteries_work_43db30",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "solar_panels_and_home_batteries_fo_ab6768_the_big_picture_how_solar_panels_a_342c25",
+        "to": "solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4",
         "type": "related_report",
         "cross_root": false
       }

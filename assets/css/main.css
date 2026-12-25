@@ -18298,6 +18298,158 @@ body.page-article #page-sidebar .sidebar-link.is-current,
   }
 }
 
+/* Editorial home entry band (scripts/editorial_home.py). */
+.ed-home {
+  margin: 1.25rem 0 1.5rem;
+  padding: clamp(1.1rem, 2.4vw, 2rem);
+  border: 1px solid color-mix(in srgb, var(--card-border) 70%, var(--brand) 30%);
+  border-radius: 22px;
+  background: linear-gradient(160deg, var(--surface) 0%, color-mix(in srgb, var(--brand) 7%, var(--surface) 93%) 100%);
+  box-shadow: var(--card-shadow);
+}
+.ed-home-head {
+  max-width: 68ch;
+}
+.ed-home-kicker {
+  margin: 0 0 0.2rem;
+  color: var(--muted);
+  font-family: var(--font-heading-stack);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+.ed-home-title {
+  margin: 0;
+  color: var(--heading);
+  font-family: var(--font-heading-stack);
+  font-size: clamp(1.35rem, 2.3vw, 1.9rem);
+  line-height: 1.15;
+  text-wrap: balance;
+}
+.ed-home-lede {
+  margin: 0.35rem 0 0;
+  color: var(--muted);
+  font-size: 0.98rem;
+  line-height: 1.5;
+}
+.ed-home-route {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15.5rem), 1fr));
+  gap: 0.85rem;
+  margin: 1.1rem 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: ed-home-step;
+}
+.ed-home-step {
+  counter-increment: ed-home-step;
+  display: flex;
+  min-width: 0;
+  margin: 0;
+}
+.ed-home-card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--card-border);
+  border-radius: 16px;
+  background: var(--surface);
+}
+.ed-home-card-media {
+  margin: 0;
+  aspect-ratio: 16 / 9;
+  background: var(--surface-alt);
+}
+.ed-home-card-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.ed-home-card-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding: 0.8rem 0.9rem 0.95rem;
+}
+.ed-home-step-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0;
+  color: var(--muted);
+  font-family: var(--font-heading-stack);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+.ed-home-step-meta::before {
+  content: "Step " counter(ed-home-step);
+  color: var(--brand-dark);
+}
+.ed-home-step-role::before {
+  content: "\00b7";
+  margin-right: 0.4rem;
+}
+.ed-home-card-title {
+  margin: 0;
+  font-family: var(--font-heading-stack);
+  font-size: 1.05rem;
+  line-height: 1.25;
+}
+.ed-home-card-title a {
+  color: var(--heading);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+}
+.ed-home-card-title a:hover,
+.ed-home-card-title a:focus-visible {
+  color: var(--brand-dark);
+}
+.ed-home-card-summary {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+.ed-home-tools {
+  margin-top: 1.2rem;
+}
+.ed-home-section-title {
+  margin: 0 0 0.4rem;
+  color: var(--heading);
+  font-family: var(--font-heading-stack);
+  font-size: 1rem;
+}
+.ed-home-tool-list {
+  display: grid;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.ed-home-tool a {
+  font-weight: 700;
+}
+.ed-home-tool p {
+  margin: 0.1rem 0 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+@media (max-width: 640px) {
+  .ed-home {
+    border-radius: 16px;
+  }
+  .ed-home-route {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* CLS: pin the default three-rail placement so the article track is final from
    the very first painted frame, whether or not the trailing outline rail has
    been parsed yet. This must remain the last block in main.css. */
