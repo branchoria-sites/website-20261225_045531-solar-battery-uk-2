@@ -554,7 +554,7 @@ decision_summary:
   - MCS certification belongs to the installer and installation; a warranty belongs to the product or the work. They are not the same protection.
   - The Smart Export Guarantee is a supplier obligation paid for metered export — not a grant and not a fixed national rate.
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 2026-12-25</span></p>
 
 <!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search retrieval=enabled sources=1 grounding=retrieved citations=from-retrieved-sources -->
 
@@ -694,15 +694,15 @@ For the wider decision, see [how solar and batteries work]({{ 'how-solar-panels-
 
 ## Endnotes {#endnotes}
 
-1.<a id="endnote-1"></a> Energy Saving Trust, “Solar panels: costs, savings and benefits explained”, [https://energysavingtrust.org.uk/advice/solar-panels/](https://energysavingtrust.org.uk/advice/solar-panels/). Published 2026. Accessed 23 December 2026.
-2.<a id="endnote-2"></a> Fleet News, “Largest used-EV study reveals battery degradation rates”, [https://www.fleetnews.co.uk/news/largest-used-ev-study-reveals-battery-degradation-rates](https://www.fleetnews.co.uk/news/largest-used-ev-study-reveals-battery-degradation-rates). Published 2026. Accessed 23 December 2026.
-3.<a id="endnote-3"></a> Which?, “Solar panel battery storage”, [https://www.which.co.uk/reviews/solar-panels/article/solar-panels/solar-panel-battery-storage-a2AfJ0s5tCyT](https://www.which.co.uk/reviews/solar-panels/article/solar-panels/solar-panel-battery-storage-a2AfJ0s5tCyT). Published 2026. Accessed 23 December 2026.
-4.<a id="endnote-4"></a> MCS, “MCS certified”, [https://mcscertified.com/](https://mcscertified.com/). Copyright 2026. Accessed 23 December 2026.
-5.<a id="endnote-5"></a> Ofgem, “Smart Export Guarantee (SEG)”, [https://www.ofgem.gov.uk/environmental-and-social-schemes/smart-export-guarantee-seg](https://www.ofgem.gov.uk/environmental-and-social-schemes/smart-export-guarantee-seg). Accessed 23 December 2026.
-6.<a id="endnote-6"></a> Renewable Energy Consumer Code, [https://www.recc.org.uk/](https://www.recc.org.uk/). Copyright 2026. Accessed 23 December 2026.
-7.<a id="endnote-7"></a> TrustMark, [https://www.trustmark.org.uk/](https://www.trustmark.org.uk/). Accessed 23 December 2026.
-8.<a id="endnote-8"></a> NICEIC, [https://www.niceic.com/](https://www.niceic.com/). Accessed 23 December 2026.
-9.<a id="endnote-9"></a> GOV.UK, “Find government grants”, [https://www.gov.uk/guidance/find-government-grants](https://www.gov.uk/guidance/find-government-grants). Published 2026. Accessed 23 December 2026.
-10.<a id="endnote-10"></a> GOV.UK, “Planning permission in England and Wales”, [https://www.gov.uk/planning-permission-england-wales](https://www.gov.uk/planning-permission-england-wales). Published 2012. Accessed 23 December 2026.
-11.<a id="endnote-11"></a> Wikipedia, “Electric vehicle battery”, [https://en.wikipedia.org/wiki/Electric\_vehicle\_battery](https://en.wikipedia.org/wiki/Electric_vehicle_battery). Updated 2026. Accessed 23 December 2026.
-12.<a id="endnote-12"></a> MoneySavingExpert, “Solar panels: Are they worth it?”, [https://www.moneysavingexpert.com/utilities/solar-panels/](https://www.moneysavingexpert.com/utilities/solar-panels/). Published 2025. Accessed 23 December 2026.
+1. <a id="endnote-1"></a> Energy Saving Trust, “Solar panels: costs, savings and benefits explained”, [https://energysavingtrust.org.uk/advice/solar-panels/](https://energysavingtrust.org.uk/advice/solar-panels/). Published 2026. Accessed 23 December 2026.
+2. <a id="endnote-2"></a> Fleet News, “Largest used-EV study reveals battery degradation rates”, [https://www.fleetnews.co.uk/news/largest-used-ev-study-reveals-battery-degradation-rates](https://www.fleetnews.co.uk/news/largest-used-ev-study-reveals-battery-degradation-rates). Published 2026. Accessed 23 December 2026.
+3. <a id="endnote-3"></a> Which?, “Solar panel battery storage”, [https://www.which.co.uk/reviews/solar-panels/article/solar-panels/solar-panel-battery-storage-a2AfJ0s5tCyT](https://www.which.co.uk/reviews/solar-panels/article/solar-panels/solar-panel-battery-storage-a2AfJ0s5tCyT). Published 2026. Accessed 23 December 2026.
+4. <a id="endnote-4"></a> MCS, “MCS certified”, [https://mcscertified.com/](https://mcscertified.com/). Copyright 2026. Accessed 23 December 2026.
+5. <a id="endnote-5"></a> Ofgem, “Smart Export Guarantee (SEG)”, [https://www.ofgem.gov.uk/environmental-and-social-schemes/smart-export-guarantee-seg](https://www.ofgem.gov.uk/environmental-and-social-schemes/smart-export-guarantee-seg). Accessed 23 December 2026.
+6. <a id="endnote-6"></a> Renewable Energy Consumer Code, [https://www.recc.org.uk/](https://www.recc.org.uk/). Copyright 2026. Accessed 23 December 2026.
+7. <a id="endnote-7"></a> TrustMark, [https://www.trustmark.org.uk/](https://www.trustmark.org.uk/). Accessed 23 December 2026.
+8. <a id="endnote-8"></a> NICEIC, [https://www.niceic.com/](https://www.niceic.com/). Accessed 23 December 2026.
+9. <a id="endnote-9"></a> GOV.UK, “Find government grants”, [https://www.gov.uk/guidance/find-government-grants](https://www.gov.uk/guidance/find-government-grants). Published 2026. Accessed 23 December 2026.
+10. <a id="endnote-10"></a> GOV.UK, “Planning permission in England and Wales”, [https://www.gov.uk/planning-permission-england-wales](https://www.gov.uk/planning-permission-england-wales). Published 2012. Accessed 23 December 2026.
+11. <a id="endnote-11"></a> Wikipedia, “Electric vehicle battery”, [https://en.wikipedia.org/wiki/Electric\_vehicle\_battery](https://en.wikipedia.org/wiki/Electric_vehicle_battery). Updated 2026. Accessed 23 December 2026.
+12. <a id="endnote-12"></a> MoneySavingExpert, “Solar panels: Are they worth it?”, [https://www.moneysavingexpert.com/utilities/solar-panels/](https://www.moneysavingexpert.com/utilities/solar-panels/). Published 2025. Accessed 23 December 2026.

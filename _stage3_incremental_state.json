@@ -1,6 +1,6 @@
 {
   "version": 10,
-  "generated_at_utc": "2026-12-25T07:50:13.985183Z",
+  "generated_at_utc": "2026-12-25T08:15:30.286595Z",
   "incremental_enabled": true,
   "files": {
     "solar_panels_and_home_batteries_fo_ab6768": {
@@ -4387,7 +4387,7 @@
   },
   "resume_context": {
     "schema_version": 2,
-    "generator_commit": "92c192ea95947bfc17ca046b1577279ca6952ebd",
+    "generator_commit": "580c06ccae69ebcdf41717ab6f339925123a9705",
     "generator_dirty": true,
     "hash_version": 10,
     "workflow_config_digest": ""
@@ -4395,11 +4395,17 @@
   "resume_drift": {
     "schema_version": 2,
     "grants_authority": false,
-    "status": "fresh",
-    "drift_fields": [],
+    "status": "drift",
+    "drift_fields": [
+      {
+        "field": "generator_commit",
+        "previous_digest": "1b9adbda3a0ffcbea66f8a30771dbd7558b8c42fd1a2762d1c4dcf4c43d8d2ef",
+        "current_digest": "dbcc1b4524a955ca6d1ef9ec73bba216239cbb3e67cfc2af4b72947a749aa71d"
+      }
+    ],
     "current_context_digests": {
       "schema_version": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
-      "generator_commit": "1b9adbda3a0ffcbea66f8a30771dbd7558b8c42fd1a2762d1c4dcf4c43d8d2ef",
+      "generator_commit": "dbcc1b4524a955ca6d1ef9ec73bba216239cbb3e67cfc2af4b72947a749aa71d",
       "generator_dirty": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
       "hash_version": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
       "workflow_config_digest": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"

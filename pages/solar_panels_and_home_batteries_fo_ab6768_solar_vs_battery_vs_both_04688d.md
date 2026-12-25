@@ -560,7 +560,7 @@ decision_summary:
   - Compliant plug-in solar has been allowed in Great Britain since 27 August 2026, with a maximum AC output of 800W, but home battery storage has separate rules.
   - The evidence supports the direction of these trade-offs, not a single universal payback figure.
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 2026-12-25</span></p>
 
 <!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search retrieval=enabled sources=6 grounding=retrieved citations=from-retrieved-sources -->
 
@@ -789,8 +789,8 @@ For a more detailed recommendation by flat, low daytime use, high daytime use an
 
 ## Endnotes {#endnotes}
 
-1.<a id="endnote-1"></a> International Business Times UK, “Zendure SolarFlow: [Which Solar and]({{ '/which-solar-and-battery-setup-suits/' | relative_url }}) Home Battery System Is Right for You?”, [https://www.ibtimes.co.uk/zendure-solarflow-uk-solar-battery-guide-1839967](https://www.ibtimes.co.uk/zendure-solarflow-uk-solar-battery-guide-1839967). Published 2026. Accessed 23 December 2026.
-2.<a id="endnote-2"></a> Electrical Construction & Maintenance, “Solar-Plus-Storage Market Poised for Rapid Growth”, [https://www.ecmweb.com/renewables/article/55424858/solar-plus-storage-market-poised-for-rapid-growth](https://www.ecmweb.com/renewables/article/55424858/solar-plus-storage-market-poised-for-rapid-growth). Published 2026. Accessed 23 December 2026.
-3.<a id="endnote-3"></a> Wikipedia, “Battery energy storage system”, [https://en.wikipedia.org/wiki/Battery\_energy\_storage\_system](https://en.wikipedia.org/wiki/Battery_energy_storage_system). Updated 2026. Accessed 23 December 2026.
-4.<a id="endnote-4"></a> Which?, “Solar panel battery storage”, [https://www.which.co.uk/reviews/solar-panels/article/solar-panels/solar-panel-battery-storage-a2AfJ0s5tCyT](https://www.which.co.uk/reviews/solar-panels/article/solar-panels/solar-panel-battery-storage-a2AfJ0s5tCyT). Published 2026. Accessed 23 December 2026.
-5.<a id="endnote-5"></a> ZDNet, “Will plug-in solar plus batteries solve your power problem? I did the math”, [https://www.zdnet.com/home-and-office/plug-in-solar-plus-batteries-save-money/](https://www.zdnet.com/home-and-office/plug-in-solar-plus-batteries-save-money/). Published 2026. Accessed 23 December 2026.
+1. <a id="endnote-1"></a> International Business Times UK, “Zendure SolarFlow: [Which Solar and]({{ '/which-solar-and-battery-setup-suits/' | relative_url }}) Home Battery System Is Right for You?”, [https://www.ibtimes.co.uk/zendure-solarflow-uk-solar-battery-guide-1839967](https://www.ibtimes.co.uk/zendure-solarflow-uk-solar-battery-guide-1839967). Published 2026. Accessed 23 December 2026.
+2. <a id="endnote-2"></a> Electrical Construction & Maintenance, “Solar-Plus-Storage Market Poised for Rapid Growth”, [https://www.ecmweb.com/renewables/article/55424858/solar-plus-storage-market-poised-for-rapid-growth](https://www.ecmweb.com/renewables/article/55424858/solar-plus-storage-market-poised-for-rapid-growth). Published 2026. Accessed 23 December 2026.
+3. <a id="endnote-3"></a> Wikipedia, “Battery energy storage system”, [https://en.wikipedia.org/wiki/Battery\_energy\_storage\_system](https://en.wikipedia.org/wiki/Battery_energy_storage_system). Updated 2026. Accessed 23 December 2026.
+4. <a id="endnote-4"></a> Which?, “Solar panel battery storage”, [https://www.which.co.uk/reviews/solar-panels/article/solar-panels/solar-panel-battery-storage-a2AfJ0s5tCyT](https://www.which.co.uk/reviews/solar-panels/article/solar-panels/solar-panel-battery-storage-a2AfJ0s5tCyT). Published 2026. Accessed 23 December 2026.
+5. <a id="endnote-5"></a> ZDNet, “Will plug-in solar plus batteries solve your power problem? I did the math”, [https://www.zdnet.com/home-and-office/plug-in-solar-plus-batteries-save-money/](https://www.zdnet.com/home-and-office/plug-in-solar-plus-batteries-save-money/). Published 2026. Accessed 23 December 2026.

@@ -558,7 +558,7 @@ decision_summary:
   - The Boiler Upgrade Scheme is a heat pump scheme, not a solar or battery grant, and should not be presented as one.
   - This page's supplied evidence could not verify current 2026 export tariff rates by name; rates quoted here are described qualitatively and must be confirmed with the supplier.
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 2026-12-25</span></p>
 
 <!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search retrieval=enabled sources=14 grounding=retrieved citations=from-retrieved-sources -->
 
@@ -751,12 +751,12 @@ For the cost arithmetic behind these choices, see [costs and payback 2026]({{ 's
 
 ## Endnotes {#endnotes}
 
-1.<a id="endnote-1"></a> GOV.UK, “Find government grants”, [https://www.find-government-grants.service.gov.uk/grants](https://www.find-government-grants.service.gov.uk/grants). Published 2026. Accessed 23 December 2026.
-2.<a id="endnote-2"></a> GOV.UK, “Find government grants – guidance”, [https://www.gov.uk/guidance/find-government-grants](https://www.gov.uk/guidance/find-government-grants). Published 2026. Accessed 23 December 2026.
-3.<a id="endnote-3"></a> Wikipedia, “Taxation in the United Kingdom”, [https://en.wikipedia.org/wiki/Taxation\_in\_the\_United\_Kingdom](https://en.wikipedia.org/wiki/Taxation_in_the_United_Kingdom). Updated 2026. Accessed 23 December 2026.
-4.<a id="endnote-4"></a> Grant UK, “Award-winning boilers, heat pumps & renewable heating”, [https://www.grantuk.com/](https://www.grantuk.com/). Published 2026. Accessed 23 December 2026.
-5.<a id="endnote-5"></a> MoneySavingExpert, “Solar panels: Are they worth it?”, [https://www.moneysavingexpert.com/utilities/solar-panels/](https://www.moneysavingexpert.com/utilities/solar-panels/). Published 2025. Accessed 23 December 2026.
-6.<a id="endnote-6"></a> Which?, “Solar panel battery storage”, [https://www.which.co.uk/reviews/solar-panels/article/solar-panels/solar-panel-battery-storage-a2AfJ0s5tCyT](https://www.which.co.uk/reviews/solar-panels/article/solar-panels/solar-panel-battery-storage-a2AfJ0s5tCyT). Published 2026. Accessed 23 December 2026.
-7.<a id="endnote-7"></a> The Guardian, “Cut cost of loans for solar panels on UK homes, ministers urged”, [https://www.theguardian.com/environment/2026/aug/21/cut-cost-of-loans-for-solar-panels-on-uk-homes-ministers-urged](https://www.theguardian.com/environment/2026/aug/21/cut-cost-of-loans-for-solar-panels-on-uk-homes-ministers-urged). Published 2026. Accessed 23 December 2026.
-8.<a id="endnote-8"></a> The Guardian, “Solar panels could cut fuel-poor UK families’ energy bills by 24%, says study”, [https://www.theguardian.com/environment/2025/feb/13/solar-panels-could-cut-energy-bills-by-quarter-fuel-poor-uk-families-study](https://www.theguardian.com/environment/2025/feb/13/solar-panels-could-cut-energy-bills-by-quarter-fuel-poor-uk-families-study). Published 2025. Accessed 23 December 2026.
-9.<a id="endnote-9"></a> MCS, “Standards & Tools Library”, [https://mcscertified.com/standards-tools-library/](https://mcscertified.com/standards-tools-library/). Updated 2026. Accessed 25 December 2026.
+1. <a id="endnote-1"></a> GOV.UK, “Find government grants”, [https://www.find-government-grants.service.gov.uk/grants](https://www.find-government-grants.service.gov.uk/grants). Published 2026. Accessed 23 December 2026.
+2. <a id="endnote-2"></a> GOV.UK, “Find government grants – guidance”, [https://www.gov.uk/guidance/find-government-grants](https://www.gov.uk/guidance/find-government-grants). Published 2026. Accessed 23 December 2026.
+3. <a id="endnote-3"></a> Wikipedia, “Taxation in the United Kingdom”, [https://en.wikipedia.org/wiki/Taxation\_in\_the\_United\_Kingdom](https://en.wikipedia.org/wiki/Taxation_in_the_United_Kingdom). Updated 2026. Accessed 23 December 2026.
+4. <a id="endnote-4"></a> Grant UK, “Award-winning boilers, heat pumps & renewable heating”, [https://www.grantuk.com/](https://www.grantuk.com/). Published 2026. Accessed 23 December 2026.
+5. <a id="endnote-5"></a> MoneySavingExpert, “Solar panels: Are they worth it?”, [https://www.moneysavingexpert.com/utilities/solar-panels/](https://www.moneysavingexpert.com/utilities/solar-panels/). Published 2025. Accessed 23 December 2026.
+6. <a id="endnote-6"></a> Which?, “Solar panel battery storage”, [https://www.which.co.uk/reviews/solar-panels/article/solar-panels/solar-panel-battery-storage-a2AfJ0s5tCyT](https://www.which.co.uk/reviews/solar-panels/article/solar-panels/solar-panel-battery-storage-a2AfJ0s5tCyT). Published 2026. Accessed 23 December 2026.
+7. <a id="endnote-7"></a> The Guardian, “Cut cost of loans for solar panels on UK homes, ministers urged”, [https://www.theguardian.com/environment/2026/aug/21/cut-cost-of-loans-for-solar-panels-on-uk-homes-ministers-urged](https://www.theguardian.com/environment/2026/aug/21/cut-cost-of-loans-for-solar-panels-on-uk-homes-ministers-urged). Published 2026. Accessed 23 December 2026.
+8. <a id="endnote-8"></a> The Guardian, “Solar panels could cut fuel-poor UK families’ energy bills by 24%, says study”, [https://www.theguardian.com/environment/2025/feb/13/solar-panels-could-cut-energy-bills-by-quarter-fuel-poor-uk-families-study](https://www.theguardian.com/environment/2025/feb/13/solar-panels-could-cut-energy-bills-by-quarter-fuel-poor-uk-families-study). Published 2025. Accessed 23 December 2026.
+9. <a id="endnote-9"></a> MCS, “Standards & Tools Library”, [https://mcscertified.com/standards-tools-library/](https://mcscertified.com/standards-tools-library/). Updated 2026. Accessed 25 December 2026.

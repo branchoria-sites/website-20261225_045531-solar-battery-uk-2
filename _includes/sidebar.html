@@ -24,6 +24,7 @@
       <a class="sidebar-link sidebar-link-home{% if page.home or page.url == '/' %} is-current{% endif %}" href="{{ '/' | relative_url }}" title="{{ ui.home | default: 'Home' | escape }}" aria-label="{{ ui.home | default: 'Home' | escape }}" data-sidebar-search="home landing page"{% if page.home or page.url == '/' %} aria-current="page"{% endif %}>{{ ui.home | default: 'Home' }}</a>
     </li>
     {% endif %}
+    {% unless page.home %}
     {% for item in sidebar_items %}
     {% assign sidebar_item_url = item.url | default: item.permalink %}
     {% if sidebar_item_url == nil or sidebar_item_url == '' %}
@@ -70,6 +71,7 @@
       {% endif %}
     </li>
     {% endfor %}
+    {% endunless %}
   </ul>
 {% if tree_level == 1 %}
 </nav>

@@ -14,6 +14,7 @@
           <button class="footer-link footer-link-button" type="button" data-footer-back-to-top>Back to top</button>
         </div>
       </nav>
+{% unless page.home %}
       <section class="footer-group" aria-label="Main topic">
         <p class="footer-heading">Main topic</p>
         <p class="footer-copy">Start with the main overview, then explore the related pages.</p>
@@ -21,6 +22,7 @@
       <a class="footer-link" href="{{ '/solar-panels-and-home-batteries/' | relative_url }}">Solar Panels and Home Batteries for a Typical UK Home in 2026</a>
         </div>
       </section>
+{% endunless %}
       <section class="footer-group" aria-label="How to use this site">
         <p class="footer-heading">Use this site</p>
         <p class="footer-copy">Start on the homepage. Use Search pages to search the collection, and open Topics or Outline when you want extra navigation.</p>
