@@ -493,9 +493,9 @@ branch_preview_limit: 8
 parent_contents_permalink: /solar-panels-and-home-batteries-for-a-typical-uk-h/contents/
 up_link:
   basename: solar_panels_and_home_batteries_fo_ab6768
-  title: solar panels and home batteries for a typical UK h
+  title: Solar Panels and Home Batteries for UK Homes in 2026
   permalink: /solar-panels-and-home-batteries/
-  short_title: solar panels and home batteries for a typical UK h
+  short_title: Solar Panels and Home Batteries for UK Homes in 2026
   heading_title: Solar Panels and Home Batteries for UK Homes in 2026
 toc_items:
 - level: 2
@@ -549,7 +549,9 @@ image: /assets/images/solar_panels_and_home_batteries_fo_ab6768_ev_owners_and_ti
 share_hook: How much an EV adds to household demand
 social_card_layout: image
 social_image_alt: Preview card for "EV owners, time of use tariffs and home batteries", with the selected article image beside the title.
-overview_data:
+archetype: consumer_research
+page_role: overview
+role_data:
   key_facts:
   - For most EV owners in 2026, solar is still worth pricing, but a home battery is a much closer call than the sales pitch suggests.
   - An electric car roughly doubles a typical household's electricity demand, which makes the combination of solar and a time-of-use tariff genuinely powerful — you can charge the car on cheap overnight power and use solar by day.
@@ -572,12 +574,31 @@ decision_summary:
   - Solar output can be prioritised into EV charging when the equipment and setup are compatible, but existing panels do not connect directly to the charger.
   - Ten-year cost of ownership is dominated by upfront capital; the running cost of a battery is modest, but so is the annual saving unless the tariff spread is wide.
   - The evidence available for this page did not verify current 2026 per-kWh rates for named tariffs, so confirm rates, windows and export terms with the supplier before committing.
+site_identity:
+  version: 1
+  key: consumer
+  label: Buying guide
+  kicker: Buying guide
+  aria_label: Decision shortcuts
+  at_a_glance: The short answer
+  nav:
+    branch_kicker: Buying guide
+    branch_heading: Related buying guides
+  role: overview
+  heading: Decision shortcuts
+  jumps:
+  - label: The short answer
+    href: '#the-short-answer'
+  - label: Time-of-use tariffs compared
+    href: '#time-of-use-tariffs-compared'
+  - label: Ten-year cost of ownership for an EV owner
+    href: '#ten-year-cost-of-ownership-for-an-ev-owner'
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
 
 <!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search retrieval=enabled sources=3 grounding=retrieved citations=from-retrieved-sources -->
 
-Related pages in this guide: [Costs and payback 2026]({{ 'solar-and-battery-costs-payback/' | relative_url }}), [Grants, VAT and export payments]({{ 'grants-vat-relief-and-export-payments/' | relative_url }}) and [Glossary]({{ 'solar-and-home-battery-glossary-key/' | relative_url }}).
+Compare with: [Costs and payback 2026]({{ 'solar-and-battery-costs-payback/' | relative_url }}), [Grants, VAT and export payments]({{ 'grants-vat-relief-and-export-payments/' | relative_url }}) and [Glossary]({{ 'solar-and-home-battery-glossary-key/' | relative_url }}).
 
 
 
@@ -591,17 +612,17 @@ For most EV owners in 2026, solar is still worth pricing, but a home battery is 
 
 <!-- HIERARCHY_NAV_START -->
 
-<aside class="related-reports" aria-label="Related pages">
-<h2>Follow this branch</h2>
+<aside class="related-reports" aria-label="Related guides">
+<h2>Related buying guides</h2>
 <div class="related-reports-grid">
 <section class="related-reports-section related-reports-section-closest">
-<h3>More in this section</h3>
+<h3>More in this guide</h3>
 <ul>
 <li><a href="{{ '/which-solar-and-battery-setup-suits/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Which household are you?</span><span class="article-branch-link-heading">Which solar and battery setup suits your household?</span></a></li>
-<li><a href="{{ '/how-solar-panels-and-home-batteries-work/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How solar panels and home batteries work in a UK home</span></a></li>
-<li><a href="{{ '/faq-and-myths/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">FAQ and myths</span><span class="article-branch-link-heading">Solar panels and home batteries: questions and myths</span></a></li>
+<li><a href="{{ '/solar-and-batteries-for-flats-renters/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Flats, renters and leaseholders</span><span class="article-branch-link-heading">Solar and batteries for flats, renters, leaseholders</span></a></li>
+<li><a href="{{ '/sources-and-verification/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Sources and verification</span><span class="article-branch-link-heading">Sources, official data and how to verify claims</span></a></li>
+<li><a href="{{ '/solar-panels-and-home-batteries/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">solar panels and home batteries for a typical UK h</span><span class="article-branch-link-heading">Solar Panels and Home Batteries for UK Homes in 2026</span></a></li>
 <li><a href="{{ '/solar-only-vs-solar-plus-battery-vs/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar only vs solar plus battery vs battery only</span></a></li>
-<li><a href="{{ '/solar-and-battery-costs-payback/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar and battery costs, payback and savings in 2026</span></a></li>
 </ul>
 </section>
 </div>

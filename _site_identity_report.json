@@ -1,0 +1,9 @@
+{
+  "archetype": "consumer_research",
+  "home_updated": true,
+  "identity": "consumer",
+  "pages_scanned": 15,
+  "pages_updated": 15,
+  "schema": "site_identity_layer/1",
+  "version": 1
+}

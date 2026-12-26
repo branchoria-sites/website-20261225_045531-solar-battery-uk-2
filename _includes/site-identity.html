@@ -1,0 +1,56 @@
+{%- comment -%}
+Subject-specific identity band. The generator writes the `site_identity`
+front-matter payload (scripts/site_identity_layer.py) for course, archive and
+consumer sites; generic/editorial sites and localized builds carry no payload
+and this include renders zero bytes. Header stays h2-free so the page outline
+is unchanged (the band is navigation, not an article section).
+{%- endcomment -%}
+{%- assign si = page.site_identity -%}
+{%- if si and si.key and si.key != 'editorial' and page.home != true -%}
+<nav class="si-band si-band--{{ si.key | escape }}" data-site-identity="{{ si.key | escape }}" aria-label="{{ si.aria_label | default: si.heading | default: si.label | escape }}">
+  <header class="si-band-head">
+    <p class="si-band-kicker">{{ si.kicker | default: si.label | escape }}</p>
+    <p class="si-band-heading">{{ si.heading | escape }}</p>
+    {%- if si.position_label -%}
+    <p class="si-band-position">{{ si.position_label | escape }}</p>
+    {%- endif -%}
+  </header>
+  {%- if si.key == 'archive' and si.chronology and si.chronology.size > 0 -%}
+  <ol class="si-chronology">
+    {%- for event in si.chronology -%}
+    <li class="si-chronology-item"><span class="si-chronology-date">{{ event.date | escape }}</span><span class="si-chronology-title">{{ event.title | escape }}</span></li>
+    {%- endfor -%}
+  </ol>
+  {%- endif -%}
+  {%- if si.key == 'consumer' and si.jumps and si.jumps.size > 0 -%}
+  <ul class="si-jumps">
+    {%- for jump in si.jumps -%}
+    <li><a class="si-jump" href="{{ jump.href | escape }}">{{ jump.label | escape }}</a></li>
+    {%- endfor -%}
+  </ul>
+  {%- endif -%}
+  {%- if si.steps and si.steps.size > 0 -%}
+  <ol class="si-steps">
+    {%- for step in si.steps -%}
+    <li class="si-step{% if step.current %} si-step--current{% endif %}">
+      {%- if step.current -%}
+      <span class="si-step-link" aria-current="page">{{ step.title | escape }}</span>
+      {%- else -%}
+      <a class="si-step-link" href="{{ step.permalink | relative_url }}">{{ step.title | escape }}</a>
+      {%- endif -%}
+    </li>
+    {%- endfor -%}
+  </ol>
+  {%- endif -%}
+  {%- if si.previous or si.next -%}
+  <div class="si-pager">
+    {%- if si.previous -%}
+    <a class="si-pager-link si-pager-prev" href="{{ si.previous.permalink | relative_url }}"><span class="si-pager-label">Previous</span> {{ si.previous.title | escape }}</a>
+    {%- endif -%}
+    {%- if si.next -%}
+    <a class="si-pager-link si-pager-next" href="{{ si.next.permalink | relative_url }}"><span class="si-pager-label">Next</span> {{ si.next.title | escape }}</a>
+    {%- endif -%}
+  </div>
+  {%- endif -%}
+</nav>
+{%- endif -%}

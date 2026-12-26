@@ -537,7 +537,9 @@ image: /assets/images/solar_panels_and_home_batteries_fo_ab6768_faq_e75bc0-Illus
 share_hook: Grants, VAT and export payments
 social_card_layout: image
 social_image_alt: 'Preview card for "Solar panels and home batteries: questions and myths", with the selected article image beside the title.'
-overview_data:
+archetype: consumer_research
+page_role: overview
+role_data:
   key_facts:
   - 'Energy Saving Trust, “Solar panels: costs, savings and benefits explained”, https://energysavingtrust.org.uk/advice/solar-panels/. Published 2026. Accessed 23 December 2026.'
   - 'MoneySavingExpert, “Solar panels: Are they worth it?”, https://www.moneysavingexpert.com/utilities/solar-panels/. Published 2025. Accessed 23 December 2026.'
@@ -560,12 +562,29 @@ decision_summary:
   - Hot weather can reduce panel efficiency; bright, cooler conditions are often closer to optimum [5].
   - Correctly installed panels do not normally damage roofs, and workmanship or roof warranties should cover problems [6].
   - Export payments under the Smart Export Guarantee are income for exported electricity; grants and VAT relief are separate and should never be assumed [2].
+site_identity:
+  version: 1
+  key: consumer
+  label: Buying guide
+  kicker: Buying guide
+  aria_label: Decision shortcuts
+  at_a_glance: The short answer
+  nav:
+    branch_kicker: Buying guide
+    branch_heading: Related buying guides
+  role: overview
+  heading: Decision shortcuts
+  jumps:
+  - label: Costs and savings
+    href: '#costs-and-savings'
+  - label: Installation, maintenance and myths
+    href: '#installation-maintenance-and-myths'
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
 
 <!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search retrieval=enabled sources=11 grounding=retrieved citations=from-retrieved-sources -->
 
-Related pages in this guide: [Flats, renters and leaseholders]({{ 'solar-and-batteries-for-flats-renters/' | relative_url }}), [How solar and batteries work]({{ 'how-solar-panels-and-home-batteries-work/' | relative_url }}) and [Glossary]({{ 'solar-and-home-battery-glossary-key/' | relative_url }}).
+Compare with: [Flats, renters and leaseholders]({{ 'solar-and-batteries-for-flats-renters/' | relative_url }}), [How solar and batteries work]({{ 'how-solar-panels-and-home-batteries-work/' | relative_url }}) and [Glossary]({{ 'solar-and-home-battery-glossary-key/' | relative_url }}).
 
 
 
@@ -574,11 +593,11 @@ Related pages in this guide: [Flats, renters and leaseholders]({{ 'solar-and-bat
 
 <!-- HIERARCHY_NAV_START -->
 
-<aside class="related-reports" aria-label="Related pages">
-<h2>Follow this branch</h2>
+<aside class="related-reports" aria-label="Related guides">
+<h2>Related buying guides</h2>
 <div class="related-reports-grid">
 <section class="related-reports-section related-reports-section-closest">
-<h3>More in this section</h3>
+<h3>More in this guide</h3>
 <ul>
 <li><a href="{{ '/solar-only-vs-solar-plus-battery-vs/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar only vs solar plus battery vs battery only</span></a></li>
 <li><a href="{{ '/which-solar-and-battery-setup-suits/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Which household are you?</span><span class="article-branch-link-heading">Which solar and battery setup suits your household?</span></a></li>
@@ -641,6 +660,7 @@ Most solar questions in 2026 come down to four things: what it costs, whether it
 
 
 
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame youtube-embed-consent-gated" data-phoenix-embed="youtube" data-video-id="PwJsmmt4cdo" data-embed-src="https://www.youtube-nocookie.com/embed/PwJsmmt4cdo" data-embed-title="Can Plug-in Solar Work With Existing Solar &amp; Batteries?"><button type="button" class="youtube-embed-consent-play" data-phoenix-embed-play><span class="visually-hidden">Play video: Can Plug-in Solar Work With Existing Solar &amp; Batteries?</span><span class="youtube-embed-link-kicker">YouTube</span><span class="youtube-embed-title">Can Plug-in Solar Work With Existing Solar &amp; Batteries?</span><span class="youtube-embed-consent-note">Play loads YouTube only after you consent.</span></button><noscript><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=PwJsmmt4cdo" target="_blank" rel="noopener noreferrer">Open on YouTube</a></noscript></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=PwJsmmt4cdo" target="_blank" rel="noopener noreferrer">Can Plug-in Solar Work With Existing Solar &amp; Batteries?</a></p><p class="youtube-embed-meta">Channel: Jonathan Tracey</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=PwJsmmt4cdo" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=PwJsmmt4cdo">Open on YouTube</a></p></div></div></div>
 
 ## Installation, maintenance and myths {#installation-maintenance-and-myths}
 

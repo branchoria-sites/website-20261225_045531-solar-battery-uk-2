@@ -698,6 +698,32 @@
     }
   }
 
+  function siteRelativePath(pathname, base) {
+    var path = pathname || "/";
+    var prefix = base || "";
+    if (prefix === "/") prefix = "";
+    if (prefix && path.indexOf(prefix) === 0) {
+      var rest = path.slice(prefix.length);
+      path = rest || "/";
+    }
+    if (path.charAt(0) !== "/") path = "/" + path;
+    return path;
+  }
+
+  function mapEntryForPath(pages, pathname, base) {
+    if (!pages) return null;
+    var path = siteRelativePath(pathname, base);
+    var candidates = [path];
+    if (path.length > 1 && path.charAt(path.length - 1) === "/") candidates.push(path.slice(0, -1));
+    else if (path.charAt(path.length - 1) !== "/") candidates.push(path + "/");
+    for (var i = 0; i < candidates.length; i += 1) {
+      if (Object.prototype.hasOwnProperty.call(pages, candidates[i]) && pages[candidates[i]]) {
+        return pages[candidates[i]];
+      }
+    }
+    return null;
+  }
+
   function injectForPage() {
     if (typeof fetch !== "function") return;
     if (location && location.protocol === "file:") return;
@@ -705,8 +731,8 @@
       .then(function (response) { return response && response.ok ? response.json() : null; })
       .then(function (payload) {
         if (!payload || !payload.pages) return;
-        var path = location.pathname;
-        var entry = payload.pages[path] || payload.pages[path + "/"] || payload.pages[path.replace(/\/$/, "")];
+        if (document.querySelector("[data-itool]")) return;
+        var entry = mapEntryForPath(payload.pages, location.pathname, BASE);
         if (!entry || !entry.html) return;
         var host = document.querySelector("article.article-body") || document.querySelector("article") ||
           document.querySelector("main");
@@ -733,8 +759,12 @@
     injectForPage();
   }
 
+  window.__interactiveToolsStart = start;
+
   window.__interactiveTools = {
-    version: 1,
+    version: 2,
+    siteRelativePath: siteRelativePath,
+    mapEntryForPath: mapEntryForPath,
     elementMatches: elementMatches,
     filterElements: filterElements,
     caseMatches: caseMatches,

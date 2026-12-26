@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-25T15:18:40",
+  "generated_at": "2026-12-25T20:44:25",
   "gate": "stage4_built_site_commerce",
   "mode": "fail",
   "passed": true,
   "measured": true,
   "reason": "",
   "site_roots": [
-    "D:\\Pholi2\\worktrees\\pm-solar-2026\\output\\_WORKFLOW_2026-12-25_004605\\_stage4_publish_repo_20261225_051146\\_site_local_smoke"
+    "D:\\Pholi2\\worktrees\\pm-solar-2026\\output\\_WORKFLOW_2026-12-25_004605\\_stage4_publish_repo_20261225_195401\\_site_local_smoke"
   ],
   "html_pages": 28,
   "rendered_totals": {

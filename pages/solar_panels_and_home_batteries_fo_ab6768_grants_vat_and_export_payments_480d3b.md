@@ -544,7 +544,9 @@ image: /assets/images/solar_panels_and_home_batteries_fo_ab6768_grants_vat_and_e
 share_hook: Grants and loans across the UK nations
 social_card_layout: image
 social_image_alt: Preview card for "Grants, VAT relief and export payments for solar 2026", with the selected article image beside the title.
-overview_data:
+archetype: consumer_research
+page_role: overview
+role_data:
   key_facts:
   - Nation-specific energy schemes. Scotland, Wales and Northern Ireland each run their own domestic energy programmes, and eligibility differs by nation, tenure and sometimes household income. A scheme available to a homeowner in one nation does not transfer.
   - Local authority and area-based schemes. Some councils and regional programmes offer targeted support for insulation, heating and, in some cases, solar and batteries. These are typically limited by postcode and by places, so they open and close.
@@ -566,12 +568,31 @@ decision_summary:
   - Grants are fragmented by nation and household; the published evidence supports only that a government grant-finding service exists, not any specific solar or battery grant amount.
   - The Boiler Upgrade Scheme is a heat pump scheme, not a solar or battery grant, and should not be presented as one.
   - This page's published evidence could not verify current 2026 export tariff rates by name; rates quoted here are described qualitatively and must be confirmed with the supplier.
+site_identity:
+  version: 1
+  key: consumer
+  label: Buying guide
+  kicker: Buying guide
+  aria_label: Decision shortcuts
+  at_a_glance: The short answer
+  nav:
+    branch_kicker: Buying guide
+    branch_heading: Related buying guides
+  role: overview
+  heading: Decision shortcuts
+  jumps:
+  - label: 'The short answer: three mechanisms, three checks'
+    href: '#the-short-answer-three-mechanisms-three-checks'
+  - label: Grants and loans across the UK nations
+    href: '#grants-and-loans-across-the-uk-nations'
+  - label: Paperwork and eligibility checklist
+    href: '#paperwork-and-eligibility-checklist'
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
 
 <!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search retrieval=enabled sources=14 grounding=retrieved citations=from-retrieved-sources -->
 
-Related pages in this guide: [Costs and payback 2026]({{ 'solar-and-battery-costs-payback/' | relative_url }}) and [Glossary]({{ 'solar-and-home-battery-glossary-key/' | relative_url }}).
+Compare with: [Costs and payback 2026]({{ 'solar-and-battery-costs-payback/' | relative_url }}) and [Glossary]({{ 'solar-and-home-battery-glossary-key/' | relative_url }}).
 
 
 
@@ -585,17 +606,17 @@ Support for solar panels and home batteries in the UK in 2026 comes through thre
 
 <!-- HIERARCHY_NAV_START -->
 
-<aside class="related-reports" aria-label="Related pages">
-<h2>Follow this branch</h2>
+<aside class="related-reports" aria-label="Related guides">
+<h2>Related buying guides</h2>
 <div class="related-reports-grid">
 <section class="related-reports-section related-reports-section-closest">
-<h3>More in this section</h3>
+<h3>More in this guide</h3>
 <ul>
 <li><a href="{{ '/solar-only-vs-solar-plus-battery-vs/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar only vs solar plus battery vs battery only</span></a></li>
-<li><a href="{{ '/sources-and-verification/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Sources and verification</span><span class="article-branch-link-heading">Sources, official data and how to verify claims</span></a></li>
+<li><a href="{{ '/solar-and-battery-costs-payback/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar and battery costs, payback and savings in 2026</span></a></li>
+<li><a href="{{ '/faq-and-myths/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">FAQ and myths</span><span class="article-branch-link-heading">Solar panels and home batteries: questions and myths</span></a></li>
 <li><a href="{{ '/which-solar-and-battery-setup-suits/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Which household are you?</span><span class="article-branch-link-heading">Which solar and battery setup suits your household?</span></a></li>
 <li><a href="{{ '/how-solar-panels-and-home-batteries-work/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How solar panels and home batteries work in a UK home</span></a></li>
-<li><a href="{{ '/solar-and-battery-costs-payback/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar and battery costs, payback and savings in 2026</span></a></li>
 </ul>
 </section>
 </div>

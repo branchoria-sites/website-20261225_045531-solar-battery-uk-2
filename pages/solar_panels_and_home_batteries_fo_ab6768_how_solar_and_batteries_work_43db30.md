@@ -546,7 +546,9 @@ image: /assets/images/solar_panels_and_home_batteries_fo_ab6768_how_solar_and_ba
 share_hook: How much a typical UK system generates
 social_card_layout: image
 social_image_alt: Preview card for "How solar panels and home batteries work in a UK home", with the selected article image beside the title.
-overview_data:
+archetype: consumer_research
+page_role: overview
+role_data:
   key_facts:
   - A typical UK rooftop solar system turns daylight into direct-current electricity, uses an inverter to convert it into alternating current for household appliances, and sends any surplus either to the grid or into a home battery.
   - The battery does not generate electricity; it shifts it in time, usually from sunny midday to evening or from a cheap off-peak tariff window to a peak period.
@@ -569,12 +571,27 @@ decision_summary:
   - Without a battery, surplus solar is exported and paid under the Smart Export Guarantee; a battery stores surplus or off-peak mains power for later [4][9].
   - Average solar installation cost is around £7,600, with break-even often around ten years before any battery [7][9].
   - A battery's value depends on tariff spreads, cycling, capacity and losses, so treat its payback as scenario-specific [4].
+site_identity:
+  version: 1
+  key: consumer
+  label: Buying guide
+  kicker: Buying guide
+  aria_label: Decision shortcuts
+  at_a_glance: The short answer
+  nav:
+    branch_kicker: Buying guide
+    branch_heading: Related buying guides
+  role: overview
+  heading: Decision shortcuts
+  jumps:
+  - label: 'The short answer: solar makes, a battery shifts'
+    href: '#the-short-answer-solar-makes-a-battery-shifts'
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
 
 <!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search retrieval=enabled sources=13 grounding=retrieved citations=from-retrieved-sources -->
 
-Related pages in this guide: [Costs and payback 2026]({{ 'solar-and-battery-costs-payback/' | relative_url }}) and [Glossary]({{ 'solar-and-home-battery-glossary-key/' | relative_url }}).
+Compare with: [Costs and payback 2026]({{ 'solar-and-battery-costs-payback/' | relative_url }}) and [Glossary]({{ 'solar-and-home-battery-glossary-key/' | relative_url }}).
 
 
 
@@ -584,17 +601,17 @@ Related pages in this guide: [Costs and payback 2026]({{ 'solar-and-battery-cost
 
 <!-- HIERARCHY_NAV_START -->
 
-<aside class="related-reports" aria-label="Related pages">
-<h2>Follow this branch</h2>
+<aside class="related-reports" aria-label="Related guides">
+<h2>Related buying guides</h2>
 <div class="related-reports-grid">
 <section class="related-reports-section related-reports-section-closest">
-<h3>More in this section</h3>
+<h3>More in this guide</h3>
 <ul>
-<li><a href="{{ '/which-solar-and-battery-setup-suits/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Which household are you?</span><span class="article-branch-link-heading">Which solar and battery setup suits your household?</span></a></li>
-<li><a href="{{ '/faq-and-myths/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">FAQ and myths</span><span class="article-branch-link-heading">Solar panels and home batteries: questions and myths</span></a></li>
+<li><a href="{{ '/solar-and-home-battery-glossary-key/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar and home battery glossary: key terms and units</span></a></li>
+<li><a href="{{ '/choosing-an-installer/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Choosing an installer</span><span class="article-branch-link-heading">Choosing a solar installer: MCS, warranties and scams</span></a></li>
 <li><a href="{{ '/solar-panels-and-home-batteries/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">solar panels and home batteries for a typical UK h</span><span class="article-branch-link-heading">Solar Panels and Home Batteries for UK Homes in 2026</span></a></li>
 <li><a href="{{ '/solar-only-vs-solar-plus-battery-vs/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar only vs solar plus battery vs battery only</span></a></li>
-<li><a href="{{ '/solar-and-home-battery-glossary-key/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar and home battery glossary: key terms and units</span></a></li>
+<li><a href="{{ '/which-solar-and-battery-setup-suits/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Which household are you?</span><span class="article-branch-link-heading">Which solar and battery setup suits your household?</span></a></li>
 </ul>
 </section>
 </div>

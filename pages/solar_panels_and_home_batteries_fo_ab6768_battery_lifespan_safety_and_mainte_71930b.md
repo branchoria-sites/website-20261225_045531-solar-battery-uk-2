@@ -493,9 +493,9 @@ branch_preview_limit: 8
 parent_contents_permalink: /solar-panels-and-home-batteries-for-a-typical-uk-h/contents/
 up_link:
   basename: solar_panels_and_home_batteries_fo_ab6768
-  title: Solar Panels and Home Batteries for UK Homes in 2026
+  title: solar panels and home batteries for a typical UK h
   permalink: /solar-panels-and-home-batteries/
-  short_title: Solar Panels and Home Batteries for UK Homes in 2026
+  short_title: solar panels and home batteries for a typical UK h
   heading_title: Solar Panels and Home Batteries for UK Homes in 2026
 toc_items:
 - level: 2
@@ -540,7 +540,9 @@ image: /assets/images/solar_panels_and_home_batteries_fo_ab6768_battery_lifespan
 share_hook: LFP vs NMC chemistries compared
 social_card_layout: image
 social_image_alt: Preview card for "Home battery lifespan, degradation and safety in 2026", with the selected article image beside the title.
-overview_data:
+archetype: consumer_research
+page_role: overview
+role_data:
   key_facts:
   - A home battery in 2026 is usually specified to keep roughly 70% of its original usable capacity for around a decade.
   - 'That headline hides the parts that actually decide whether you get value: how hard it is cycled, how warm it runs, which chemistry it uses, and what the warranty promise is worth if the installer disappears.'
@@ -563,6 +565,25 @@ decision_summary:
   - 'Heat and gas evolution matter: electrolyte decomposition creates swelling and internal pressure and interacts with thermal behaviour, which is why siting and ventilation are safety issues [2].'
   - 'Used-car evidence gives a useful analogue: 8–9-year-old EVs retained a median 85% of new capacity in a study of over 8,000 vehicles, against typical warranties of 70% over eight years or 100,000 miles [4].'
   - LFP is cheaper and more sustainable but heavier, while NMC remains the most common lithium-ion chemistry in EVs [5]; all-solid-state cells are not yet a mainstream 2026 home-battery option [6].
+site_identity:
+  version: 1
+  key: consumer
+  label: Buying guide
+  kicker: Buying guide
+  aria_label: Decision shortcuts
+  at_a_glance: The short answer
+  nav:
+    branch_kicker: Buying guide
+    branch_heading: Related buying guides
+  role: overview
+  heading: Decision shortcuts
+  jumps:
+  - label: The short answer
+    href: '#the-short-answer'
+  - label: LFP vs NMC chemistries compared
+    href: '#lfp-vs-nmc-chemistries-compared'
+  - label: What to check in a battery warranty
+    href: '#what-to-check-in-a-battery-warranty'
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
 
@@ -570,7 +591,7 @@ decision_summary:
 
 For the wider context, see [Solar panels and home batteries: questions and myths]({{ 'faq-and-myths/' | relative_url }}), and [Sources, official data and how to verify claims]({{ 'sources-and-verification/' | relative_url }}) for a related branch.
 
-Related pages in this guide: [Costs and payback 2026]({{ 'solar-and-battery-costs-payback/' | relative_url }}) and [Glossary]({{ 'solar-and-home-battery-glossary-key/' | relative_url }}).
+Compare with: [Costs and payback 2026]({{ 'solar-and-battery-costs-payback/' | relative_url }}) and [Glossary]({{ 'solar-and-home-battery-glossary-key/' | relative_url }}).
 
 
 
@@ -580,17 +601,17 @@ Related pages in this guide: [Costs and payback 2026]({{ 'solar-and-battery-cost
 
 <!-- HIERARCHY_NAV_START -->
 
-<aside class="related-reports" aria-label="Related pages">
-<h2>Follow this branch</h2>
+<aside class="related-reports" aria-label="Related guides">
+<h2>Related buying guides</h2>
 <div class="related-reports-grid">
 <section class="related-reports-section related-reports-section-closest">
-<h3>More in this section</h3>
+<h3>More in this guide</h3>
 <ul>
-<li><a href="{{ '/solar-and-battery-costs-payback/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar and battery costs, payback and savings in 2026</span></a></li>
 <li><a href="{{ '/solar-and-home-battery-glossary-key/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar and home battery glossary: key terms and units</span></a></li>
-<li><a href="{{ '/solar-and-batteries-for-flats-renters/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Flats, renters and leaseholders</span><span class="article-branch-link-heading">Solar and batteries for flats, renters, leaseholders</span></a></li>
+<li><a href="{{ '/how-solar-panels-and-home-batteries-work/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How solar panels and home batteries work in a UK home</span></a></li>
 <li><a href="{{ '/choosing-an-installer/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Choosing an installer</span><span class="article-branch-link-heading">Choosing a solar installer: MCS, warranties and scams</span></a></li>
-<li><a href="{{ '/solar-panels-and-home-batteries/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">solar panels and home batteries for a typical UK h</span><span class="article-branch-link-heading">Solar Panels and Home Batteries for UK Homes in 2026</span></a></li>
+<li><a href="{{ '/solar-only-vs-solar-plus-battery-vs/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar only vs solar plus battery vs battery only</span></a></li>
+<li><a href="{{ '/which-solar-and-battery-setup-suits/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Which household are you?</span><span class="article-branch-link-heading">Which solar and battery setup suits your household?</span></a></li>
 </ul>
 </section>
 </div>

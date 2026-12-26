@@ -493,9 +493,9 @@ branch_preview_limit: 8
 parent_contents_permalink: /solar-panels-and-home-batteries-for-a-typical-uk-h/contents/
 up_link:
   basename: solar_panels_and_home_batteries_fo_ab6768
-  title: Solar Panels and Home Batteries for UK Homes in 2026
+  title: solar panels and home batteries for a typical UK h
   permalink: /solar-panels-and-home-batteries/
-  short_title: Solar Panels and Home Batteries for UK Homes in 2026
+  short_title: solar panels and home batteries for a typical UK h
   heading_title: Solar Panels and Home Batteries for UK Homes in 2026
 toc_items:
 - level: 2
@@ -549,7 +549,9 @@ image: /assets/images/solar_panels_and_home_batteries_fo_ab6768_installers_mcs_a
 share_hook: What a good quote and survey include
 social_card_layout: image
 social_image_alt: 'Preview card for "Choosing a solar installer: MCS, warranties and scams", with the selected article image beside the title.'
-overview_data:
+archetype: consumer_research
+page_role: overview
+role_data:
   key_facts:
   - MCS / Flexi-Orb — certification of the installer and the installation against published standards, and the basis for the certificate used in export payment registration.
   - TrustMark — a government-endorsed quality scheme covering a range of trades including renewable energy work; membership is a useful independent signal of process and dispute handling.
@@ -572,12 +574,35 @@ decision_summary:
   - Quotes that look identical at headline level usually differ in design, savings realism, warranties and aftercare [1].
   - Illustrative installer-published pricing puts a typical installation around £4,000–£8,000 depending on property size, equipment and whether a battery is included [3]; the UK average used elsewhere in this guide is around £7,600 [10].
   - Mis-selling usually involves pressure, financing complexity, or promised rather than estimated savings; the strongest scam statistics available are US data, not UK figures [4].
+site_identity:
+  version: 1
+  key: consumer
+  label: Buying guide
+  kicker: Buying guide
+  aria_label: Decision shortcuts
+  at_a_glance: The short answer
+  nav:
+    branch_kicker: Buying guide
+    branch_heading: Related buying guides
+  role: overview
+  heading: Decision shortcuts
+  jumps:
+  - label: The short answer
+    href: '#the-short-answer'
+  - label: MCS and other installer certifications
+    href: '#mcs-and-other-installer-certifications'
+  - label: What a good quote and survey include
+    href: '#what-a-good-quote-and-survey-include'
+  - label: Warranties, guarantees and performance estimates
+    href: '#warranties-guarantees-and-performance-estimates'
+  - label: 'Before you sign: installer checklist'
+    href: '#before-you-sign-installer-checklist'
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
 
 <!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search retrieval=enabled sources=7 grounding=retrieved citations=from-retrieved-sources -->
 
-Related pages in this guide: [Grants, VAT and export payments]({{ 'grants-vat-relief-and-export-payments/' | relative_url }}) and [Costs and payback 2026]({{ 'solar-and-battery-costs-payback/' | relative_url }}).
+Compare with: [Grants, VAT and export payments]({{ 'grants-vat-relief-and-export-payments/' | relative_url }}) and [Costs and payback 2026]({{ 'solar-and-battery-costs-payback/' | relative_url }}).
 
 ## Introduction {#introduction}
 
@@ -587,17 +612,17 @@ Choosing an installer is the part of the solar decision most likely to go wrong,
 
 <!-- HIERARCHY_NAV_START -->
 
-<aside class="related-reports" aria-label="Related pages">
-<h2>Follow this branch</h2>
+<aside class="related-reports" aria-label="Related guides">
+<h2>Related buying guides</h2>
 <div class="related-reports-grid">
 <section class="related-reports-section related-reports-section-closest">
-<h3>More in this section</h3>
+<h3>More in this guide</h3>
 <ul>
-<li><a href="{{ '/solar-and-battery-costs-payback/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar and battery costs, payback and savings in 2026</span></a></li>
 <li><a href="{{ '/solar-and-home-battery-glossary-key/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar and home battery glossary: key terms and units</span></a></li>
-<li><a href="{{ '/solar-panels-and-home-batteries/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">solar panels and home batteries for a typical UK h</span><span class="article-branch-link-heading">Solar Panels and Home Batteries for UK Homes in 2026</span></a></li>
 <li><a href="{{ '/solar-only-vs-solar-plus-battery-vs/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar only vs solar plus battery vs battery only</span></a></li>
 <li><a href="{{ '/which-solar-and-battery-setup-suits/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Which household are you?</span><span class="article-branch-link-heading">Which solar and battery setup suits your household?</span></a></li>
+<li><a href="{{ '/how-solar-panels-and-home-batteries-work/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How solar panels and home batteries work in a UK home</span></a></li>
+<li><a href="{{ '/solar-and-battery-costs-payback/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar and battery costs, payback and savings in 2026</span></a></li>
 </ul>
 </section>
 </div>

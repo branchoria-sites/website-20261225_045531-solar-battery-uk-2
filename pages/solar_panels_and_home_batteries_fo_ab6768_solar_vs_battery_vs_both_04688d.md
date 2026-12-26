@@ -546,7 +546,9 @@ image: /assets/images/solar_panels_and_home_batteries_fo_ab6768_solar_vs_battery
 share_hook: Upfront cost, running cost and payback
 social_card_layout: image
 social_image_alt: Preview card for "Solar only vs solar plus battery vs battery only", with the selected article image beside the title.
-overview_data:
+archetype: consumer_research
+page_role: overview
+role_data:
   key_facts:
   - For most typical UK homes in 2026, the default comparison is solar only first, solar plus battery second.
   - Solar only generates electricity, and its upfront cost is lower because it does not include a battery.
@@ -569,12 +571,31 @@ decision_summary:
   - Battery only does not generate electricity; it is a time-of-use arbitrage or backup product and needs a suitable tariff.
   - Compliant plug-in solar has been allowed in Great Britain since 27 August 2026, with a maximum AC output of 800W, but home battery storage has separate rules.
   - The evidence supports the direction of these trade-offs, not a single universal payback figure.
+site_identity:
+  version: 1
+  key: consumer
+  label: Buying guide
+  kicker: Buying guide
+  aria_label: Decision shortcuts
+  at_a_glance: The short answer
+  nav:
+    branch_kicker: Buying guide
+    branch_heading: Related buying guides
+  role: overview
+  heading: Decision shortcuts
+  jumps:
+  - label: 'The short answer: choose by timing, not by technology label'
+    href: '#the-short-answer-choose-by-timing-not-by-technology-label'
+  - label: The four options compared
+    href: '#the-four-options-compared'
+  - label: Upfront cost, running cost and payback
+    href: '#upfront-cost-running-cost-and-payback'
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
 
 <!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search retrieval=enabled sources=6 grounding=retrieved citations=from-retrieved-sources -->
 
-Related pages in this guide: [Glossary]({{ 'solar-and-home-battery-glossary-key/' | relative_url }}) and [FAQ and myths]({{ 'faq-and-myths/' | relative_url }}).
+Compare with: [Glossary]({{ 'solar-and-home-battery-glossary-key/' | relative_url }}) and [FAQ and myths]({{ 'faq-and-myths/' | relative_url }}).
 
 ## Introduction {#introduction}
 
@@ -584,14 +605,14 @@ For most typical UK homes in 2026, the default comparison is solar only first, s
 
 <!-- HIERARCHY_NAV_START -->
 
-<aside class="related-reports" aria-label="Related pages">
-<h2>Follow this branch</h2>
+<aside class="related-reports" aria-label="Related guides">
+<h2>Related buying guides</h2>
 <div class="related-reports-grid">
 <section class="related-reports-section related-reports-section-closest">
-<h3>More in this section</h3>
+<h3>More in this guide</h3>
 <ul>
-<li><a href="{{ '/sources-and-verification/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Sources and verification</span><span class="article-branch-link-heading">Sources, official data and how to verify claims</span></a></li>
 <li><a href="{{ '/solar-and-battery-costs-payback/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar and battery costs, payback and savings in 2026</span></a></li>
+<li><a href="{{ '/faq-and-myths/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">FAQ and myths</span><span class="article-branch-link-heading">Solar panels and home batteries: questions and myths</span></a></li>
 <li><a href="{{ '/solar-and-home-battery-glossary-key/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar and home battery glossary: key terms and units</span></a></li>
 <li><a href="{{ '/how-solar-panels-and-home-batteries-work/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How solar panels and home batteries work in a UK home</span></a></li>
 <li><a href="{{ '/home-battery-lifespan-degradation/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Battery lifespan and safety</span><span class="article-branch-link-heading">Home battery lifespan, degradation and safety in 2026</span></a></li>

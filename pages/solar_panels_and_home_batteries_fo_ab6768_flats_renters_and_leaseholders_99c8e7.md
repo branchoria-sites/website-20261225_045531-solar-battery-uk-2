@@ -547,7 +547,9 @@ image: /assets/images/solar_panels_and_home_batteries_fo_ab6768_flats_renters_an
 share_hook: Planning, listed buildings and safety
 social_card_layout: image
 social_image_alt: Preview card for "Solar and batteries for flats, renters, leaseholders", with the selected article image beside the title.
-overview_data:
+archetype: consumer_research
+page_role: overview
+role_data:
   key_facts:
   - In 2026 a flat or a rental no longer means no solar.
   - Since 27 August 2026 households across Great Britain can buy plug-in solar kits and connect them to an ordinary wall socket, capped at 800W, with retail prices starting around £499.
@@ -570,6 +572,21 @@ decision_summary:
   - 'Placement is restricted: England''s updated permitted development rules ban mounting plug-in panels on wooden balconies, among other limits [3].'
   - Rooftop arrays on blocks need freeholder or landlord consent, and shared roof space brings shared cost, metering and maintenance questions.
   - Export payments such as the Smart Export Guarantee depend on MCS-certified installation and metered export, so a plug-in kit is typically not a route to export income [10][11].
+site_identity:
+  version: 1
+  key: consumer
+  label: Buying guide
+  kicker: Buying guide
+  aria_label: Decision shortcuts
+  at_a_glance: The short answer
+  nav:
+    branch_kicker: Buying guide
+    branch_heading: Related buying guides
+  role: overview
+  heading: Decision shortcuts
+  jumps:
+  - label: 'The short answer: three routes, in order of realism'
+    href: '#the-short-answer-three-routes-in-order-of-realism'
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
 
@@ -577,7 +594,7 @@ decision_summary:
 
 For the wider context, see [Solar panels and home batteries: questions and myths]({{ 'faq-and-myths/' | relative_url }}).
 
-Related pages in this guide: [How solar and batteries work]({{ 'how-solar-panels-and-home-batteries-work/' | relative_url }}), [Grants, VAT and export payments]({{ 'grants-vat-relief-and-export-payments/' | relative_url }}) and [Glossary]({{ 'solar-and-home-battery-glossary-key/' | relative_url }}).
+Compare with: [How solar and batteries work]({{ 'how-solar-panels-and-home-batteries-work/' | relative_url }}), [Grants, VAT and export payments]({{ 'grants-vat-relief-and-export-payments/' | relative_url }}) and [Glossary]({{ 'solar-and-home-battery-glossary-key/' | relative_url }}).
 
 
 
@@ -587,17 +604,17 @@ Related pages in this guide: [How solar and batteries work]({{ 'how-solar-panels
 
 <!-- HIERARCHY_NAV_START -->
 
-<aside class="related-reports" aria-label="Related pages">
-<h2>Follow this branch</h2>
+<aside class="related-reports" aria-label="Related guides">
+<h2>Related buying guides</h2>
 <div class="related-reports-grid">
 <section class="related-reports-section related-reports-section-closest">
-<h3>More in this section</h3>
+<h3>More in this guide</h3>
 <ul>
-<li><a href="{{ '/solar-and-battery-costs-payback/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar and battery costs, payback and savings in 2026</span></a></li>
-<li><a href="{{ '/solar-and-home-battery-glossary-key/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar and home battery glossary: key terms and units</span></a></li>
-<li><a href="{{ '/choosing-an-installer/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Choosing an installer</span><span class="article-branch-link-heading">Choosing a solar installer: MCS, warranties and scams</span></a></li>
+<li><a href="{{ '/which-solar-and-battery-setup-suits/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Which household are you?</span><span class="article-branch-link-heading">Which solar and battery setup suits your household?</span></a></li>
+<li><a href="{{ '/sources-and-verification/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Sources and verification</span><span class="article-branch-link-heading">Sources, official data and how to verify claims</span></a></li>
 <li><a href="{{ '/solar-panels-and-home-batteries/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">solar panels and home batteries for a typical UK h</span><span class="article-branch-link-heading">Solar Panels and Home Batteries for UK Homes in 2026</span></a></li>
 <li><a href="{{ '/solar-only-vs-solar-plus-battery-vs/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar only vs solar plus battery vs battery only</span></a></li>
+<li><a href="{{ '/how-solar-panels-and-home-batteries-work/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How solar panels and home batteries work in a UK home</span></a></li>
 </ul>
 </section>
 </div>

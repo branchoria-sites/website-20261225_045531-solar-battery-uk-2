@@ -540,7 +540,9 @@ image: /assets/images/solar_panels_and_home_batteries_fo_ab6768_the_big_picture_
 share_hook: Key takeaways across the section
 social_card_layout: image
 social_image_alt: 'Preview card for "The big picture: how solar and batteries fit together", with the selected article image beside the title.'
-overview_data:
+archetype: consumer_research
+page_role: overview
+role_data:
   key_facts:
   - Generation first, storage second. Solar reduces imported electricity directly; a battery changes when electricity is used. Testing a battery on its own incremental saving over solar-only is the only reliable way to decide.
   - Specification beats headline price. Two quotes with the same panel count and a similar battery size can differ in how the system is designed for your home, how realistic the savings estimate is, and what warranties actually cover.
@@ -563,6 +565,19 @@ decision_summary:
   - Quote variation is mostly about system specification and installation profile, not installer margin [1].
   - Plug-in solar went on sale in the UK in August 2026 from roughly £400–£500 depending on capacity, widening the options for flats and renters [2].
   - A battery only pays to the extent it shifts electricity from cheap to expensive periods; in Australia, where one home in three has rooftop solar, batteries still reached only about 4% of households by the end of 2025 [4].
+site_identity:
+  version: 1
+  key: consumer
+  label: Buying guide
+  kicker: Buying guide
+  aria_label: Decision shortcuts
+  at_a_glance: The short answer
+  nav:
+    branch_kicker: Buying guide
+    branch_heading: Related buying guides
+  role: overview
+  heading: Decision shortcuts
+  jumps: []
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
 
@@ -580,17 +595,17 @@ The guide that follows answers one question in many parts: does solar, a battery
 
 <!-- HIERARCHY_NAV_START -->
 
-<aside class="related-reports" aria-label="Related pages">
-<h2>Follow this branch</h2>
+<aside class="related-reports" aria-label="Related guides">
+<h2>Related buying guides</h2>
 <div class="related-reports-grid">
 <section class="related-reports-section related-reports-section-closest">
-<h3>More in this section</h3>
+<h3>More in this guide</h3>
 <ul>
+<li><a href="{{ '/solar-and-battery-costs-payback/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar and battery costs, payback and savings in 2026</span></a></li>
 <li><a href="{{ '/solar-only-vs-solar-plus-battery-vs/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar only vs solar plus battery vs battery only</span></a></li>
 <li><a href="{{ '/grants-vat-relief-and-export-payments/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Grants, VAT and export payments</span><span class="article-branch-link-heading">Grants, VAT relief and export payments for solar 2026</span></a></li>
-<li><a href="{{ '/sources-and-verification/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Sources and verification</span><span class="article-branch-link-heading">Sources, official data and how to verify claims</span></a></li>
+<li><a href="{{ '/faq-and-myths/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">FAQ and myths</span><span class="article-branch-link-heading">Solar panels and home batteries: questions and myths</span></a></li>
 <li><a href="{{ '/how-solar-panels-and-home-batteries-work/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How solar panels and home batteries work in a UK home</span></a></li>
-<li><a href="{{ '/solar-and-battery-costs-payback/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar and battery costs, payback and savings in 2026</span></a></li>
 </ul>
 </section>
 </div>

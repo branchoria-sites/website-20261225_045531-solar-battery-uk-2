@@ -5,7 +5,7 @@ page_heading_title: "Solar Panels and Home Batteries for UK Homes in 2026"
 heading_title: "Solar Panels and Home Batteries for UK Homes in 2026"
 permalink: /
 home: true
-last_modified_at: "2026-12-25 19:45:35"
+last_modified_at: "2026-12-26 00:37:03"
 structured_data_article: false
 homepage_audience_mode: production
 homepage_copy_policy: polished
@@ -370,15 +370,21 @@ ui_strings:
   germany_state_map_fallback_summary: Open this German state file from the map.
 interactive_map: false
 header:
-  og_image: /assets/images/social-preview-social-2462c8b9ef.jpg
-  preview_image: /assets/images/social-preview-social-2462c8b9ef.jpg
-image: /assets/images/social-preview-social-2462c8b9ef.jpg
+  og_image: /assets/images/social-preview-social-a135d94340.jpg
+  preview_image: /assets/images/social-preview-social-a135d94340.jpg
+image: /assets/images/social-preview-social-a135d94340.jpg
 social_image_alt: Preview card for "Solar Panels and Home Batteries for UK Homes in 2026", with the article title in UK Solar & Battery Guide 2026 branding.
 social_card_layout: image
+site_identity:
+  version: 1
+  key: consumer
+  label: Buying guide
+  kicker: Buying guide
+  role: home
 ---
 <section class="home-structure-intro home-structure-intro--public-compact home-structure-intro--branch-index" data-home-public-intro>
 <div class="home-structure-intro-copy">
-<p class="home-structure-intro-kicker">Guide</p>
+<p class="home-structure-intro-kicker">Consumer guide</p>
 <h1 class="home-structure-intro-title">Solar Panels and Home Batteries for UK Homes in 2026</h1>
 <p class="home-structure-intro-summary">An independent, evidence-led guide to buying solar panels and a home battery in the UK in 2026: real costs, grants, VAT relief,...</p>
 <div class="home-structure-actions" aria-label="Homepage starting points">
@@ -409,10 +415,10 @@ social_card_layout: image
 </dl>
 </section>
 
-<section class="ed-home ed-home--generic" data-editorial-home data-editorial-archetype="generic" aria-labelledby="ed-home-title">
+<section class="ed-home ed-home--consumer_research" data-editorial-home data-editorial-archetype="consumer_research" aria-labelledby="ed-home-title">
 <header class="ed-home-head">
-<h2 class="ed-home-title" id="ed-home-title">Start here</h2>
-<p class="ed-home-lede">These pages are the shortest route into the subject, ordered from the overall picture to the detail.</p>
+<h2 class="ed-home-title" id="ed-home-title">Start with the decision you are making</h2>
+<p class="ed-home-lede">These pages follow the order a buying decision is usually made in: see the options side by side, weigh the trade-offs, check what to look for, then confirm the details that apply to you.</p>
 </header>
 <ol class="ed-home-route">
 <li class="ed-home-step">
@@ -421,8 +427,8 @@ social_card_layout: image
 <img src="{{ 'assets/images/solar_panels_and_home_batteries_fo_ab6768-Illustration-1-dark.svg' | relative_url }}" alt="For most typical UK homes in 2026, the sensible order is solar first, battery second." loading="lazy" decoding="async">
 </figure>
 <div class="ed-home-card-body">
-<p class="ed-home-step-meta"></p>
-<h3 class="ed-home-card-title"><a href="{{ '/solar-panels-and-home-batteries/' | relative_url }}">solar panels and home batteries for a typical UK h</a></h3>
+<p class="ed-home-step-meta"><span class="ed-home-step-role">Overview</span></p>
+<h3 class="ed-home-card-title"><a href="{{ '/solar-panels-and-home-batteries/' | relative_url }}">Solar Panels and Home Batteries for UK Homes in 2026</a></h3>
 <p class="ed-home-card-summary">For most typical UK homes in 2026, the sensible order is solar first, battery second. A rooftop solar system turns daylight into electricity you use immediately, and that self-consumption is where most of the saving comes from.</p>
 </div>
 </article>
@@ -433,8 +439,8 @@ social_card_layout: image
 <img src="{{ 'assets/images/solar_panels_and_home_batteries_fo_ab6768_faq_e75bc0-Illustration-1-dark.svg' | relative_url }}" alt="An FAQ page for UK homeowners that answers the most common questions and corrects myths about solar panels, home batteries…" loading="lazy" decoding="async">
 </figure>
 <div class="ed-home-card-body">
-<p class="ed-home-step-meta"></p>
-<h3 class="ed-home-card-title"><a href="{{ '/faq-and-myths/' | relative_url }}">FAQ and myths</a></h3>
+<p class="ed-home-step-meta"><span class="ed-home-step-role">Overview</span></p>
+<h3 class="ed-home-card-title"><a href="{{ '/faq-and-myths/' | relative_url }}">Solar panels and home batteries: questions and myths</a></h3>
 <p class="ed-home-card-summary">An FAQ page for UK homeowners that answers the most common questions and corrects myths about solar panels, home batteries, costs, grants and payback in 2026, with a page-level decision summary.</p>
 </div>
 </article>
@@ -445,8 +451,8 @@ social_card_layout: image
 <img src="{{ 'assets/images/solar_panels_and_home_batteries_fo_ab6768_sources_bce16d-Illustration-1-dark.svg' | relative_url }}" alt="A sources page for UK homeowners that lists the official datasets, regulations, reports and independent sources behind this…" loading="lazy" decoding="async">
 </figure>
 <div class="ed-home-card-body">
-<p class="ed-home-step-meta"></p>
-<h3 class="ed-home-card-title"><a href="{{ '/sources-and-verification/' | relative_url }}">Sources and verification</a></h3>
+<p class="ed-home-step-meta"><span class="ed-home-step-role">Overview</span></p>
+<h3 class="ed-home-card-title"><a href="{{ '/sources-and-verification/' | relative_url }}">Sources, official data and how to verify claims</a></h3>
 <p class="ed-home-card-summary">A sources page for UK homeowners that lists the official datasets, regulations, reports and independent sources behind this guide, including GOV.UK, Ofgem, Energy Saving Trust, MCS and DESNZ, and explains how to verify the key claims.</p>
 </div>
 </article>
@@ -457,7 +463,7 @@ social_card_layout: image
 <img src="{{ 'assets/images/solar_panels_and_home_batteries_fo_ab6768_glossary_407257-Illustration-1-dark.svg' | relative_url }}" alt="A glossary page for UK homeowners that defines the key solar and home battery terms, units, standards and certifications in…" loading="lazy" decoding="async">
 </figure>
 <div class="ed-home-card-body">
-<p class="ed-home-step-meta"></p>
+<p class="ed-home-step-meta"><span class="ed-home-step-role">Overview</span></p>
 <h3 class="ed-home-card-title"><a href="{{ '/solar-and-home-battery-glossary-key/' | relative_url }}">Solar and home battery glossary: key terms and units</a></h3>
 <p class="ed-home-card-summary">A glossary page for UK homeowners that defines the key solar and home battery terms, units, standards and certifications in plain English.</p>
 </div>
@@ -469,7 +475,7 @@ social_card_layout: image
 <img src="{{ 'assets/images/solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4-Illustration-1-dark.svg' | relative_url }}" alt="An explainer page for UK homeowners that answers what solar panels and a home battery cost to buy, run and pay back in…" loading="lazy" decoding="async">
 </figure>
 <div class="ed-home-card-body">
-<p class="ed-home-step-meta"></p>
+<p class="ed-home-step-meta"><span class="ed-home-step-role">Overview</span></p>
 <h3 class="ed-home-card-title"><a href="{{ '/solar-and-battery-costs-payback/' | relative_url }}">Solar and battery costs, payback and savings in 2026</a></h3>
 <p class="ed-home-card-summary">An explainer page for UK homeowners that answers what solar panels and a home battery cost to buy, run and pay back in 2026, with real 2026 figures, a ten-year TCO table, a cost comparison table and a page-level decision summary.</p>
 </div>
@@ -482,7 +488,7 @@ social_card_layout: image
 <section id="home-full-index" class="home-mode-panel is-active home-adaptive-secondary" data-home-mode-panel="vertical" data-home-mode-label="Vertical">
 <section id="home-vertical-view" class="home-hierarchy-band home-vertical-shell" data-home-vertical-map aria-labelledby="home-vertical-heading" data-home-vertical-l1-count="13" data-home-vertical-top-count="1">
 <div class="home-hierarchy-band-head">
-<h2 class="home-band-heading" id="home-vertical-heading">Every page in this guide</h2>
+<h2 class="home-band-heading" id="home-vertical-heading">Explore the guide</h2>
 </div>
 <div class="home-vertical-tree" data-home-vertical-tree>
 <div class="home-vertical-node is-expanded is-locked-open" data-depth="1" data-level="1" data-node-id="node-solar-panels-and-home-batteries-fo-ab6768" data-semantic-level="root" data-home-vertical-locked-open="true" id="topic-vertical-solar-panels-and-home-batteries-fo-ab6768">

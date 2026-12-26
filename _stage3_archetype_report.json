@@ -1,13 +1,115 @@
 {
-  "pages": [],
-  "role_counts": {},
+  "pages": [
+    {
+      "archetype": "consumer_research",
+      "item_count": 5,
+      "page_role": "overview",
+      "source": "front_matter",
+      "title": "Solar Panels and Home Batteries for UK Homes in 2026"
+    },
+    {
+      "archetype": "consumer_research",
+      "item_count": 5,
+      "page_role": "overview",
+      "source": "front_matter",
+      "title": "Home battery lifespan, degradation and safety in 2026"
+    },
+    {
+      "archetype": "consumer_research",
+      "item_count": 5,
+      "page_role": "overview",
+      "source": "front_matter",
+      "title": "Solar and battery costs, payback and savings in 2026"
+    },
+    {
+      "archetype": "consumer_research",
+      "item_count": 5,
+      "page_role": "overview",
+      "source": "front_matter",
+      "title": "EV owners, time of use tariffs and home batteries"
+    },
+    {
+      "archetype": "consumer_research",
+      "item_count": 5,
+      "page_role": "overview",
+      "source": "front_matter",
+      "title": "Solar panels and home batteries: questions and myths"
+    },
+    {
+      "archetype": "consumer_research",
+      "item_count": 5,
+      "page_role": "overview",
+      "source": "front_matter",
+      "title": "Solar and batteries for flats, renters, leaseholders"
+    },
+    {
+      "archetype": "consumer_research",
+      "item_count": 5,
+      "page_role": "overview",
+      "source": "front_matter",
+      "title": "Solar and home battery glossary: key terms and units"
+    },
+    {
+      "archetype": "consumer_research",
+      "item_count": 4,
+      "page_role": "overview",
+      "source": "front_matter",
+      "title": "Grants, VAT relief and export payments for solar 2026"
+    },
+    {
+      "archetype": "consumer_research",
+      "item_count": 5,
+      "page_role": "overview",
+      "source": "front_matter",
+      "title": "How solar panels and home batteries work in a UK home"
+    },
+    {
+      "archetype": "consumer_research",
+      "item_count": 5,
+      "page_role": "overview",
+      "source": "front_matter",
+      "title": "Choosing a solar installer: MCS, warranties and scams"
+    },
+    {
+      "archetype": "consumer_research",
+      "item_count": 5,
+      "page_role": "overview",
+      "source": "front_matter",
+      "title": "Solar only vs solar plus battery vs battery only"
+    },
+    {
+      "archetype": "consumer_research",
+      "item_count": 5,
+      "page_role": "overview",
+      "source": "front_matter",
+      "title": "Sources, official data and how to verify claims"
+    },
+    {
+      "archetype": "consumer_research",
+      "item_count": 5,
+      "page_role": "overview",
+      "source": "front_matter",
+      "title": "The big picture: how solar and batteries fit together"
+    },
+    {
+      "archetype": "consumer_research",
+      "item_count": 5,
+      "page_role": "overview",
+      "source": "front_matter",
+      "title": "Which solar and battery setup suits your household?"
+    }
+  ],
+  "role_counts": {
+    "overview": 14
+  },
   "schema_version": 1,
   "site": {
-    "archetype": "generic",
+    "archetype": "consumer_research",
     "brief_chars": 8569,
     "confidence": "high",
     "scores": {},
-    "source": "config",
+    "site_plan_found": true,
+    "source": "site_plan",
     "workflow_config_found": true
   }
 }

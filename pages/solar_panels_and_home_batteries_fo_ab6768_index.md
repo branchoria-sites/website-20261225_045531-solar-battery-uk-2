@@ -13,8 +13,8 @@ description: Guide to sub-topic pages of solar panels and home batteries for a t
   UK h, covering Battery lifespan and safety, Solar and battery costs, payback and
   savings in 2026 and EV owners and smart tariffs and more.
 breadcrumb_title: 'solar panels and home batteries for a typical UK h: All Topics'
-date: '2026-12-25 14:50:36'
-last_modified_at: '2026-12-25 14:50:36'
+date: '2026-12-26 00:35:23'
+last_modified_at: '2026-12-26 00:35:23'
 media_optional: true
 layout: default
 is_topic_index: true
@@ -27,6 +27,19 @@ parent_title: solar panels and home batteries for a typical UK h
 parent_nav_short_title: solar panels and home batteries for a typical UK h
 parent_permalink: /solar-panels-and-home-batteries/
 seo_title: 'solar panels and home batteries for a typical UK h: All'
+site_identity:
+  version: 1
+  key: consumer
+  label: Buying guide
+  kicker: Buying guide
+  aria_label: Decision shortcuts
+  at_a_glance: The short answer
+  nav:
+    branch_kicker: Buying guide
+    branch_heading: Related buying guides
+  role: ''
+  heading: Decision shortcuts
+  jumps: []
 header:
   og_image: /assets/images/solar_panels_and_home_batteries_fo_ab6768-overview-social-7085f8ebb5.jpg
 social_image_alt: Preview card for "Solar Panels and Home Batteries for UK Homes in

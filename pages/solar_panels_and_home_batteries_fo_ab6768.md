@@ -520,7 +520,9 @@ image: /assets/images/solar_panels_and_home_batteries_fo_ab6768-overview-social-
 share_hook: For most typical UK homes in 2026, the sensible order is solar first, battery second.
 social_card_layout: image
 social_image_alt: Preview card for "Solar Panels and Home Batteries for UK Homes in 2026", with the selected article image beside the title.
-overview_data:
+archetype: consumer_research
+page_role: overview
+role_data:
   key_facts:
   - Understand the machinery and the units. Start with how solar panels and home batteries work in a UK home. A kilowatt (kW) is power; a kilowatt-hour (kWh) is energy. A 4 kW array and a 10 kWh battery are different kinds of number.
   - Check your household and tenure. Use which solar and battery setup suits your household, then read solar panels and batteries for flats, renters and leaseholders and EV owners, time-of-use tariffs and home batteries if either applies.
@@ -543,6 +545,27 @@ decision_summary:
   - 'Plug-in solar can be a lower-cost option for some flats and renters where allowed: Carbon Brief estimates about £500 upfront, £110 annual saving and five-year payback for an 800W system [6].'
   - 'Support is conditional: grants, VAT relief and export payments are separate mechanisms and must be checked for your nation, tenure and installer before you sign.'
   - The evidence base is stronger on solar costs and savings than on a single UK battery payback; treat battery claims as scenario-specific.
+site_identity:
+  version: 1
+  key: consumer
+  label: Buying guide
+  kicker: Buying guide
+  aria_label: Decision shortcuts
+  at_a_glance: The short answer
+  nav:
+    branch_kicker: Buying guide
+    branch_heading: Related buying guides
+  role: overview
+  heading: Decision shortcuts
+  jumps:
+  - label: 'The short answer: solar first, battery second'
+    href: '#the-short-answer-solar-first-battery-second'
+  - label: What it costs and how payback works in 2026
+    href: '#what-it-costs-and-how-payback-works-in-2026'
+  - label: Grants, VAT relief and export payments
+    href: '#grants-vat-relief-and-export-payments'
+  - label: Common questions and myths
+    href: '#common-questions-and-myths'
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
 
@@ -559,11 +582,11 @@ decision_summary:
 
 <!-- HIERARCHY_NAV_START -->
 
-<aside class="related-reports" aria-label="Related pages">
-<h2>Follow this branch</h2>
+<aside class="related-reports" aria-label="Related guides">
+<h2>Related buying guides</h2>
 <div class="related-reports-grid">
 <section class="related-reports-section related-reports-section-closest">
-<h3>More in this section</h3>
+<h3>More in this guide</h3>
 <ul>
 <li><a href="{{ '/how-solar-panels-and-home-batteries-work/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How solar panels and home batteries work in a UK home</span></a></li>
 <li><a href="{{ '/the-big-picture-how-solar-and-batteries/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">The big picture: how solar and batteries fit together</span></a></li>

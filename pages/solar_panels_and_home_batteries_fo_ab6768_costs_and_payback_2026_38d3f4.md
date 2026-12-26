@@ -493,9 +493,9 @@ branch_preview_limit: 8
 parent_contents_permalink: /solar-panels-and-home-batteries-for-a-typical-uk-h/contents/
 up_link:
   basename: solar_panels_and_home_batteries_fo_ab6768
-  title: Solar Panels and Home Batteries for UK Homes in 2026
+  title: solar panels and home batteries for a typical UK h
   permalink: /solar-panels-and-home-batteries/
-  short_title: Solar Panels and Home Batteries for UK Homes in 2026
+  short_title: solar panels and home batteries for a typical UK h
   heading_title: Solar Panels and Home Batteries for UK Homes in 2026
 toc_items:
 - level: 2
@@ -543,7 +543,9 @@ image: /assets/images/solar_panels_and_home_batteries_fo_ab6768_costs_and_paybac
 share_hook: 'The short answer: what solar and batteries cost in 2026'
 social_card_layout: image
 social_image_alt: Preview card for "Solar and battery costs, payback and savings in 2026", with the selected article image beside the title.
-overview_data:
+archetype: consumer_research
+page_role: overview
+role_data:
   key_facts:
   - Self-consumption. The more solar electricity the household uses in real time, the more valuable each kWh is, because it avoids a retail import rather than earning a smaller export payment. Daytime occupancy, home working, heat pumps and EV charging during the day all raise self-consumption.
   - Electricity price and tariff. Higher import prices increase the value of avoided imports, but a time-of-use tariff can change the calculation by making off-peak charging cheap and evening imports expensive. The Guardian’s 2026 report notes that high-interest loans can wipe out early savings.
@@ -566,12 +568,35 @@ decision_summary:
   - Plug-in solar is cheaper to try, with a £499 kit reported in 2026, but it is not a substitute for a rooftop array.
   - Ten-year TCO is shown gross of bill savings; battery additions in the table are illustrative planning figures because no single UK 2026 battery price is in the published evidence.
   - Check self-consumption, export rate, battery efficiency and degradation, and VAT or grant eligibility before signing.
+site_identity:
+  version: 1
+  key: consumer
+  label: Buying guide
+  kicker: Buying guide
+  aria_label: Decision shortcuts
+  at_a_glance: The short answer
+  nav:
+    branch_kicker: Buying guide
+    branch_heading: Related buying guides
+  role: overview
+  heading: Decision shortcuts
+  jumps:
+  - label: Typical installed costs by system size
+    href: '#typical-installed-costs-by-system-size'
+  - label: Running costs, savings and payback
+    href: '#running-costs-savings-and-payback'
+  - label: Ten-year total cost of ownership
+    href: '#ten-year-total-cost-of-ownership'
+  - label: What changes the payback
+    href: '#what-changes-the-payback'
+  - label: Assumptions, caveats and how to check a quote
+    href: '#assumptions-caveats-and-how-to-check-a-quote'
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
 
 <!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search retrieval=enabled sources=13 grounding=retrieved citations=from-retrieved-sources -->
 
-Related page in this guide: [EV owners and smart tariffs]({{ 'ev-owners-and-smart-tariffs/' | relative_url }}).
+Compare with: [EV owners and smart tariffs]({{ 'ev-owners-and-smart-tariffs/' | relative_url }}).
 
 ## Introduction {#introduction}
 
@@ -581,16 +606,16 @@ In 2026, a typical UK [solar-only]({{ 'solar-only-vs-solar-plus-battery-vs/' | r
 
 <!-- HIERARCHY_NAV_START -->
 
-<aside class="related-reports" aria-label="Related pages">
-<h2>Follow this branch</h2>
+<aside class="related-reports" aria-label="Related guides">
+<h2>Related buying guides</h2>
 <div class="related-reports-grid">
 <section class="related-reports-section related-reports-section-closest">
-<h3>More in this section</h3>
+<h3>More in this guide</h3>
 <ul>
-<li><a href="{{ '/solar-and-home-battery-glossary-key/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar and home battery glossary: key terms and units</span></a></li>
-<li><a href="{{ '/solar-panels-and-home-batteries/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">solar panels and home batteries for a typical UK h</span><span class="article-branch-link-heading">Solar Panels and Home Batteries for UK Homes in 2026</span></a></li>
+<li><a href="{{ '/faq-and-myths/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">FAQ and myths</span><span class="article-branch-link-heading">Solar panels and home batteries: questions and myths</span></a></li>
 <li><a href="{{ '/solar-only-vs-solar-plus-battery-vs/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar only vs solar plus battery vs battery only</span></a></li>
 <li><a href="{{ '/which-solar-and-battery-setup-suits/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Which household are you?</span><span class="article-branch-link-heading">Which solar and battery setup suits your household?</span></a></li>
+<li><a href="{{ '/solar-and-home-battery-glossary-key/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar and home battery glossary: key terms and units</span></a></li>
 <li><a href="{{ '/how-solar-panels-and-home-batteries-work/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How solar panels and home batteries work in a UK home</span></a></li>
 </ul>
 </section>
@@ -776,7 +801,6 @@ For households with an EV, the battery case is strongest when the car can charge
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame youtube-embed-consent-gated" data-phoenix-embed="youtube" data-video-id="PwJsmmt4cdo" data-embed-src="https://www.youtube-nocookie.com/embed/PwJsmmt4cdo" data-embed-title="Can Plug-in Solar Work With Existing Solar &amp; Batteries?"><button type="button" class="youtube-embed-consent-play" data-phoenix-embed-play><span class="visually-hidden">Play video: Can Plug-in Solar Work With Existing Solar &amp; Batteries?</span><span class="youtube-embed-link-kicker">YouTube</span><span class="youtube-embed-title">Can Plug-in Solar Work With Existing Solar &amp; Batteries?</span><span class="youtube-embed-consent-note">Play loads YouTube only after you consent.</span></button><noscript><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=PwJsmmt4cdo" target="_blank" rel="noopener noreferrer">Open on YouTube</a></noscript></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=PwJsmmt4cdo" target="_blank" rel="noopener noreferrer">Can Plug-in Solar Work With Existing Solar &amp; Batteries?</a></p><p class="youtube-embed-meta">Channel: Jonathan Tracey</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=PwJsmmt4cdo" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=PwJsmmt4cdo">Open on YouTube</a></p></div></div></div>
 
 ## Assumptions, caveats and how to check a quote {#assumptions-caveats-and-how-to-check-a-quote}
 
@@ -801,6 +825,1124 @@ If the installer cannot provide those assumptions, the payback figure is a sales
 
 
 <figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4-Illustration-3-dark.svg" | relative_url }}" alt="Installer Quote Verification Checklist" data-theme-src-dark="{{ "/assets/images/solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4-Illustration-3-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4-Illustration-3-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 3</span><span class="article-media-caption-text">Installer Quote Verification Checklist</span></figcaption></figure>
+
+<!-- rd:transparent-model:start -->
+<section class="transparent-model" id="our-transparent-model" data-analysis-site="solar" data-analysis-schema="consumer_analysis_section/1"><style>.transparent-model{margin:2.5rem 0 0;color:var(--text,#17202a)}.transparent-model h2{line-height:1.25}.transparent-model h3{margin-top:1.4rem;line-height:1.3}.transparent-model .tm-standfirst{font-size:1.02rem}.transparent-model .tm-reconcile{border-left:4px solid #d4a017;background:var(--surface-alt,#fff8e6);color:var(--text,#17202a);border-radius:6px;padding:.75rem 1rem;margin:1rem 0}.transparent-model .tm-reconcile p{margin:.4rem 0}.transparent-model .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:.75rem;margin:1rem 0}.transparent-model .card{border:1px solid var(--card-border,#d5dce3);border-radius:10px;padding:.85rem .95rem;background:var(--card-bg,#fff)}.transparent-model .card .label{font-size:.76rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted,#5b6b78)}.transparent-model .card .value{font-size:1.5rem;font-weight:750;line-height:1.2;margin:.2rem 0}.transparent-model .card .note{font-size:.85rem;color:var(--muted,#4b5d6b)}.transparent-model .table-wrap{overflow-x:auto;margin:.75rem 0 1.25rem;border:1px solid var(--card-border,#d5dce3);border-radius:8px;background:var(--card-bg,#fff)}.transparent-model table{border-collapse:collapse;width:100%;min-width:560px;font-size:.9rem;color:var(--text,#17202a)}.transparent-model th,.transparent-model td{padding:.55rem .65rem;border-bottom:1px solid var(--card-border,#e4e9ee);text-align:left;vertical-align:top}.transparent-model thead th{background:var(--surface-alt,#eef2f6);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;color:var(--muted,#3d4d5a)}.transparent-model tbody th{font-weight:650;background:var(--surface-alt,#fafbfc)}.transparent-model td.default-cell,.transparent-model th.default-cell{background:#fff6d6;color:#17202a;font-weight:750;outline:2px solid #d4a017;outline-offset:-2px}.transparent-model td.muted-cell{color:var(--muted,#6b7a87)}.transparent-model .table-caption{margin:0;padding:.55rem .65rem;font-size:.85rem;color:var(--muted,#4b5d6b);background:var(--surface-alt,#f4f7fa);border-bottom:1px solid var(--card-border,#d5dce3)}.transparent-model .cell-value{display:block;font-weight:700}.transparent-model .cell-source{display:block;font-size:.72rem;color:var(--muted,#5b6b78);margin-top:.15rem}.transparent-model .what-would-change{font-size:.85rem;min-width:220px}.transparent-model .source-list li,.transparent-model .assumption-list li{margin-bottom:.45rem;overflow-wrap:anywhere}.transparent-model code{background:var(--surface-alt,#eef2f6);padding:.1rem .3rem;border-radius:4px;font-size:.88em}@media (max-width:640px){.transparent-model table{min-width:520px}}</style><h2>Our transparent model: when solar and batteries pay back</h2><p class="tm-standfirst">We rebuilt the payback sums from Ofgem, DESNZ and MCS data so you can see every input, change it, and check what would have to be true for the answer to change. Every figure is either cited to an official source or labelled as an assumption.</p><div class="tm-reconcile"><p><strong>Reconciling the headline:</strong> the article quotes Energy Saving Trust and MoneySavingExpert for a &ldquo;typical payback around ten years&rdquo;. That illustration implies about £760 a year of net benefit on a £7,600 system, which assumes a bigger share of the solar output is used in the home and a better export rate than this model&rsquo;s conservative default. Using DESNZ and Ofgem data, a 4 kWp system at £7,121, 900 kWh/kWp, 35% self-consumption and 5p/kWh export gives £448.63 of benefit in year one and a simple payback of 18.78 years.</p><p>A ten-year payback is still achievable, but only at stronger assumptions: at 5p export it needs about 78% self-consumption, or about 59% at 15p export. We show the conservative default so the answer does not depend on optimistic self-consumption or tariff rates; the tables and the calculator below let you test the ten-year case directly.</p></div><section id="default-case"><h2>The default case</h2><div class="cards"><div class="card"><div class="label">Solar-only payback</div><div class="value">18.78 years</div><div class="note">4 kWp at £1,780/kW, 900 kWh/kWp, 35% self-consumption, 5p export, 0.5% degradation, £50/yr maintenance.</div></div><div class="card"><div class="label">Solar year-1 benefit</div><div class="value">£448.63</div><div class="note">3,600 kWh x (35% x 26.32p + 65% x 5p).</div></div><div class="card"><div class="label">Battery payback (10 kWh)</div><div class="value">Not reached</div><div class="note">£8,900 upfront, 250 cycles, 88% efficiency, 15p spread, 2% degradation.</div></div><div class="card"><div class="label">Battery year-1 benefit</div><div class="value">£330</div><div class="note">2,200 kWh AC shifted x 15p spread.</div></div></div><p>The default solar-only case uses the DESNZ 2025/26 median installed cost for a 0-4 kW system and a central 900 kWh/kWp yield. The default battery case uses the DESNZ 2025/26 median installed cost for a 6-10.99 kWh battery. Neither default is a prediction; the tables below show what would have to be true for the answer to change.</p></section><section id="what-would-have-to-be-true"><h2>What would have to be true</h2><h3>Solar-only payback vs self-consumption and export rate</h3><div class="table-wrap"><p class="table-caption">Payback years for a 4 kWp system at £1,780.25/kW, 900 kWh/kWp, 26.32p import, 0.5% degradation and £50/yr maintenance. Highlighted cell is the default.</p><table><thead><tr><th scope="col">Self-consumption</th><th scope="col">3p export</th><th scope="col">5p export</th><th scope="col">10p export</th><th scope="col">15p export</th><th scope="col">20p export</th></tr></thead><tbody><tr><td>20%</td><td>Not reached</td><td>Not reached</td><td>17.44 years</td><td>12.87 years</td><td>10.20 years</td></tr><tr><td>35%</td><td>21.45 years</td><td class="default-cell">18.78 years</td><td>14.32 years</td><td>11.58 years</td><td>9.72 years</td></tr><tr><td>50%</td><td>15.51 years</td><td>14.38 years</td><td>12.16 years</td><td>10.53 years</td><td>9.29 years</td></tr><tr><td>65%</td><td>12.16 years</td><td>11.65 years</td><td>10.56 years</td><td>9.65 years</td><td>8.89 years</td></tr><tr><td>80%</td><td>10.00 years</td><td>9.80 years</td><td>9.33 years</td><td>8.91 years</td><td>8.53 years</td></tr></tbody></table></div><p>For a 10-year payback, the system needs about £779.40 a year (21.65p/kWh of generation). At 5p export that needs about 78% self-consumption; at 15p export it needs about 59%.</p><h3>Battery payback vs cycles and tariff spread</h3><div class="table-wrap"><p class="table-caption">Payback years for a 10 kWh battery at £890/kWh, 88% round-trip efficiency, 2% degradation and a 15-year horizon. Highlighted cell is the default.</p><table><thead><tr><th scope="col">Cycles/year</th><th scope="col">5p spread</th><th scope="col">10p spread</th><th scope="col">15p spread</th><th scope="col">20p spread</th><th scope="col">25p spread</th></tr></thead><tbody><tr><td>150</td><td>Not reached</td><td>Not reached</td><td>Not reached</td><td>Not reached</td><td>Not reached</td></tr><tr><td>200</td><td>Not reached</td><td>Not reached</td><td>Not reached</td><td>Not reached</td><td>Not reached</td></tr><tr><td>250</td><td>Not reached</td><td>Not reached</td><td class="default-cell">Not reached</td><td>Not reached</td><td>Not reached</td></tr><tr><td>300</td><td>Not reached</td><td>Not reached</td><td>Not reached</td><td>Not reached</td><td>Not reached</td></tr><tr><td>365</td><td>Not reached</td><td>Not reached</td><td>Not reached</td><td>Not reached</td><td>12.41 years</td></tr></tbody></table></div><h3>Battery: required spread for a target payback</h3><div class="table-wrap"><p class="table-caption">Minimum tariff spread needed for the 10 kWh battery to pay back within the target period, including 2% annual degradation.</p><table><thead><tr><th scope="col">Target payback</th><th scope="col">150 cycles/yr</th><th scope="col">250 cycles/yr</th><th scope="col">365 cycles/yr</th></tr></thead><tbody><tr><td>5 years</td><td>140.4p/kWh</td><td>84.3p/kWh</td><td>57.7p/kWh</td></tr><tr><td>8 years</td><td>90.4p/kWh</td><td>54.3p/kWh</td><td>37.2p/kWh</td></tr><tr><td>10 years</td><td>73.8p/kWh</td><td>44.3p/kWh</td><td>30.3p/kWh</td></tr><tr><td>15 years</td><td>51.6p/kWh</td><td>31.0p/kWh</td><td>21.2p/kWh</td></tr></tbody></table></div><h3>Battery: required cycles for a target payback</h3><div class="table-wrap"><p class="table-caption">Equivalent full cycles per year needed for the 10 kWh battery to pay back within the target period.</p><table><thead><tr><th scope="col">Target payback</th><th scope="col">10p spread</th><th scope="col">15p spread</th><th scope="col">20p spread</th><th scope="col">25p spread</th></tr></thead><tbody><tr><td>5 years</td><td>2,106/yr</td><td>1,404/yr</td><td>1,053/yr</td><td>843/yr</td></tr><tr><td>8 years</td><td>1,356/yr</td><td>904/yr</td><td>678/yr</td><td>543/yr</td></tr><tr><td>10 years</td><td>1,106/yr</td><td>738/yr</td><td>553/yr</td><td>443/yr</td></tr><tr><td>15 years</td><td>774/yr</td><td>516/yr</td><td>387/yr</td><td>310/yr</td></tr></tbody></table></div></section><section id="comparison"><h2>Evidence-backed comparison</h2><h3>Solar and battery options compared (default assumptions)</h3><div class="table-wrap"><table><thead><tr><th scope="col">Option</th><th scope="col">Upfront cost</th><th scope="col">Year-1 benefit</th><th scope="col">Payback (model)</th><th scope="col">What would change the answer</th></tr></thead><tbody><tr><th scope="row">Solar only (4 kWp)</th><td><span class="cell-value">£7,121</span><span class="cell-source">DESNZ solar PV cost data</span></td><td><span class="cell-value">£448.63</span><span class="cell-source">Computed from cited inputs</span></td><td><span class="cell-value">18.78 years</span><span class="cell-source">Computed from cited inputs</span></td><td class="what-would-change">Higher self-consumption or a better export rate, or a lower installed cost. At 5p export, 10-year payback needs about 78% self-consumption; at 15p export it needs about 59%.</td></tr><tr><th scope="row">Solar + 5 kWh battery</th><td><span class="cell-value">£13,621</span><span class="cell-source">DESNZ solar PV cost data + DESNZ MCS battery statistics</span></td><td><span class="cell-value">£613.63</span><span class="cell-source">Computed from cited inputs</span></td><td><span class="cell-value">Not reached</span><span class="cell-source">Computed from cited inputs</span></td><td class="what-would-change">The battery must earn its keep on its own. At 15p spread and 250 cycles the 5 kWh battery adds about £165 a year; its standalone payback is Not reached.</td></tr><tr><th scope="row">Solar + 10 kWh battery</th><td><span class="cell-value">£16,021</span><span class="cell-source">DESNZ solar PV cost data + DESNZ MCS battery statistics</span></td><td><span class="cell-value">£778.63</span><span class="cell-source">Computed from cited inputs</span></td><td><span class="cell-value">Not reached</span><span class="cell-source">Computed from cited inputs</span></td><td class="what-would-change">Battery cycling and spread are the swing factors. At 25p spread and 365 cycles the 10 kWh battery pays back in 12.41 years; at 15p and 250 cycles it does not pay back within 15 years.</td></tr><tr><th scope="row">Battery only (10 kWh)</th><td><span class="cell-value">£8,900</span><span class="cell-source">DESNZ MCS battery statistics</span></td><td><span class="cell-value">£330</span><span class="cell-source">Computed from cited inputs</span></td><td><span class="cell-value">Not reached</span><span class="cell-source">Computed from cited inputs</span></td><td class="what-would-change">Only makes sense on a strong time-of-use tariff with high cycling; there is no solar generation to offset. A 15 kWh battery at £630/kWh costs about £9,450 and adds about £495 a year at the same assumptions.</td></tr></tbody></table></div></section><section id="calculators"><h2>Try the inputs</h2><div class="calc-stack"><section class="decision-calculator" data-model="payback" data-currency="GBP" data-presets="[{&quot;label&quot;:&quot;Default (35% self-consumption, 5p export)&quot;,&quot;inputs&quot;:{&quot;annual_savings&quot;:448.632}},{&quot;label&quot;:&quot;Higher self-consumption (50%, 5p export)&quot;,&quot;inputs&quot;:{&quot;annual_savings&quot;:563.76}},{&quot;label&quot;:&quot;Better export rate (35%, 15p export)&quot;,&quot;inputs&quot;:{&quot;annual_savings&quot;:682.63}}]">
+<style>
+.decision-calculator { box-sizing: border-box; max-width: 100%; margin: 0; padding: 1rem; border: 1px solid #c8c8c8; border-radius: 8px; background: #ffffff; color: #111111; font-family: system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; line-height: 1.5; } .decision-calculator *, .decision-calculator *::before, .decision-calculator *::after { box-sizing: border-box; } .decision-calculator h2 { margin: 0 0 0.5rem; font-size: 1.35rem; line-height: 1.25; } .decision-calculator h3 { margin: 0 0 0.25rem; font-size: 1rem; } .decision-calculator p, .decision-calculator li { max-width: 100%; overflow-wrap: anywhere; } .dc-form { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(14rem, 100%), 1fr)); gap: 0.75rem 1rem; margin: 1rem 0 0; } .dc-field { display: flex; flex-direction: column; gap: 0.25rem; min-width: 0; } .dc-field label { font-weight: 600; } .dc-input { width: 100%; max-width: 100%; min-width: 0; font: inherit; padding: 0.5rem 0.6rem; border: 1px solid #555555; border-radius: 4px; background: #ffffff; color: #111111; } .decision-calculator input:focus, .decision-calculator input:focus-visible { outline: 3px solid #0b5fff; outline-offset: 2px; } .dc-results { margin-top: 1rem; padding: 1rem; border: 1px solid #777777; border-radius: 6px; background: #f4f4f4; max-width: 100%; } .dc-verdict { margin: 0 0 0.75rem; font-weight: 700; } .dc-results-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.4rem; } .dc-results-list li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.25rem 0.5rem; } .dc-result-value { font-weight: 700; overflow-wrap: anywhere; } .dc-status { margin: 0.5rem 0 0; min-height: 1.25em; font-weight: 600; } .dc-noscript { margin-top: 1rem; padding: 0.75rem; border: 1px dashed #555555; border-radius: 4px; } .dc-assumptions, .dc-sources { margin-top: 1rem; } .dc-assumptions ul, .dc-sources ul { margin: 0.25rem 0 0; padding-left: 1.25rem; } .dc-presets { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.75rem 0 0; } .dc-preset { font: inherit; font-size: 0.85rem; padding: 0.35rem 0.65rem; min-height: 2rem; border: 1px solid #555555; border-radius: 999px; background: #ffffff; color: #111111; cursor: pointer; } .dc-preset:focus, .dc-preset:focus-visible { outline: 3px solid #0b5fff; outline-offset: 2px; } @media (max-width: 640px) { .decision-calculator { padding: 0.75rem; } .dc-form { grid-template-columns: 1fr; } .dc-results-list li { flex-direction: column; } }
+</style>
+<h2>Solar payback calculator</h2>
+<p class="dc-description">Move the upfront cost, annual benefit, degradation and horizon to test your own quote.</p>
+<div class="dc-presets" role="group" aria-label="Presets"><button type="button" class="dc-preset" data-dc-preset-index="0">Default (35% self-consumption, 5p export)</button><button type="button" class="dc-preset" data-dc-preset-index="1">Higher self-consumption (50%, 5p export)</button><button type="button" class="dc-preset" data-dc-preset-index="2">Better export rate (35%, 15p export)</button></div>
+<form class="dc-form" novalidate>
+<div class="dc-field"><label for="dc-analysis-payback-upfront_cost">Upfront cost</label><input type="number" id="dc-analysis-payback-upfront_cost" name="upfront_cost" class="dc-input" inputmode="decimal" value="7121" step="any" min="0" required></div>
+<div class="dc-field"><label for="dc-analysis-payback-annual_savings">Annual savings</label><input type="number" id="dc-analysis-payback-annual_savings" name="annual_savings" class="dc-input" inputmode="decimal" value="448.632" step="any" min="0" required></div>
+<div class="dc-field"><label for="dc-analysis-payback-energy_inflation_pct">Energy inflation (% per year)</label><input type="number" id="dc-analysis-payback-energy_inflation_pct" name="energy_inflation_pct" class="dc-input" inputmode="decimal" value="0" step="any" min="-50" max="100"></div>
+<div class="dc-field"><label for="dc-analysis-payback-degradation_pct">Annual savings degradation (%)</label><input type="number" id="dc-analysis-payback-degradation_pct" name="degradation_pct" class="dc-input" inputmode="decimal" value="0.5" step="any" min="0" max="100"></div>
+<div class="dc-field"><label for="dc-analysis-payback-maintenance_cost">Maintenance cost per year</label><input type="number" id="dc-analysis-payback-maintenance_cost" name="maintenance_cost" class="dc-input" inputmode="decimal" value="50" step="any" min="0"></div>
+<div class="dc-field"><label for="dc-analysis-payback-discount_rate_pct">Discount rate (% per year)</label><input type="number" id="dc-analysis-payback-discount_rate_pct" name="discount_rate_pct" class="dc-input" inputmode="decimal" value="0" step="any" min="-50" max="100"></div>
+<div class="dc-field"><label for="dc-analysis-payback-horizon_years">Horizon (years)</label><input type="number" id="dc-analysis-payback-horizon_years" name="horizon_years" class="dc-input" inputmode="decimal" value="25" step="1" min="1" max="40"></div>
+</form>
+<div class="dc-results" aria-live="polite" aria-atomic="true">
+<ul class="dc-results-list"><li><span class="dc-result-label">Simple payback period:</span><span class="dc-result-value" data-dc-output="simple_payback_years">18.78 years</span></li><li><span class="dc-result-label">Cumulative savings (before upfront cost):</span><span class="dc-result-value" data-dc-output="cumulative_net_benefit">GBP 9317.95</span></li><li><span class="dc-result-label">NPV of savings (before upfront cost):</span><span class="dc-result-value" data-dc-output="npv">GBP 9317.95</span></li><li><span class="dc-result-label">Total cost of ownership:</span><span class="dc-result-value" data-dc-output="tco">GBP -2196.95</span></li></ul>
+</div>
+<p class="dc-status" aria-live="polite"></p>
+<noscript><div class="dc-noscript"><p>Formula: for each year t = 1..H, savings_t = annual_savings x (1 + energy_inflation_pct/100)^(t-1) x (1 - degradation_pct/100)^(t-1) and net_t = savings_t - maintenance_cost. Cumulative savings (before upfront cost) is the sum of net_t over t = 1..H; NPV of savings (before upfront cost) discounts net_t by (1 + discount_rate_pct/100)^t; TCO = upfront_cost - cumulative savings (before upfront cost). Simple payback finds the first year where cumulative net savings reach upfront_cost, interpolating within that year.</p><p>Default results without JavaScript:</p><ul><li><strong>simple_payback_years:</strong> 18.78 years</li><li><strong>Cumulative savings (before upfront cost):</strong> GBP 9317.95</li><li><strong>NPV of savings (before upfront cost):</strong> GBP 9317.95</li><li><strong>tco:</strong> GBP -2196.95</li></ul></div></noscript>
+<div class="dc-assumptions"><h3>Assumptions</h3><ul><li>Annual benefit is held in nominal terms; degradation reduces it each year.</li><li>Maintenance is a flat annual cost.</li></ul></div>
+<div class="dc-sources"><h3>Sources</h3><ul><li><span class="dc-source-label">DESNZ, Solar photovoltaic (PV) cost data, 2025/26 (published 28 May 2026)</span><span class="dc-source-url">https://www.gov.uk/government/statistics/solar-pv-cost-data</span></li><li><span class="dc-source-label">Ofgem, Energy price cap unit rates and standing charges</span><span class="dc-source-url">https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges</span></li><li><span class="dc-source-label">Ofgem, Smart Export Guarantee (SEG) Annual Report - April 2025 to March 2026 (SEG Year 6)</span><span class="dc-source-url">https://www.ofgem.gov.uk/sites/default/files/2026-12/SEG%20Annual%20Report%202025-2026%20%28SEG%20Year%206%29-20261215153025-accessible.pdf</span></li></ul></div>
+<script>
+(function () {
+  "use strict";
+  var MODELS = ["payback", "buy_vs_rent", "battery_payback", "heat_pump"];
+  var INPUT_ORDER = {
+    payback: ["upfront_cost", "annual_savings", "energy_inflation_pct", "degradation_pct", "maintenance_cost", "discount_rate_pct", "horizon_years"],
+    buy_vs_rent: ["deposit", "mortgage_rate_pct", "mortgage_term_years", "house_price", "house_price_growth_pct", "rent_monthly", "rent_growth_pct", "investment_return_pct", "horizon_years", "buying_costs", "selling_costs_pct", "maintenance_pct"],
+    battery_payback: ["capacity_kwh", "cost_per_kwh", "cycles_per_year", "round_trip_efficiency_pct", "tariff_spread_p_per_kwh", "degradation_pct", "maintenance_cost", "discount_rate_pct", "horizon_years"],
+    heat_pump: ["annual_heat_demand_kwh", "spf", "electricity_price_p_per_kwh", "gas_price_p_per_kwh", "boiler_efficiency_pct", "upfront_cost_heat_pump", "upfront_cost_boiler", "heat_pump_maintenance", "boiler_maintenance", "discount_rate_pct", "horizon_years"]
+  };
+  var SPECS = {
+    payback: {
+      upfront_cost: { required: true, min: 0 },
+      annual_savings: { required: true, min: 0 },
+      energy_inflation_pct: { default: 0, min: -50, max: 100 },
+      degradation_pct: { default: 0, min: 0, max: 100 },
+      maintenance_cost: { default: 0, min: 0 },
+      discount_rate_pct: { default: 0, min: -50, max: 100 },
+      horizon_years: { default: 25, integer: true, min: 1, max: 40 }
+    },
+    buy_vs_rent: {
+      deposit: { required: true, min: 0 },
+      mortgage_rate_pct: { required: true, min: 0, max: 30 },
+      mortgage_term_years: { required: true, integer: true, min: 1, max: 40 },
+      house_price: { required: true, gt: 0 },
+      house_price_growth_pct: { required: true, min: -50, max: 100 },
+      rent_monthly: { required: true, min: 0 },
+      rent_growth_pct: { required: true, min: -50, max: 100 },
+      investment_return_pct: { required: true, min: -50, max: 100 },
+      horizon_years: { default: 25, integer: true, min: 1, max: 40 },
+      buying_costs: { default: 0, min: 0 },
+      selling_costs_pct: { default: 0, min: 0, max: 20 },
+      maintenance_pct: { default: 1.0, min: 0, max: 10 }
+    },
+    battery_payback: {
+      capacity_kwh: { required: true, gt: 0, max: 100 },
+      cost_per_kwh: { required: true, min: 0 },
+      cycles_per_year: { required: true, min: 0, max: 730 },
+      round_trip_efficiency_pct: { default: 88, gt: 0, max: 100 },
+      tariff_spread_p_per_kwh: { required: true, min: 0, max: 100 },
+      degradation_pct: { default: 2, min: 0, max: 100 },
+      maintenance_cost: { default: 0, min: 0 },
+      discount_rate_pct: { default: 0, min: -50, max: 100 },
+      horizon_years: { default: 15, integer: true, min: 1, max: 40 }
+    },
+    heat_pump: {
+      annual_heat_demand_kwh: { required: true, gt: 0, max: 100000 },
+      spf: { required: true, gt: 0, max: 10 },
+      electricity_price_p_per_kwh: { required: true, min: 0, max: 200 },
+      gas_price_p_per_kwh: { required: true, min: 0, max: 200 },
+      boiler_efficiency_pct: { default: 85, gt: 0, max: 100 },
+      upfront_cost_heat_pump: { required: true, min: 0 },
+      upfront_cost_boiler: { default: 0, min: 0 },
+      heat_pump_maintenance: { default: 0, min: 0 },
+      boiler_maintenance: { default: 0, min: 0 },
+      discount_rate_pct: { default: 0, min: -50, max: 100 },
+      horizon_years: { default: 10, integer: true, min: 1, max: 40 }
+    }
+  };
+  function round2(value) {
+    if (value === null || value === undefined || !isFinite(value)) {
+      return null;
+    }
+    var sign = value< 0 ? -1 : 1;
+    var rounded = sign * Math.floor(Math.abs(value) * 100 + 0.5) / 100;
+    return rounded === 0 ? 0 : rounded;
+  }
+  function resolveInputs(model, inputs) {
+    if (MODELS.indexOf(model) === -1) {
+      throw new Error("unknown model: " + model);
+    }
+    if (inputs === null || typeof inputs !== "object") {
+      throw new Error("inputs must be an object");
+    }
+    var specs = SPECS[model];
+    var keys = Object.keys(inputs);
+    for (var j = 0; j< keys.length; j += 1) {
+      if (!Object.prototype.hasOwnProperty.call(specs, keys[j])) {
+        throw new Error("unknown input: " + keys[j]);
+      }
+    }
+    var resolved = {};
+    var order = INPUT_ORDER[model];
+    for (var i = 0; i< order.length; i += 1) {
+      var key = order[i];
+      var spec = specs[key];
+      var value;
+      if (Object.prototype.hasOwnProperty.call(inputs, key) && inputs[key] !== undefined) {
+        value = inputs[key];
+      } else if (spec.required) {
+        throw new Error("missing required input: " + key);
+      } else {
+        value = spec.default;
+      }
+      if (typeof value !== "number" || !isFinite(value)) {
+        throw new Error("input must be a number: " + key);
+      }
+      if (spec.integer && Math.floor(value) !== value) {
+        throw new Error("input must be a whole number: " + key);
+      }
+      if (spec.min !== undefined && value< spec.min) {
+        throw new Error("input below minimum: " + key);
+      }
+      if (spec.max !== undefined && value > spec.max) {
+        throw new Error("input above maximum: " + key);
+      }
+      if (spec.gt !== undefined && value<= spec.gt) {
+        throw new Error("input out of range: " + key);
+      }
+      resolved[key] = value;
+    }
+    if (model === "buy_vs_rent" && resolved.deposit > resolved.house_price) {
+      throw new Error("deposit must not exceed house_price");
+    }
+    return resolved;
+  }
+  function computePayback(inp) {
+    var H = inp.horizon_years;
+    var U = inp.upfront_cost;
+    var A = inp.annual_savings;
+    var i = inp.energy_inflation_pct / 100;
+    var d = inp.degradation_pct / 100;
+    var m = inp.maintenance_cost;
+    var r = inp.discount_rate_pct / 100;
+    var cumulative = 0;
+    var npv = 0;
+    var totalSavings = 0;
+    var totalMaintenance = 0;
+    var net1 = null;
+    for (var t = 1; t<= H; t += 1) {
+      var savings = A * Math.pow(1 + i, t - 1) * Math.pow(1 - d, t - 1);
+      var net = savings - m;
+      cumulative += net;
+      npv += net / Math.pow(1 + r, t);
+      totalSavings += savings;
+      totalMaintenance += m;
+      if (t === 1) {
+        net1 = net;
+      }
+    }
+    var simple = null;
+    if (U<= 0) {
+      simple = 0;
+    } else if (net1 === null || net1<= 0) {
+      simple = null;
+    } else {
+      var S = 0;
+      var found = false;
+      for (var k = 1; k<= H; k += 1) {
+        var savingsK = A * Math.pow(1 + i, k - 1) * Math.pow(1 - d, k - 1);
+        var netK = savingsK - m;
+        var nextS = S + netK;
+        if (nextS >= U) {
+          simple = (k - 1) + (U - S) / netK;
+          found = true;
+          break;
+        }
+        S = nextS;
+      }
+      if (!found) {
+        simple = null;
+      }
+    }
+    var tco = U + totalMaintenance - totalSavings;
+    return {
+      simple_payback_years: simple === null ? null : round2(simple),
+      cumulative_net_benefit: round2(cumulative),
+      npv: round2(npv),
+      tco: round2(tco)
+    };
+  }
+  function computeBuyVsRent(inp) {
+    var H = inp.horizon_years;
+    var D = inp.deposit;
+    var HP = inp.house_price;
+    var P = Math.max(0, HP - D);
+    var term = inp.mortgage_term_years;
+    var n = term * 12;
+    var rm = inp.mortgage_rate_pct / 100 / 12;
+    var g = inp.house_price_growth_pct / 100;
+    var rg = inp.rent_growth_pct / 100;
+    var ir = inp.investment_return_pct / 100;
+    var maint = inp.maintenance_pct / 100 * HP;
+    var BC = inp.buying_costs;
+    var SC = inp.selling_costs_pct / 100;
+    var R = inp.rent_monthly;
+    var M;
+    if (rm === 0) {
+      M = P / n;
+    } else {
+      M = P * rm / (1 - Math.pow(1 + rm, -n));
+    }
+    var cumulativeMortgage = 0;
+    var cumulativeRent = 0;
+    var buyH = 0;
+    var rentH = 0;
+    var breakEven = null;
+    for (var k = 1; k<= H; k += 1) {
+      if (k<= term) {
+        cumulativeMortgage += 12 * M;
+      }
+      var rentT = R * 12 * Math.pow(1 + rg, k - 1);
+      cumulativeRent += rentT;
+      var V = HP * Math.pow(1 + g, k);
+      var B;
+      if (k >= term) {
+        B = 0;
+      } else if (rm === 0) {
+        B = Math.max(0, P - M * 12 * k);
+      } else {
+        var factor = Math.pow(1 + rm, 12 * k);
+        B = Math.max(0, P * factor - M * (factor - 1) / rm);
+      }
+      var buyK = D + BC + cumulativeMortgage + k * maint + SC * V - (V - B);
+      var invK = D * (Math.pow(1 + ir, k) - 1);
+      var rentK = cumulativeRent - invK;
+      if (breakEven === null && buyK< rentK) {
+        breakEven = k;
+      }
+      if (k === H) {
+        buyH = buyK;
+        rentH = rentK;
+      }
+    }
+    var rawDifference = rentH - buyH;
+    var difference = round2(rawDifference);
+    var cheaper = "equal";
+    if (difference > 0) {
+      cheaper = "buy";
+    } else if (difference< 0) {
+      cheaper = "rent";
+    }
+    return {
+      net_cost_buying: round2(buyH),
+      net_cost_renting: round2(rentH),
+      difference: difference,
+      cheaper_option: cheaper,
+      break_even_year: breakEven
+    };
+  }
+  function computeBatteryPayback(inp) {
+    var H = inp.horizon_years;
+    var U = inp.capacity_kwh * inp.cost_per_kwh;
+    var throughput = inp.capacity_kwh * inp.cycles_per_year * (inp.round_trip_efficiency_pct / 100);
+    var A = throughput * (inp.tariff_spread_p_per_kwh / 100);
+    var d = inp.degradation_pct / 100;
+    var m = inp.maintenance_cost;
+    var r = inp.discount_rate_pct / 100;
+    var cumulative = 0;
+    var npv = 0;
+    var totalSavings = 0;
+    var totalMaintenance = 0;
+    var net1 = null;
+    for (var t = 1; t<= H; t += 1) {
+      var savings = A * Math.pow(1 - d, t - 1);
+      var net = savings - m;
+      cumulative += net;
+      npv += net / Math.pow(1 + r, t);
+      totalSavings += savings;
+      totalMaintenance += m;
+      if (t === 1) {
+        net1 = net;
+      }
+    }
+    var simple = null;
+    if (U<= 0) {
+      simple = 0;
+    } else if (net1 === null || net1<= 0) {
+      simple = null;
+    } else {
+      var S = 0;
+      var found = false;
+      for (var k = 1; k<= H; k += 1) {
+        var savingsK = A * Math.pow(1 - d, k - 1);
+        var netK = savingsK - m;
+        var nextS = S + netK;
+        if (nextS >= U) {
+          simple = (k - 1) + (U - S) / netK;
+          found = true;
+          break;
+        }
+        S = nextS;
+      }
+      if (!found) {
+        simple = null;
+      }
+    }
+    var tco = U + totalMaintenance - totalSavings;
+    return {
+      upfront_cost: round2(U),
+      annual_savings_year1: round2(A),
+      simple_payback_years: simple === null ? null : round2(simple),
+      cumulative_net_benefit: round2(cumulative),
+      npv: round2(npv),
+      tco: round2(tco)
+    };
+  }
+  function computeHeatPump(inp) {
+    var H = inp.horizon_years;
+    var demand = inp.annual_heat_demand_kwh;
+    var hpKwh = demand / inp.spf;
+    var hpRunning = hpKwh * (inp.electricity_price_p_per_kwh / 100) + inp.heat_pump_maintenance;
+    var gasKwh = demand / (inp.boiler_efficiency_pct / 100);
+    var boilerRunning = gasKwh * (inp.gas_price_p_per_kwh / 100) + inp.boiler_maintenance;
+    var annualSaving = boilerRunning - hpRunning;
+    var incrementalUpfront = inp.upfront_cost_heat_pump - inp.upfront_cost_boiler;
+    var breakEvenSpf = null;
+    var denom = boilerRunning - inp.heat_pump_maintenance;
+    if (denom > 0) {
+      breakEvenSpf = (demand * (inp.electricity_price_p_per_kwh / 100)) / denom;
+    }
+    var r = inp.discount_rate_pct / 100;
+    var cumulative = 0;
+    var npv = 0;
+    for (var t = 1; t<= H; t += 1) {
+      cumulative += annualSaving;
+      npv += annualSaving / Math.pow(1 + r, t);
+    }
+    var simple = null;
+    if (incrementalUpfront<= 0) {
+      simple = 0;
+    } else if (annualSaving<= 0) {
+      simple = null;
+    } else {
+      var S = 0;
+      var found = false;
+      for (var k = 1; k<= H; k += 1) {
+        var nextS = S + annualSaving;
+        if (nextS >= incrementalUpfront) {
+          simple = (k - 1) + (incrementalUpfront - S) / annualSaving;
+          found = true;
+          break;
+        }
+        S = nextS;
+      }
+      if (!found) {
+        simple = null;
+      }
+    }
+    var tco = incrementalUpfront - cumulative;
+    return {
+      heat_pump_running_cost: round2(hpRunning),
+      boiler_running_cost: round2(boilerRunning),
+      annual_saving: round2(annualSaving),
+      break_even_spf: breakEvenSpf === null ? null : round2(breakEvenSpf),
+      incremental_upfront_cost: round2(incrementalUpfront),
+      simple_payback_years: simple === null ? null : round2(simple),
+      cumulative_net_benefit: round2(cumulative),
+      npv: round2(npv),
+      tco: round2(tco)
+    };
+  }
+  function compute(model, inputs) {
+    var resolved = resolveInputs(model, inputs);
+    if (model === "payback") {
+      return computePayback(resolved);
+    }
+    if (model === "buy_vs_rent") {
+      return computeBuyVsRent(resolved);
+    }
+    if (model === "battery_payback") {
+      return computeBatteryPayback(resolved);
+    }
+    return computeHeatPump(resolved);
+  }
+  if (typeof window !== "undefined") {
+    window.DecisionCalculator = {
+      compute: function (model, inputs) {
+        return compute(model, inputs);
+      },
+      models: ["payback", "buy_vs_rent", "battery_payback", "heat_pump"]
+    };
+  } else if (typeof globalThis !== "undefined") {
+    globalThis.DecisionCalculator = {
+      compute: function (model, inputs) {
+        return compute(model, inputs);
+      },
+      models: ["payback", "buy_vs_rent", "battery_payback", "heat_pump"]
+    };
+  }
+  if (typeof document === "undefined" || !document.currentScript) {
+    return;
+  }
+  var section = document.currentScript.parentNode;
+  if (!section || !section.querySelector) {
+    return;
+  }
+  var model = section.getAttribute("data-model");
+  var currency = section.getAttribute("data-currency") || "";
+  var form = section.querySelector("form.dc-form");
+  var resultBox = section.querySelector(".dc-results");
+  if (!form || !resultBox) {
+    return;
+  }
+  function formatMoney(value) {
+    if (value === null || value === undefined) {
+      return "n/a";
+    }
+    var text = value.toFixed(2);
+    if (text === "-0.00") {
+      text = "0.00";
+    }
+    return currency ? currency + " " + text : text;
+  }
+  function setText(key, text) {
+    var nodes = section.querySelectorAll('[data-dc-output="' + key + '"]');
+    for (var i = 0; i< nodes.length; i += 1) {
+      nodes[i].textContent = text;
+    }
+  }
+  function readInputs() {
+    var inputs = {};
+    var elements = form.querySelectorAll("input[name]");
+    for (var i = 0; i< elements.length; i += 1) {
+      var el = elements[i];
+      var name = el.getAttribute("name");
+      var raw = String(el.value).trim();
+      inputs[name] = raw === "" ? NaN : Number(raw);
+    }
+    return inputs;
+  }
+  function updateResults(out, inp) {
+    var status = section.querySelector(".dc-status");
+    if (model === "payback") {
+      var paybackText = out.simple_payback_years === null
+        ? "Not reached within " + inp.horizon_years + " years"
+        : out.simple_payback_years.toFixed(2) + " years";
+      setText("simple_payback_years", paybackText);
+      setText("cumulative_net_benefit", formatMoney(out.cumulative_net_benefit));
+      setText("npv", formatMoney(out.npv));
+      setText("tco", formatMoney(out.tco));
+    } else if (model === "buy_vs_rent") {
+      setText("net_cost_buying", formatMoney(out.net_cost_buying));
+      setText("net_cost_renting", formatMoney(out.net_cost_renting));
+      setText("difference", formatMoney(out.difference));
+      setText("break_even_year", out.break_even_year === null
+        ? "No break-even within " + inp.horizon_years + " years"
+        : "Year " + out.break_even_year);
+      var verdict;
+      if (out.cheaper_option === "buy") {
+        verdict = "Buying is cheaper by " + formatMoney(Math.abs(out.difference)) + " over " + inp.horizon_years + " years.";
+      } else if (out.cheaper_option === "rent") {
+        verdict = "Renting is cheaper by " + formatMoney(Math.abs(out.difference)) + " over " + inp.horizon_years + " years.";
+      } else {
+        verdict = "Both options cost the same over " + inp.horizon_years + " years.";
+      }
+      setText("verdict", verdict);
+    } else if (model === "battery_payback") {
+      setText("upfront_cost", formatMoney(out.upfront_cost));
+      setText("annual_savings_year1", formatMoney(out.annual_savings_year1));
+      setText("simple_payback_years", out.simple_payback_years === null
+        ? "Not reached within " + inp.horizon_years + " years"
+        : out.simple_payback_years.toFixed(2) + " years");
+      setText("cumulative_net_benefit", formatMoney(out.cumulative_net_benefit));
+      setText("npv", formatMoney(out.npv));
+      setText("tco", formatMoney(out.tco));
+      var batteryVerdict = out.simple_payback_years === null
+        ? "The battery does not pay back within " + inp.horizon_years + " years on these inputs."
+        : "The battery pays back in " + out.simple_payback_years.toFixed(2) + " years on these inputs.";
+      setText("verdict", batteryVerdict);
+    } else {
+      setText("heat_pump_running_cost", formatMoney(out.heat_pump_running_cost));
+      setText("boiler_running_cost", formatMoney(out.boiler_running_cost));
+      setText("annual_saving", formatMoney(out.annual_saving));
+      setText("break_even_spf", out.break_even_spf === null ? "n/a" : out.break_even_spf.toFixed(2));
+      setText("incremental_upfront_cost", formatMoney(out.incremental_upfront_cost));
+      setText("simple_payback_years", out.simple_payback_years === null
+        ? "Not reached within " + inp.horizon_years + " years"
+        : out.simple_payback_years.toFixed(2) + " years");
+      setText("cumulative_net_benefit", formatMoney(out.cumulative_net_benefit));
+      setText("npv", formatMoney(out.npv));
+      setText("tco", formatMoney(out.tco));
+      var heatPumpVerdict;
+      if (out.annual_saving > 0) {
+        heatPumpVerdict = "The heat pump is cheaper to run by " + formatMoney(out.annual_saving) + " a year.";
+      } else if (out.annual_saving< 0) {
+        heatPumpVerdict = "The gas boiler is cheaper to run by " + formatMoney(Math.abs(out.annual_saving)) + " a year.";
+      } else {
+        heatPumpVerdict = "The heat pump and gas boiler cost the same to run.";
+      }
+      setText("verdict", heatPumpVerdict);
+    }
+    if (status) {
+      status.textContent = "";
+    }
+  }
+  function recalculate() {
+    try {
+      var inputs = readInputs();
+      var out = compute(model, inputs);
+      updateResults(out, inputs);
+    } catch (err) {
+      var status = section.querySelector(".dc-status");
+      if (status) {
+        status.textContent = "Please enter valid numbers for every field.";
+      }
+    }
+  }
+  form.addEventListener("input", recalculate);
+  form.addEventListener("change", recalculate);
+  form.addEventListener("submit", function (event) {
+    event.preventDefault();
+    recalculate();
+  });
+  var presetButtons = section.querySelectorAll(".dc-preset");
+  if (presetButtons.length) {
+    var presetData = [];
+    try {
+      presetData = JSON.parse(section.getAttribute("data-presets") || "[]");
+    } catch (err) {
+      presetData = [];
+    }
+    for (var p = 0; p< presetButtons.length; p += 1) {
+      presetButtons[p].addEventListener("click", function (event) {
+        var index = Number(event.currentTarget.getAttribute("data-dc-preset-index"));
+        var preset = presetData[index];
+        if (!preset || !preset.inputs) {
+          return;
+        }
+        var keys = Object.keys(preset.inputs);
+        for (var q = 0; q< keys.length; q += 1) {
+          var input = form.querySelector('input[name="' + keys[q] + '"]');
+          if (input) {
+            input.value = preset.inputs[keys[q]];
+          }
+        }
+        recalculate();
+      });
+    }
+  }
+})();
+</script>
+</section>
+<section class="decision-calculator" data-model="battery_payback" data-currency="GBP" data-presets="[{&quot;label&quot;:&quot;Default (10 kWh, 250 cycles, 15p)&quot;,&quot;inputs&quot;:{&quot;cycles_per_year&quot;:250,&quot;tariff_spread_p_per_kwh&quot;:15}},{&quot;label&quot;:&quot;High cycling and peak offset (365, 25p)&quot;,&quot;inputs&quot;:{&quot;cycles_per_year&quot;:365,&quot;tariff_spread_p_per_kwh&quot;:25}},{&quot;label&quot;:&quot;Small battery (5 kWh at \u00a31,300/kWh)&quot;,&quot;inputs&quot;:{&quot;capacity_kwh&quot;:5,&quot;cost_per_kwh&quot;:1300}},{&quot;label&quot;:&quot;Large battery (15 kWh at \u00a3630/kWh)&quot;,&quot;inputs&quot;:{&quot;capacity_kwh&quot;:15,&quot;cost_per_kwh&quot;:630}}]">
+<style>
+.decision-calculator { box-sizing: border-box; max-width: 100%; margin: 0; padding: 1rem; border: 1px solid #c8c8c8; border-radius: 8px; background: #ffffff; color: #111111; font-family: system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; line-height: 1.5; } .decision-calculator *, .decision-calculator *::before, .decision-calculator *::after { box-sizing: border-box; } .decision-calculator h2 { margin: 0 0 0.5rem; font-size: 1.35rem; line-height: 1.25; } .decision-calculator h3 { margin: 0 0 0.25rem; font-size: 1rem; } .decision-calculator p, .decision-calculator li { max-width: 100%; overflow-wrap: anywhere; } .dc-form { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(14rem, 100%), 1fr)); gap: 0.75rem 1rem; margin: 1rem 0 0; } .dc-field { display: flex; flex-direction: column; gap: 0.25rem; min-width: 0; } .dc-field label { font-weight: 600; } .dc-input { width: 100%; max-width: 100%; min-width: 0; font: inherit; padding: 0.5rem 0.6rem; border: 1px solid #555555; border-radius: 4px; background: #ffffff; color: #111111; } .decision-calculator input:focus, .decision-calculator input:focus-visible { outline: 3px solid #0b5fff; outline-offset: 2px; } .dc-results { margin-top: 1rem; padding: 1rem; border: 1px solid #777777; border-radius: 6px; background: #f4f4f4; max-width: 100%; } .dc-verdict { margin: 0 0 0.75rem; font-weight: 700; } .dc-results-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.4rem; } .dc-results-list li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.25rem 0.5rem; } .dc-result-value { font-weight: 700; overflow-wrap: anywhere; } .dc-status { margin: 0.5rem 0 0; min-height: 1.25em; font-weight: 600; } .dc-noscript { margin-top: 1rem; padding: 0.75rem; border: 1px dashed #555555; border-radius: 4px; } .dc-assumptions, .dc-sources { margin-top: 1rem; } .dc-assumptions ul, .dc-sources ul { margin: 0.25rem 0 0; padding-left: 1.25rem; } .dc-presets { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.75rem 0 0; } .dc-preset { font: inherit; font-size: 0.85rem; padding: 0.35rem 0.65rem; min-height: 2rem; border: 1px solid #555555; border-radius: 999px; background: #ffffff; color: #111111; cursor: pointer; } .dc-preset:focus, .dc-preset:focus-visible { outline: 3px solid #0b5fff; outline-offset: 2px; } @media (max-width: 640px) { .decision-calculator { padding: 0.75rem; } .dc-form { grid-template-columns: 1fr; } .dc-results-list li { flex-direction: column; } }
+</style>
+<h2>Battery payback calculator</h2>
+<p class="dc-description">Move capacity, installed cost, cycles, efficiency and tariff spread to test a battery quote.</p>
+<div class="dc-presets" role="group" aria-label="Presets"><button type="button" class="dc-preset" data-dc-preset-index="0">Default (10 kWh, 250 cycles, 15p)</button><button type="button" class="dc-preset" data-dc-preset-index="1">High cycling and peak offset (365, 25p)</button><button type="button" class="dc-preset" data-dc-preset-index="2">Small battery (5 kWh at £1,300/kWh)</button><button type="button" class="dc-preset" data-dc-preset-index="3">Large battery (15 kWh at £630/kWh)</button></div>
+<form class="dc-form" novalidate>
+<div class="dc-field"><label for="dc-analysis-battery-payback-capacity_kwh">Usable battery capacity (kWh)</label><input type="number" id="dc-analysis-battery-payback-capacity_kwh" name="capacity_kwh" class="dc-input" inputmode="decimal" value="10" step="any" max="100" min="0" required></div>
+<div class="dc-field"><label for="dc-analysis-battery-payback-cost_per_kwh">Installed battery cost (per kWh)</label><input type="number" id="dc-analysis-battery-payback-cost_per_kwh" name="cost_per_kwh" class="dc-input" inputmode="decimal" value="890" step="any" min="0" required></div>
+<div class="dc-field"><label for="dc-analysis-battery-payback-cycles_per_year">Equivalent full cycles per year</label><input type="number" id="dc-analysis-battery-payback-cycles_per_year" name="cycles_per_year" class="dc-input" inputmode="decimal" value="250" step="any" min="0" max="730" required></div>
+<div class="dc-field"><label for="dc-analysis-battery-payback-round_trip_efficiency_pct">Round-trip efficiency (%)</label><input type="number" id="dc-analysis-battery-payback-round_trip_efficiency_pct" name="round_trip_efficiency_pct" class="dc-input" inputmode="decimal" value="88" step="any" max="100" min="0"></div>
+<div class="dc-field"><label for="dc-analysis-battery-payback-tariff_spread_p_per_kwh">Tariff spread: avoided import minus charging price (p/kWh)</label><input type="number" id="dc-analysis-battery-payback-tariff_spread_p_per_kwh" name="tariff_spread_p_per_kwh" class="dc-input" inputmode="decimal" value="15" step="any" min="0" max="100" required></div>
+<div class="dc-field"><label for="dc-analysis-battery-payback-degradation_pct">Annual savings degradation (%)</label><input type="number" id="dc-analysis-battery-payback-degradation_pct" name="degradation_pct" class="dc-input" inputmode="decimal" value="2" step="any" min="0" max="100"></div>
+<div class="dc-field"><label for="dc-analysis-battery-payback-maintenance_cost">Maintenance cost per year</label><input type="number" id="dc-analysis-battery-payback-maintenance_cost" name="maintenance_cost" class="dc-input" inputmode="decimal" value="0" step="any" min="0"></div>
+<div class="dc-field"><label for="dc-analysis-battery-payback-discount_rate_pct">Discount rate (% per year)</label><input type="number" id="dc-analysis-battery-payback-discount_rate_pct" name="discount_rate_pct" class="dc-input" inputmode="decimal" value="0" step="any" min="-50" max="100"></div>
+<div class="dc-field"><label for="dc-analysis-battery-payback-horizon_years">Horizon (years)</label><input type="number" id="dc-analysis-battery-payback-horizon_years" name="horizon_years" class="dc-input" inputmode="decimal" value="15" step="1" min="1" max="40"></div>
+</form>
+<div class="dc-results" aria-live="polite" aria-atomic="true">
+<p class="dc-verdict" data-dc-output="verdict">The battery does not pay back within 15 years on these inputs.</p><ul class="dc-results-list"><li><span class="dc-result-label">Upfront cost:</span><span class="dc-result-value" data-dc-output="upfront_cost">GBP 8900.00</span></li><li><span class="dc-result-label">Annual savings in year 1:</span><span class="dc-result-value" data-dc-output="annual_savings_year1">GBP 330.00</span></li><li><span class="dc-result-label">Simple payback period:</span><span class="dc-result-value" data-dc-output="simple_payback_years">Not reached within 15 years</span></li><li><span class="dc-result-label">Cumulative savings (before upfront cost):</span><span class="dc-result-value" data-dc-output="cumulative_net_benefit">GBP 4313.61</span></li><li><span class="dc-result-label">NPV of savings (before upfront cost):</span><span class="dc-result-value" data-dc-output="npv">GBP 4313.61</span></li><li><span class="dc-result-label">Total cost of ownership:</span><span class="dc-result-value" data-dc-output="tco">GBP 4586.39</span></li></ul>
+</div>
+<p class="dc-status" aria-live="polite"></p>
+<noscript><div class="dc-noscript"><p>Formula: upfront_cost = capacity_kwh x cost_per_kwh. Annual AC throughput = capacity_kwh x cycles_per_year x round_trip_efficiency_pct/100. Year-1 savings = throughput x tariff_spread_p_per_kwh/100. For each year t = 1..H, savings_t = year-1 savings x (1 - degradation_pct/100)^(t-1) and net_t = savings_t - maintenance_cost. Cumulative savings (before upfront cost) is the sum of net_t; NPV of savings (before upfront cost) discounts net_t by (1 + discount_rate_pct/100)^t; TCO = upfront_cost - cumulative savings (before upfront cost). Simple payback finds the first year where cumulative net savings reach upfront_cost, interpolating within that year.</p><p>Default results without JavaScript:</p><ul><li><strong>Upfront cost:</strong> GBP 8900.00</li><li><strong>Annual savings in year 1:</strong> GBP 330.00</li><li><strong>simple_payback_years:</strong> Not reached within 15 years (n/a)</li><li><strong>Cumulative savings (before upfront cost):</strong> GBP 4313.61</li><li><strong>NPV of savings (before upfront cost):</strong> GBP 4313.61</li><li><strong>tco:</strong> GBP 4586.39</li></ul></div></noscript>
+<div class="dc-assumptions"><h3>Assumptions</h3><ul><li>Tariff spread is the avoided import price minus the charging price.</li><li>Spread is held constant in nominal terms; degradation reduces savings each year.</li></ul></div>
+<div class="dc-sources"><h3>Sources</h3><ul><li><span class="dc-source-label">DESNZ, MCS certified domestic battery installation statistics, April 2024 to March 2026 (published 28 May 2026)</span><span class="dc-source-url">https://www.gov.uk/government/statistics/mcs-certified-domestic-battery-installation-statistics</span></li><li><span class="dc-source-label">Octopus Energy public tariff API, Cosy Octopus variable (COSY-22-12-08), London region C</span><span class="dc-source-url">https://api.octopus.energy/v1/products/COSY-22-12-08/electricity-tariffs/E-1R-COSY-22-12-08-C/standard-unit-rates/</span></li></ul></div>
+<script>
+(function () {
+  "use strict";
+  var MODELS = ["payback", "buy_vs_rent", "battery_payback", "heat_pump"];
+  var INPUT_ORDER = {
+    payback: ["upfront_cost", "annual_savings", "energy_inflation_pct", "degradation_pct", "maintenance_cost", "discount_rate_pct", "horizon_years"],
+    buy_vs_rent: ["deposit", "mortgage_rate_pct", "mortgage_term_years", "house_price", "house_price_growth_pct", "rent_monthly", "rent_growth_pct", "investment_return_pct", "horizon_years", "buying_costs", "selling_costs_pct", "maintenance_pct"],
+    battery_payback: ["capacity_kwh", "cost_per_kwh", "cycles_per_year", "round_trip_efficiency_pct", "tariff_spread_p_per_kwh", "degradation_pct", "maintenance_cost", "discount_rate_pct", "horizon_years"],
+    heat_pump: ["annual_heat_demand_kwh", "spf", "electricity_price_p_per_kwh", "gas_price_p_per_kwh", "boiler_efficiency_pct", "upfront_cost_heat_pump", "upfront_cost_boiler", "heat_pump_maintenance", "boiler_maintenance", "discount_rate_pct", "horizon_years"]
+  };
+  var SPECS = {
+    payback: {
+      upfront_cost: { required: true, min: 0 },
+      annual_savings: { required: true, min: 0 },
+      energy_inflation_pct: { default: 0, min: -50, max: 100 },
+      degradation_pct: { default: 0, min: 0, max: 100 },
+      maintenance_cost: { default: 0, min: 0 },
+      discount_rate_pct: { default: 0, min: -50, max: 100 },
+      horizon_years: { default: 25, integer: true, min: 1, max: 40 }
+    },
+    buy_vs_rent: {
+      deposit: { required: true, min: 0 },
+      mortgage_rate_pct: { required: true, min: 0, max: 30 },
+      mortgage_term_years: { required: true, integer: true, min: 1, max: 40 },
+      house_price: { required: true, gt: 0 },
+      house_price_growth_pct: { required: true, min: -50, max: 100 },
+      rent_monthly: { required: true, min: 0 },
+      rent_growth_pct: { required: true, min: -50, max: 100 },
+      investment_return_pct: { required: true, min: -50, max: 100 },
+      horizon_years: { default: 25, integer: true, min: 1, max: 40 },
+      buying_costs: { default: 0, min: 0 },
+      selling_costs_pct: { default: 0, min: 0, max: 20 },
+      maintenance_pct: { default: 1.0, min: 0, max: 10 }
+    },
+    battery_payback: {
+      capacity_kwh: { required: true, gt: 0, max: 100 },
+      cost_per_kwh: { required: true, min: 0 },
+      cycles_per_year: { required: true, min: 0, max: 730 },
+      round_trip_efficiency_pct: { default: 88, gt: 0, max: 100 },
+      tariff_spread_p_per_kwh: { required: true, min: 0, max: 100 },
+      degradation_pct: { default: 2, min: 0, max: 100 },
+      maintenance_cost: { default: 0, min: 0 },
+      discount_rate_pct: { default: 0, min: -50, max: 100 },
+      horizon_years: { default: 15, integer: true, min: 1, max: 40 }
+    },
+    heat_pump: {
+      annual_heat_demand_kwh: { required: true, gt: 0, max: 100000 },
+      spf: { required: true, gt: 0, max: 10 },
+      electricity_price_p_per_kwh: { required: true, min: 0, max: 200 },
+      gas_price_p_per_kwh: { required: true, min: 0, max: 200 },
+      boiler_efficiency_pct: { default: 85, gt: 0, max: 100 },
+      upfront_cost_heat_pump: { required: true, min: 0 },
+      upfront_cost_boiler: { default: 0, min: 0 },
+      heat_pump_maintenance: { default: 0, min: 0 },
+      boiler_maintenance: { default: 0, min: 0 },
+      discount_rate_pct: { default: 0, min: -50, max: 100 },
+      horizon_years: { default: 10, integer: true, min: 1, max: 40 }
+    }
+  };
+  function round2(value) {
+    if (value === null || value === undefined || !isFinite(value)) {
+      return null;
+    }
+    var sign = value< 0 ? -1 : 1;
+    var rounded = sign * Math.floor(Math.abs(value) * 100 + 0.5) / 100;
+    return rounded === 0 ? 0 : rounded;
+  }
+  function resolveInputs(model, inputs) {
+    if (MODELS.indexOf(model) === -1) {
+      throw new Error("unknown model: " + model);
+    }
+    if (inputs === null || typeof inputs !== "object") {
+      throw new Error("inputs must be an object");
+    }
+    var specs = SPECS[model];
+    var keys = Object.keys(inputs);
+    for (var j = 0; j< keys.length; j += 1) {
+      if (!Object.prototype.hasOwnProperty.call(specs, keys[j])) {
+        throw new Error("unknown input: " + keys[j]);
+      }
+    }
+    var resolved = {};
+    var order = INPUT_ORDER[model];
+    for (var i = 0; i< order.length; i += 1) {
+      var key = order[i];
+      var spec = specs[key];
+      var value;
+      if (Object.prototype.hasOwnProperty.call(inputs, key) && inputs[key] !== undefined) {
+        value = inputs[key];
+      } else if (spec.required) {
+        throw new Error("missing required input: " + key);
+      } else {
+        value = spec.default;
+      }
+      if (typeof value !== "number" || !isFinite(value)) {
+        throw new Error("input must be a number: " + key);
+      }
+      if (spec.integer && Math.floor(value) !== value) {
+        throw new Error("input must be a whole number: " + key);
+      }
+      if (spec.min !== undefined && value< spec.min) {
+        throw new Error("input below minimum: " + key);
+      }
+      if (spec.max !== undefined && value > spec.max) {
+        throw new Error("input above maximum: " + key);
+      }
+      if (spec.gt !== undefined && value<= spec.gt) {
+        throw new Error("input out of range: " + key);
+      }
+      resolved[key] = value;
+    }
+    if (model === "buy_vs_rent" && resolved.deposit > resolved.house_price) {
+      throw new Error("deposit must not exceed house_price");
+    }
+    return resolved;
+  }
+  function computePayback(inp) {
+    var H = inp.horizon_years;
+    var U = inp.upfront_cost;
+    var A = inp.annual_savings;
+    var i = inp.energy_inflation_pct / 100;
+    var d = inp.degradation_pct / 100;
+    var m = inp.maintenance_cost;
+    var r = inp.discount_rate_pct / 100;
+    var cumulative = 0;
+    var npv = 0;
+    var totalSavings = 0;
+    var totalMaintenance = 0;
+    var net1 = null;
+    for (var t = 1; t<= H; t += 1) {
+      var savings = A * Math.pow(1 + i, t - 1) * Math.pow(1 - d, t - 1);
+      var net = savings - m;
+      cumulative += net;
+      npv += net / Math.pow(1 + r, t);
+      totalSavings += savings;
+      totalMaintenance += m;
+      if (t === 1) {
+        net1 = net;
+      }
+    }
+    var simple = null;
+    if (U<= 0) {
+      simple = 0;
+    } else if (net1 === null || net1<= 0) {
+      simple = null;
+    } else {
+      var S = 0;
+      var found = false;
+      for (var k = 1; k<= H; k += 1) {
+        var savingsK = A * Math.pow(1 + i, k - 1) * Math.pow(1 - d, k - 1);
+        var netK = savingsK - m;
+        var nextS = S + netK;
+        if (nextS >= U) {
+          simple = (k - 1) + (U - S) / netK;
+          found = true;
+          break;
+        }
+        S = nextS;
+      }
+      if (!found) {
+        simple = null;
+      }
+    }
+    var tco = U + totalMaintenance - totalSavings;
+    return {
+      simple_payback_years: simple === null ? null : round2(simple),
+      cumulative_net_benefit: round2(cumulative),
+      npv: round2(npv),
+      tco: round2(tco)
+    };
+  }
+  function computeBuyVsRent(inp) {
+    var H = inp.horizon_years;
+    var D = inp.deposit;
+    var HP = inp.house_price;
+    var P = Math.max(0, HP - D);
+    var term = inp.mortgage_term_years;
+    var n = term * 12;
+    var rm = inp.mortgage_rate_pct / 100 / 12;
+    var g = inp.house_price_growth_pct / 100;
+    var rg = inp.rent_growth_pct / 100;
+    var ir = inp.investment_return_pct / 100;
+    var maint = inp.maintenance_pct / 100 * HP;
+    var BC = inp.buying_costs;
+    var SC = inp.selling_costs_pct / 100;
+    var R = inp.rent_monthly;
+    var M;
+    if (rm === 0) {
+      M = P / n;
+    } else {
+      M = P * rm / (1 - Math.pow(1 + rm, -n));
+    }
+    var cumulativeMortgage = 0;
+    var cumulativeRent = 0;
+    var buyH = 0;
+    var rentH = 0;
+    var breakEven = null;
+    for (var k = 1; k<= H; k += 1) {
+      if (k<= term) {
+        cumulativeMortgage += 12 * M;
+      }
+      var rentT = R * 12 * Math.pow(1 + rg, k - 1);
+      cumulativeRent += rentT;
+      var V = HP * Math.pow(1 + g, k);
+      var B;
+      if (k >= term) {
+        B = 0;
+      } else if (rm === 0) {
+        B = Math.max(0, P - M * 12 * k);
+      } else {
+        var factor = Math.pow(1 + rm, 12 * k);
+        B = Math.max(0, P * factor - M * (factor - 1) / rm);
+      }
+      var buyK = D + BC + cumulativeMortgage + k * maint + SC * V - (V - B);
+      var invK = D * (Math.pow(1 + ir, k) - 1);
+      var rentK = cumulativeRent - invK;
+      if (breakEven === null && buyK< rentK) {
+        breakEven = k;
+      }
+      if (k === H) {
+        buyH = buyK;
+        rentH = rentK;
+      }
+    }
+    var rawDifference = rentH - buyH;
+    var difference = round2(rawDifference);
+    var cheaper = "equal";
+    if (difference > 0) {
+      cheaper = "buy";
+    } else if (difference< 0) {
+      cheaper = "rent";
+    }
+    return {
+      net_cost_buying: round2(buyH),
+      net_cost_renting: round2(rentH),
+      difference: difference,
+      cheaper_option: cheaper,
+      break_even_year: breakEven
+    };
+  }
+  function computeBatteryPayback(inp) {
+    var H = inp.horizon_years;
+    var U = inp.capacity_kwh * inp.cost_per_kwh;
+    var throughput = inp.capacity_kwh * inp.cycles_per_year * (inp.round_trip_efficiency_pct / 100);
+    var A = throughput * (inp.tariff_spread_p_per_kwh / 100);
+    var d = inp.degradation_pct / 100;
+    var m = inp.maintenance_cost;
+    var r = inp.discount_rate_pct / 100;
+    var cumulative = 0;
+    var npv = 0;
+    var totalSavings = 0;
+    var totalMaintenance = 0;
+    var net1 = null;
+    for (var t = 1; t<= H; t += 1) {
+      var savings = A * Math.pow(1 - d, t - 1);
+      var net = savings - m;
+      cumulative += net;
+      npv += net / Math.pow(1 + r, t);
+      totalSavings += savings;
+      totalMaintenance += m;
+      if (t === 1) {
+        net1 = net;
+      }
+    }
+    var simple = null;
+    if (U<= 0) {
+      simple = 0;
+    } else if (net1 === null || net1<= 0) {
+      simple = null;
+    } else {
+      var S = 0;
+      var found = false;
+      for (var k = 1; k<= H; k += 1) {
+        var savingsK = A * Math.pow(1 - d, k - 1);
+        var netK = savingsK - m;
+        var nextS = S + netK;
+        if (nextS >= U) {
+          simple = (k - 1) + (U - S) / netK;
+          found = true;
+          break;
+        }
+        S = nextS;
+      }
+      if (!found) {
+        simple = null;
+      }
+    }
+    var tco = U + totalMaintenance - totalSavings;
+    return {
+      upfront_cost: round2(U),
+      annual_savings_year1: round2(A),
+      simple_payback_years: simple === null ? null : round2(simple),
+      cumulative_net_benefit: round2(cumulative),
+      npv: round2(npv),
+      tco: round2(tco)
+    };
+  }
+  function computeHeatPump(inp) {
+    var H = inp.horizon_years;
+    var demand = inp.annual_heat_demand_kwh;
+    var hpKwh = demand / inp.spf;
+    var hpRunning = hpKwh * (inp.electricity_price_p_per_kwh / 100) + inp.heat_pump_maintenance;
+    var gasKwh = demand / (inp.boiler_efficiency_pct / 100);
+    var boilerRunning = gasKwh * (inp.gas_price_p_per_kwh / 100) + inp.boiler_maintenance;
+    var annualSaving = boilerRunning - hpRunning;
+    var incrementalUpfront = inp.upfront_cost_heat_pump - inp.upfront_cost_boiler;
+    var breakEvenSpf = null;
+    var denom = boilerRunning - inp.heat_pump_maintenance;
+    if (denom > 0) {
+      breakEvenSpf = (demand * (inp.electricity_price_p_per_kwh / 100)) / denom;
+    }
+    var r = inp.discount_rate_pct / 100;
+    var cumulative = 0;
+    var npv = 0;
+    for (var t = 1; t<= H; t += 1) {
+      cumulative += annualSaving;
+      npv += annualSaving / Math.pow(1 + r, t);
+    }
+    var simple = null;
+    if (incrementalUpfront<= 0) {
+      simple = 0;
+    } else if (annualSaving<= 0) {
+      simple = null;
+    } else {
+      var S = 0;
+      var found = false;
+      for (var k = 1; k<= H; k += 1) {
+        var nextS = S + annualSaving;
+        if (nextS >= incrementalUpfront) {
+          simple = (k - 1) + (incrementalUpfront - S) / annualSaving;
+          found = true;
+          break;
+        }
+        S = nextS;
+      }
+      if (!found) {
+        simple = null;
+      }
+    }
+    var tco = incrementalUpfront - cumulative;
+    return {
+      heat_pump_running_cost: round2(hpRunning),
+      boiler_running_cost: round2(boilerRunning),
+      annual_saving: round2(annualSaving),
+      break_even_spf: breakEvenSpf === null ? null : round2(breakEvenSpf),
+      incremental_upfront_cost: round2(incrementalUpfront),
+      simple_payback_years: simple === null ? null : round2(simple),
+      cumulative_net_benefit: round2(cumulative),
+      npv: round2(npv),
+      tco: round2(tco)
+    };
+  }
+  function compute(model, inputs) {
+    var resolved = resolveInputs(model, inputs);
+    if (model === "payback") {
+      return computePayback(resolved);
+    }
+    if (model === "buy_vs_rent") {
+      return computeBuyVsRent(resolved);
+    }
+    if (model === "battery_payback") {
+      return computeBatteryPayback(resolved);
+    }
+    return computeHeatPump(resolved);
+  }
+  if (typeof window !== "undefined") {
+    window.DecisionCalculator = {
+      compute: function (model, inputs) {
+        return compute(model, inputs);
+      },
+      models: ["payback", "buy_vs_rent", "battery_payback", "heat_pump"]
+    };
+  } else if (typeof globalThis !== "undefined") {
+    globalThis.DecisionCalculator = {
+      compute: function (model, inputs) {
+        return compute(model, inputs);
+      },
+      models: ["payback", "buy_vs_rent", "battery_payback", "heat_pump"]
+    };
+  }
+  if (typeof document === "undefined" || !document.currentScript) {
+    return;
+  }
+  var section = document.currentScript.parentNode;
+  if (!section || !section.querySelector) {
+    return;
+  }
+  var model = section.getAttribute("data-model");
+  var currency = section.getAttribute("data-currency") || "";
+  var form = section.querySelector("form.dc-form");
+  var resultBox = section.querySelector(".dc-results");
+  if (!form || !resultBox) {
+    return;
+  }
+  function formatMoney(value) {
+    if (value === null || value === undefined) {
+      return "n/a";
+    }
+    var text = value.toFixed(2);
+    if (text === "-0.00") {
+      text = "0.00";
+    }
+    return currency ? currency + " " + text : text;
+  }
+  function setText(key, text) {
+    var nodes = section.querySelectorAll('[data-dc-output="' + key + '"]');
+    for (var i = 0; i< nodes.length; i += 1) {
+      nodes[i].textContent = text;
+    }
+  }
+  function readInputs() {
+    var inputs = {};
+    var elements = form.querySelectorAll("input[name]");
+    for (var i = 0; i< elements.length; i += 1) {
+      var el = elements[i];
+      var name = el.getAttribute("name");
+      var raw = String(el.value).trim();
+      inputs[name] = raw === "" ? NaN : Number(raw);
+    }
+    return inputs;
+  }
+  function updateResults(out, inp) {
+    var status = section.querySelector(".dc-status");
+    if (model === "payback") {
+      var paybackText = out.simple_payback_years === null
+        ? "Not reached within " + inp.horizon_years + " years"
+        : out.simple_payback_years.toFixed(2) + " years";
+      setText("simple_payback_years", paybackText);
+      setText("cumulative_net_benefit", formatMoney(out.cumulative_net_benefit));
+      setText("npv", formatMoney(out.npv));
+      setText("tco", formatMoney(out.tco));
+    } else if (model === "buy_vs_rent") {
+      setText("net_cost_buying", formatMoney(out.net_cost_buying));
+      setText("net_cost_renting", formatMoney(out.net_cost_renting));
+      setText("difference", formatMoney(out.difference));
+      setText("break_even_year", out.break_even_year === null
+        ? "No break-even within " + inp.horizon_years + " years"
+        : "Year " + out.break_even_year);
+      var verdict;
+      if (out.cheaper_option === "buy") {
+        verdict = "Buying is cheaper by " + formatMoney(Math.abs(out.difference)) + " over " + inp.horizon_years + " years.";
+      } else if (out.cheaper_option === "rent") {
+        verdict = "Renting is cheaper by " + formatMoney(Math.abs(out.difference)) + " over " + inp.horizon_years + " years.";
+      } else {
+        verdict = "Both options cost the same over " + inp.horizon_years + " years.";
+      }
+      setText("verdict", verdict);
+    } else if (model === "battery_payback") {
+      setText("upfront_cost", formatMoney(out.upfront_cost));
+      setText("annual_savings_year1", formatMoney(out.annual_savings_year1));
+      setText("simple_payback_years", out.simple_payback_years === null
+        ? "Not reached within " + inp.horizon_years + " years"
+        : out.simple_payback_years.toFixed(2) + " years");
+      setText("cumulative_net_benefit", formatMoney(out.cumulative_net_benefit));
+      setText("npv", formatMoney(out.npv));
+      setText("tco", formatMoney(out.tco));
+      var batteryVerdict = out.simple_payback_years === null
+        ? "The battery does not pay back within " + inp.horizon_years + " years on these inputs."
+        : "The battery pays back in " + out.simple_payback_years.toFixed(2) + " years on these inputs.";
+      setText("verdict", batteryVerdict);
+    } else {
+      setText("heat_pump_running_cost", formatMoney(out.heat_pump_running_cost));
+      setText("boiler_running_cost", formatMoney(out.boiler_running_cost));
+      setText("annual_saving", formatMoney(out.annual_saving));
+      setText("break_even_spf", out.break_even_spf === null ? "n/a" : out.break_even_spf.toFixed(2));
+      setText("incremental_upfront_cost", formatMoney(out.incremental_upfront_cost));
+      setText("simple_payback_years", out.simple_payback_years === null
+        ? "Not reached within " + inp.horizon_years + " years"
+        : out.simple_payback_years.toFixed(2) + " years");
+      setText("cumulative_net_benefit", formatMoney(out.cumulative_net_benefit));
+      setText("npv", formatMoney(out.npv));
+      setText("tco", formatMoney(out.tco));
+      var heatPumpVerdict;
+      if (out.annual_saving > 0) {
+        heatPumpVerdict = "The heat pump is cheaper to run by " + formatMoney(out.annual_saving) + " a year.";
+      } else if (out.annual_saving< 0) {
+        heatPumpVerdict = "The gas boiler is cheaper to run by " + formatMoney(Math.abs(out.annual_saving)) + " a year.";
+      } else {
+        heatPumpVerdict = "The heat pump and gas boiler cost the same to run.";
+      }
+      setText("verdict", heatPumpVerdict);
+    }
+    if (status) {
+      status.textContent = "";
+    }
+  }
+  function recalculate() {
+    try {
+      var inputs = readInputs();
+      var out = compute(model, inputs);
+      updateResults(out, inputs);
+    } catch (err) {
+      var status = section.querySelector(".dc-status");
+      if (status) {
+        status.textContent = "Please enter valid numbers for every field.";
+      }
+    }
+  }
+  form.addEventListener("input", recalculate);
+  form.addEventListener("change", recalculate);
+  form.addEventListener("submit", function (event) {
+    event.preventDefault();
+    recalculate();
+  });
+  var presetButtons = section.querySelectorAll(".dc-preset");
+  if (presetButtons.length) {
+    var presetData = [];
+    try {
+      presetData = JSON.parse(section.getAttribute("data-presets") || "[]");
+    } catch (err) {
+      presetData = [];
+    }
+    for (var p = 0; p< presetButtons.length; p += 1) {
+      presetButtons[p].addEventListener("click", function (event) {
+        var index = Number(event.currentTarget.getAttribute("data-dc-preset-index"));
+        var preset = presetData[index];
+        if (!preset || !preset.inputs) {
+          return;
+        }
+        var keys = Object.keys(preset.inputs);
+        for (var q = 0; q< keys.length; q += 1) {
+          var input = form.querySelector('input[name="' + keys[q] + '"]');
+          if (input) {
+            input.value = preset.inputs[keys[q]];
+          }
+        }
+        recalculate();
+      });
+    }
+  }
+})();
+</script>
+</section>
+</div></section><section id="method"><h2>Method, sources and assumptions</h2><p>Every figure below is either taken from a cited official or primary source, or is an explicit assumption listed here. The model is deterministic and reproducible with<code>python scripts/consumer_analysis.py</code>; the source-of-truth inputs are in<code>data/consumer_analysis/inputs.json</code> and the generated datasets are in<code>data/consumer_analysis/datasets/</code>.</p><h3>Sources</h3><ul class="source-list"><li><strong>Ofgem, Energy price cap unit rates and standing charges</strong> —<a href="https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges">https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges</a> (retrieved 2026-12-25). Direct Debit averages for England, Scotland and Wales. 1 Oct-31 Dec 2026: electricity 26.32p/kWh (no VAT), gas 7.97p/kWh (includes 5% VAT), standing charges 54.83p/day and 29.68p/day. 1 Jan-31 Mar 2027: electricity 32.69p/kWh, gas 10.96p/kWh.</li><li><strong>Ofgem, Review of typical domestic consumption values: decision (May 2026)</strong> —<a href="https://www.ofgem.gov.uk/sites/default/files/2026-05/Review%20of%20typical%20domestic%20consumption%20values%20decision.pdf">https://www.ofgem.gov.uk/sites/default/files/2026-05/Review%20of%20typical%20domestic%20consumption%20values%20decision.pdf</a> (retrieved 2026-12-25). 2026 TDCV from 1 July 2026: medium single-rate electricity 2,500 kWh/yr, gas 9,500 kWh/yr, multi-rate electricity 3,400 kWh/yr.</li><li><strong>DESNZ, Solar photovoltaic (PV) cost data, 2025/26 (published 28 May 2026)</strong> —<a href="https://www.gov.uk/government/statistics/solar-pv-cost-data">https://www.gov.uk/government/statistics/solar-pv-cost-data</a> (retrieved 2026-12-25). MCS installation database, DNC basis. 2025/26 0-4 kW median GBP 1,780.25/kW and mean GBP 2,008.32/kW; 4-10 kW median GBP 1,696.97/kW; domestic 0-4 kW mean GBP 2,095.51/kW; 187,554 installations in the 0-4 kW band included in the analysis.</li><li><strong>DESNZ, MCS certified domestic battery installation statistics, April 2024 to March 2026 (published 28 May 2026)</strong> —<a href="https://www.gov.uk/government/statistics/mcs-certified-domestic-battery-installation-statistics">https://www.gov.uk/government/statistics/mcs-certified-domestic-battery-installation-statistics</a> (retrieved 2026-12-25). 2025/26 median installed cost: GBP 1,300/kWh for 1-5.99 kWh (16,270 installs), GBP 890/kWh for 6-10.99 kWh (14,457 installs), GBP 630/kWh for 11-29.99 kWh (12,176 installs).</li><li><strong>DESNZ, Boiler Upgrade Scheme statistics: November 2026 (published 22 December 2026)</strong> —<a href="https://www.gov.uk/government/statistics/boiler-upgrade-scheme-statistics-november-2026">https://www.gov.uk/government/statistics/boiler-upgrade-scheme-statistics-november-2026</a> (retrieved 2026-12-25). Grants: GBP 7,500 air-to-water or ground source heat pump; GBP 9,000 eligible off-grid oil/LPG until 31 March 2027; GBP 2,500 air-to-air; GBP 5,000 biomass. 2026 Q3 median installed cost including grant: AWHP GBP 12,826, GSHP GBP 34,630. To end November 2026: 187,655 applications, 106,430 redemptions paid.</li><li><strong>DESNZ-funded Electrification of Heat Demonstration Project, Heat Pump Performance Data Analysis Report (Energy Systems Catapult, December 2024)</strong> —<a href="https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/">https://es.catapult.org.uk/report/electrification-of-heat-summary-reports-and-datasets/</a> (retrieved 2026-12-25). Table 1.2: 428 air source heat pumps, median SPFH4 2.78 (IQR 2.55-3.05), median SPFH2 2.93 (IQR 2.67-3.19). 742 heat pumps installed across the project.</li><li><strong>ONS, Private rent and house prices, UK: December 2026 (published 16 December 2026)</strong> —<a href="https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026">https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026</a> (retrieved 2026-12-25). Average UK house price GBP 273,000 in October 2026, up 1.1% year on year (provisional). Average UK monthly private rent GBP 1,415 in November 2026, up 3.6% year on year (provisional).</li><li><strong>Bank of England, Monetary Policy Summary and minutes, December 2026 (published 17 December 2026)</strong> —<a href="https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026">https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026</a> (retrieved 2026-12-25). Bank Rate maintained at 4% on 16 December 2026 by a 5-4 majority; a further increase as soon as February was described as possible.</li><li><strong>Bank of England, Money and Credit - October 2026 (published 30 November 2026)</strong> —<a href="https://www.bankofengland.co.uk/statistics/money-and-credit/2026/october-2026">https://www.bankofengland.co.uk/statistics/money-and-credit/2026/october-2026</a> (retrieved 2026-12-25). Effective interest rate on newly drawn mortgages 4.70% in October 2026 (4.63% in September); outstanding stock 4.04%; effective rate on individuals&#x27; new time deposits 4.52%.</li><li><strong>GOV.UK / HMRC, Stamp Duty Land Tax: Residential property rates</strong> —<a href="https://www.gov.uk/stamp-duty-land-tax/residential-property-rates">https://www.gov.uk/stamp-duty-land-tax/residential-property-rates</a> (retrieved 2026-12-25). Standard rates: 0% up to GBP 125,000, 2% on GBP 125,001-250,000, 5% on GBP 250,001-925,000. First-time buyer relief: 0% up to GBP 300,000, 5% on GBP 300,001-500,000, no relief above GBP 500,000.</li><li><strong>Ofgem, Smart Export Guarantee (SEG) Annual Report - April 2025 to March 2026 (SEG Year 6)</strong> —<a href="https://www.ofgem.gov.uk/sites/default/files/2026-12/SEG%20Annual%20Report%202025-2026%20%28SEG%20Year%206%29-20261215153025-accessible.pdf">https://www.ofgem.gov.uk/sites/default/files/2026-12/SEG%20Annual%20Report%202025-2026%20%28SEG%20Year%206%29-20261215153025-accessible.pdf</a> (retrieved 2026-12-25). Untied export tariffs range from 1p to 15p/kWh; tied export tariffs range up to 24p/kWh in the published tables.</li><li><strong>Octopus Energy public tariff API, Cosy Octopus variable (COSY-22-12-08), London region C</strong> —<a href="https://api.octopus.energy/v1/products/COSY-22-12-08/electricity-tariffs/E-1R-COSY-22-12-08-C/standard-unit-rates/">https://api.octopus.energy/v1/products/COSY-22-12-08/electricity-tariffs/E-1R-COSY-22-12-08-C/standard-unit-rates/</a> (retrieved 2026-12-25). Published unit rates on 25 December 2026: 14.1216p/kWh cheap (04:00-07:00, 13:00-16:00, 22:00-00:00), 28.796p/kWh mid, 43.194p/kWh peak (16:00-19:00). Rates vary by region and tariff version.</li><li><strong>MCS, MIS 3002 Solar PV Systems Issue 6.0 (18 March 2026) and MCS Irradiance Datasets</strong> —<a href="https://mcscertified.com/wp-content/uploads/2026/03/MIS-3002_Solar-PV-Systems-V6.0-Final.pdf">https://mcscertified.com/wp-content/uploads/2026/03/MIS-3002_Solar-PV-Systems-V6.0-Final.pdf</a> (retrieved 2026-12-25). Annual AC output = kWp x Kk x SF, where Kk is the postcode-zone kWh/kWp value from the MCS irradiance tables (PVGIS Climate-SAF multiplied by 0.8).</li><li><strong>DESNZ, Standard Assessment Procedure (SAP 10.3)</strong> —<a href="https://www.gov.uk/guidance/standard-assessment-procedure">https://www.gov.uk/guidance/standard-assessment-procedure</a> (retrieved 2026-12-25). SAP 10.3 is the current approved methodology (updated 8 June 2026). Appendix M states a UK installation with 1 kWp typically produces about 720-940 kWh/yr at favourable orientation without shading.</li></ul><h3>Assumptions</h3><ul class="assumption-list"><li><strong>solar_system_kwp</strong> = 4.0 kWp: Typical UK domestic rooftop system is 3-5 kWp; 4 kWp is the midpoint and matches the live solar article&#x27;s anchor.</li><li><strong>solar_specific_yield_kwh_per_kwp</strong> = 900 kWh/kWp/yr: Anchored to SAP 10.3 Appendix M (720-940 kWh/kWp typical UK range) and MCS MIS 3002 Kk tables (roughly 950-1,130 kWh/kWp before shading in southern zones); 900 is a central unshaded south-facing estimate.</li><li><strong>solar_self_consumption_pct</strong> = 35 %: Share of generation used on site rather than exported; depends on occupancy and daytime load. Range tested 20-80%.</li><li><strong>solar_export_rate_p_per_kwh</strong> = 5.0 p/kWh: Conservative untied Smart Export Guarantee rate; Ofgem SEG Year 6 report shows untied tariffs from 1p to 15p/kWh and tied tariffs up to 24p/kWh.</li><li><strong>solar_degradation_pct</strong> = 0.5 %/yr: Typical panel output degradation; range 0.3-0.8%/yr.</li><li><strong>solar_maintenance_gbp</strong> = 50 GBP/yr: Planning allowance for inverter replacement, cleaning and inspection; range GBP 0-100/yr.</li><li><strong>solar_horizon_years</strong> = 25 years: Typical panel warranty and planning horizon.</li><li><strong>solar_target_payback_years</strong> = 10 years: Ten-year payback target used in the live article and as a common consumer benchmark.</li><li><strong>battery_capacity_kwh</strong> = 10 kWh: Typical domestic retrofit battery in the 6-10.99 kWh band; DESNZ MCS 2025/26 data records 14,457 installs in this band.</li><li><strong>battery_cycles_per_year</strong> = 250 cycles/yr: Equivalent full cycles per year; depends on tariff and usage. Range tested 150-365.</li><li><strong>battery_round_trip_efficiency_pct</strong> = 88 %: Typical lithium iron phosphate home battery round-trip efficiency; range 85-92%.</li><li><strong>battery_tariff_spread_p_per_kwh</strong> = 15 p/kWh: Avoided import price minus charging price. Octopus Cosy (variable, London, 25 Dec 2026) publishes 14.12p cheap, 28.80p mid and 43.19p peak, giving a 14.67p cheap-to-mid spread and 29.07p cheap-to-peak spread; 15p is a conservative mid-rate offset. Range tested 5-25p.</li><li><strong>battery_degradation_pct</strong> = 2 %/yr: Annual capacity and savings degradation; range 1-3%/yr.</li><li><strong>battery_maintenance_gbp</strong> = 0 GBP/yr: No separate annual maintenance assumed; warranty covers faults.</li><li><strong>battery_discount_rate_pct</strong> = 0 %/yr: Undiscounted real-terms default; a 3.5% real discount rate can be tested in the calculator.</li><li><strong>battery_horizon_years</strong> = 15 years: Typical battery warranty is 10-15 years; 15 years is used for the payback test.</li><li><strong>boiler_efficiency_pct</strong> = 85 %: Seasonal efficiency of an existing gas boiler; range 80-90%. New condensing boilers can be higher and older boilers lower.</li><li><strong>gas_boiler_replacement_cost_gbp</strong> = 3500 GBP: Typical installed cost of a replacement gas boiler; range GBP 2,500-4,500. Used as the counterfactual upfront cost.</li><li><strong>heat_pump_maintenance_gbp</strong> = 0 GBP/yr: Assumed equal to boiler maintenance and excluded from the difference.</li><li><strong>boiler_maintenance_gbp</strong> = 0 GBP/yr: Assumed equal to heat pump maintenance and excluded from the difference.</li><li><strong>gshp_spf_assumption</strong> = 3.2 SPF: Planning SPF for a well-designed ground source system; the EoH GSHP sample (23 homes) is too small to use as a reference, so this is an explicit assumption.</li><li><strong>heat_pump_horizon_years</strong> = 10 years: Ten-year comparison horizon used in the live article and common planning period.</li><li><strong>deposit_pct</strong> = 10 %: Typical 10% deposit; range 5-20%.</li><li><strong>mortgage_term_years</strong> = 25 years: Standard 25-year repayment term.</li><li><strong>maintenance_pct</strong> = 1.0 %/yr: Common planning assumption of 1-2% of property value a year; 1% is used as the default.</li><li><strong>selling_costs_pct</strong> = 3.0 %: Estate agent and legal costs on sale; range 2-4%.</li><li><strong>legal_survey_costs_gbp</strong> = 2000 GBP: Legal, survey, valuation and moving costs; range GBP 1,500-3,000.</li><li><strong>buy_vs_rent_horizon_years</strong> = 10 years: Ten-year holding period; the calculator and sensitivity tables can test other horizons.</li></ul><h3>Limitations</h3><ul><li>Figures are planning estimates, not quotes or financial advice. Regional prices, roof orientation, shading, occupancy and tariff terms can change the answer materially.</li><li>The buy-vs-rent model credits the buyer's equity and house-price growth, and credits the renter's deposit investment return, but does not invest the difference in monthly outgoings between buying and renting.</li><li>The heat-pump model compares running costs at a single seasonal performance factor and flat prices; it does not model time-of-use shifting, hybrid systems or the standing charge (which is unchanged by the heating choice).</li><li>The battery model treats the tariff spread as constant in nominal terms and does not model export tariffs, backup value or replacement beyond the horizon.</li></ul></section></section>
+<!-- rd:transparent-model:end -->
 
 ## Endnotes {#endnotes}
 

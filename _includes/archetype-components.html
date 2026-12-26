@@ -10,11 +10,12 @@ zero bytes.
 Liquid 4.0.4 rules: no quoted brace literals, no inline defaults carrying
 placeholders, and only filters the Jekyll 3.10 build supports.
 {%- endcomment -%}
+{%- assign si_at_a_glance = page.site_identity.at_a_glance | default: 'At a glance' -%}
 {%- assign overview_data = page.overview_data -%}
 {%- if overview_data and page.page_role != 'overview' -%}
 <section class="archetype-panel archetype-panel-overview" data-archetype="{{ page.archetype | default: 'generic' | escape }}" data-page-role="overview" aria-labelledby="at-a-glance-title">
   <header class="archetype-panel-head">
-    <p class="archetype-panel-kicker">At a glance</p>
+    <p class="archetype-panel-kicker">{{ si_at_a_glance | escape }}</p>
     <h2 class="archetype-panel-title" id="at-a-glance-title">{{ overview_data.heading | default: page.title | escape }}</h2>
     {%- if overview_data.intro -%}
     <p class="archetype-panel-intro">{{ overview_data.intro | escape }}</p>
@@ -35,7 +36,7 @@ placeholders, and only filters the Jekyll 3.10 build supports.
 {%- if archetype_role != 'overview' and role_data.key_facts and role_data.key_facts.size > 0 -%}
 <section class="archetype-panel archetype-panel-at-a-glance" data-archetype="{{ page.archetype | default: 'generic' | escape }}" data-page-role="at-a-glance" aria-labelledby="at-a-glance-title">
   <header class="archetype-panel-head">
-    <p class="archetype-panel-kicker">At a glance</p>
+    <p class="archetype-panel-kicker">{{ si_at_a_glance | escape }}</p>
     <h2 class="archetype-panel-title" id="at-a-glance-title">{{ page.title | escape }}</h2>
   </header>
   <ul class="archetype-facts">
@@ -68,7 +69,7 @@ placeholders, and only filters the Jekyll 3.10 build supports.
     {%- elsif archetype_role == 'further_reading' -%}
     <p class="archetype-panel-kicker">Further reading</p>
     {%- else -%}
-    <p class="archetype-panel-kicker">At a glance</p>
+    <p class="archetype-panel-kicker">{{ si_at_a_glance | escape }}</p>
     {%- endif -%}
     <h2 class="archetype-panel-title" id="archetype-panel-title">{{ role_data.heading | default: page.title | escape }}</h2>
     {%- if role_data.intro -%}

@@ -16,6 +16,7 @@
     class="profile-{{ site.visual_profile | default: 'atlas' }} layout-{{ site.layout_archetype | default: 'atlas' | replace: '_', '-' }} motif-{{ site.visual_motif | default: 'orbital' }} {% if is_home %}page-home{% elsif is_search_page %}page-search{% elsif is_tool_page %}page-tool{% else %}page-article{% endif %}"
     data-site-baseurl="{{ site.baseurl | default: '' | escape }}"
     data-archetype="{{ page.archetype | default: 'generic' | escape }}"
+    data-site-identity="{{ page.site_identity.key | default: 'editorial' | escape }}"
     data-page-role="{{ page.page_role | default: '' | escape }}"
     data-ui-bundle-version="{{ site.ui_bundle_version | default: '1' | escape }}"
     data-ui-contents="{{ ui.contents | default: 'Contents' | escape }}"
@@ -492,6 +493,7 @@
               3_website_generator/test_stage3_link_rel_attribute_order_census.py.
               {%- endcomment -%}
               {%- assign __affiliate_rel_content = content | replace: '<a href="https://www.amazon.com', '<a rel="sponsored nofollow noopener" href="https://www.amazon.com' | replace: '<a href="https://www.amazon.co.uk', '<a rel="sponsored nofollow noopener" href="https://www.amazon.co.uk' | replace: '<a href="https://www.ebay.com', '<a rel="sponsored nofollow noopener" href="https://www.ebay.com' | replace: '<a href="https://www.ebay.co.uk', '<a rel="sponsored nofollow noopener" href="https://www.ebay.co.uk'-%}
+              {% include site-identity.html %}
               {% include archetype-components.html %}
               {% include decision-components.html %}
               {{ __affiliate_rel_content }}
@@ -528,8 +530,8 @@
             {% if show_branch_nav and has_branch_nav_links %}
             <section class="article-branch-nav" aria-label="{{ ui.topic_tree_navigation | default: 'Topic tree navigation' | escape }}">
               <div class="article-branch-head">
-                <p class="article-branch-kicker">{{ ui.topic_tree | default: 'Topic Tree' }}</p>
-                <h2>{{ ui.follow_this_branch | default: 'Follow this branch' }}</h2>
+                <p class="article-branch-kicker">{{ page.site_identity.nav.branch_kicker | default: ui.topic_tree | default: 'Topic Tree' }}</p>
+                <h2>{{ page.site_identity.nav.branch_heading | default: ui.follow_this_branch | default: 'Follow this branch' }}</h2>
               </div>
               {% assign branch_preview_limit = page.branch_preview_limit %}
               {% assign has_up_link = false %}
