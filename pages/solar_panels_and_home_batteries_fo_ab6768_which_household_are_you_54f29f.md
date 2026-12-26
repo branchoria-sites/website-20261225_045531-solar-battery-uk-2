@@ -542,7 +542,7 @@ archetype: consumer_research
 page_role: overview
 role_data:
   key_facts:
-  - 'Flat or leaseholder: permission first, then a small compliant plug-in system if the building and supply allow it. Carbon Brief modelled an 800W plug-in system at around £500 with roughly £110 of annual savings and about a five-year payback.'
+  - 'Flat or leaseholder: permission first, then a small compliant plug-in system if the building and supply allow it.'
   - 'House with low daytime use: solar only, modestly sized to actual annual consumption rather than to roof capacity. A battery is hard to justify if there is neither surplus to store nor evening load worth shifting.'
   - 'House with high daytime use or home working: solar only first, then a battery if evening demand is also high. High daytime use raises self-consumption, which is the cheapest saving available.'
   - 'EV owner: the most plausible battery case, provided off-street charging and a time-of-use tariff allow cheap overnight filling and expensive evening use.'
@@ -605,11 +605,11 @@ Most households in 2026 should start with [solar only]({{ 'solar-only-vs-solar-p
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this guide</h3>
 <ul>
-<li><a href="{{ '/sources-and-verification/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Sources and verification</span><span class="article-branch-link-heading">Sources, official data and how to verify claims</span></a></li>
-<li><a href="{{ '/solar-panels-and-home-batteries/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">solar panels and home batteries for a typical UK h</span><span class="article-branch-link-heading">Solar Panels and Home Batteries for UK Homes in 2026</span></a></li>
-<li><a href="{{ '/how-solar-panels-and-home-batteries-work/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How solar panels and home batteries work in a UK home</span></a></li>
 <li><a href="{{ '/solar-and-battery-costs-payback/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar and battery costs, payback and savings in 2026</span></a></li>
 <li><a href="{{ '/solar-and-home-battery-glossary-key/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar and home battery glossary: key terms and units</span></a></li>
+<li><a href="{{ '/solar-panels-and-home-batteries/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">solar panels and home batteries for a typical UK h</span><span class="article-branch-link-heading">Solar Panels and Home Batteries for UK Homes in 2026</span></a></li>
+<li><a href="{{ '/how-solar-panels-and-home-batteries-work/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How solar panels and home batteries work in a UK home</span></a></li>
+<li><a href="{{ '/solar-and-batteries-for-flats-renters/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Flats, renters and leaseholders</span><span class="article-branch-link-heading">Solar and batteries for flats, renters, leaseholders</span></a></li>
 </ul>
 </section>
 </div>

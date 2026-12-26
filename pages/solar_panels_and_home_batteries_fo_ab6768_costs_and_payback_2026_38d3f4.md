@@ -493,9 +493,9 @@ branch_preview_limit: 8
 parent_contents_permalink: /solar-panels-and-home-batteries-for-a-typical-uk-h/contents/
 up_link:
   basename: solar_panels_and_home_batteries_fo_ab6768
-  title: solar panels and home batteries for a typical UK h
+  title: Solar Panels and Home Batteries for UK Homes in 2026
   permalink: /solar-panels-and-home-batteries/
-  short_title: solar panels and home batteries for a typical UK h
+  short_title: Solar Panels and Home Batteries for UK Homes in 2026
   heading_title: Solar Panels and Home Batteries for UK Homes in 2026
 toc_items:
 - level: 2
@@ -547,11 +547,11 @@ archetype: consumer_research
 page_role: overview
 role_data:
   key_facts:
-  - Self-consumption. The more solar electricity the household uses in real time, the more valuable each kWh is, because it avoids a retail import rather than earning a smaller export payment. Daytime occupancy, home working, heat pumps and EV charging during the day all raise self-consumption.
-  - Electricity price and tariff. Higher import prices increase the value of avoided imports, but a time-of-use tariff can change the calculation by making off-peak charging cheap and evening imports expensive. The Guardian’s 2026 report notes that high-interest loans can wipe out early savings.
-  - Export payment. Surplus solar without a battery is exported and paid through the Smart Export Guarantee or a similar tariff. A better export rate reduces the case for a battery, because the household gives up that payment when it stores the electricity instead.
-  - Battery efficiency and degradation. Round-trip losses mean a battery cannot return all the energy put into it, and capacity declines with use and age. The 2026 review’s wide payback range reflects these economic drivers, not just purchase price.
-  - System size and roof. System size is the dominant cost variable, and a south-facing roof without shading performs better than a shaded or east-west roof. Oversizing the array to fill a battery can raise cost without raising savings.
+  - Self-consumption. The more solar electricity the household uses in real time, the more valuable each kWh is, because it avoids a retail import rather than earning a smaller export payment.
+  - Electricity price and tariff. Higher import prices increase the value of avoided imports, but a time-of-use tariff can change the calculation by making off-peak charging cheap and evening imports expensive.
+  - Export payment. Surplus solar without a battery is exported and paid through the Smart Export Guarantee or a similar tariff.
+  - Battery efficiency and degradation. Round-trip losses mean a battery cannot return all the energy put into it, and capacity declines with use and age.
+  - System size and roof. System size is the dominant cost variable, and a south-facing roof without shading performs better than a shaded or east-west roof.
   summary: 'In 2026, a typical UK solar-only installation costs around £7,600, with a common quoted range of £5,000 to £10,000 and typical payback around ten years. A home battery adds cost and has a much less predictable payback: a 2026 review of PV-coupled storage found reported paybacks ranging from a few years to beyond the asset’s service life.'
   intro: 'In 2026, a typical UK solar-only installation costs around £7,600, with a common quoted range of £5,000 to £10,000 and typical payback around ten years. A home battery adds cost and has a much less predictable payback: a 2026 review of PV-coupled storage found reported paybacks ranging from a few years to beyond the asset’s service life.'
   heading: Solar and battery costs, payback and savings in 2026
@@ -612,10 +612,10 @@ In 2026, a typical UK [solar-only]({{ 'solar-only-vs-solar-plus-battery-vs/' | r
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this guide</h3>
 <ul>
-<li><a href="{{ '/faq-and-myths/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">FAQ and myths</span><span class="article-branch-link-heading">Solar panels and home batteries: questions and myths</span></a></li>
+<li><a href="{{ '/solar-and-home-battery-glossary-key/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar and home battery glossary: key terms and units</span></a></li>
+<li><a href="{{ '/solar-panels-and-home-batteries/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">solar panels and home batteries for a typical UK h</span><span class="article-branch-link-heading">Solar Panels and Home Batteries for UK Homes in 2026</span></a></li>
 <li><a href="{{ '/solar-only-vs-solar-plus-battery-vs/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar only vs solar plus battery vs battery only</span></a></li>
 <li><a href="{{ '/which-solar-and-battery-setup-suits/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Which household are you?</span><span class="article-branch-link-heading">Which solar and battery setup suits your household?</span></a></li>
-<li><a href="{{ '/solar-and-home-battery-glossary-key/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar and home battery glossary: key terms and units</span></a></li>
 <li><a href="{{ '/how-solar-panels-and-home-batteries-work/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How solar panels and home batteries work in a UK home</span></a></li>
 </ul>
 </section>

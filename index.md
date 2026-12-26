@@ -5,7 +5,7 @@ page_heading_title: "Solar Panels and Home Batteries for UK Homes in 2026"
 heading_title: "Solar Panels and Home Batteries for UK Homes in 2026"
 permalink: /
 home: true
-last_modified_at: "2026-12-26 00:37:03"
+last_modified_at: "2026-12-26 01:51:29"
 structured_data_article: false
 homepage_audience_mode: production
 homepage_copy_policy: polished
@@ -497,7 +497,7 @@ site_identity:
 <div class="home-vertical-card home-vertical-bubble ct-node ct-node-root" data-depth="1" data-level="1" data-node-id="node-solar-panels-and-home-batteries-fo-ab6768" data-node-kind="root" data-semantic-level="root">
 <a class="ct-node-link home-vertical-primary-link" href="{{ 'solar-panels-and-home-batteries/' | relative_url }}" title="UK Solar &amp; Battery Guide 2026">
 <div class="ct-node-thumb">
-<img src="{{ 'assets/images/solar_panels_and_home_batteries_fo_ab6768-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
+<img src="{{ 'assets/images/solar_panels_and_home_batteries_fo_ab6768-Illustration-1-dark.svg' | relative_url }}" alt="" role="presentation" loading="lazy" decoding="async" fetchpriority="low">
 </div>
 <span class="ct-node-content">
 <span class="ct-node-label">UK Solar &amp; Battery Guide 2026</span>
@@ -518,7 +518,7 @@ site_identity:
 <div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-solar-panels-and-home-batteries-fo-ab6768-battery-lifespan-safety-and-mainte-71930b" data-node-kind="branch" data-semantic-level="l1">
 <a class="ct-node-link home-vertical-primary-link" href="{{ 'home-battery-lifespan-degradation/' | relative_url }}" title="Home battery lifespan, degradation and safety in 2026 | UK Solar &amp; Battery Guide 2026">
 <div class="ct-node-thumb">
-<img src="{{ 'assets/images/solar_panels_and_home_batteries_fo_ab6768_battery_lifespan_safety_and_mainte_71930b-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
+<img src="{{ 'assets/images/solar_panels_and_home_batteries_fo_ab6768_battery_lifespan_safety_and_mainte_71930b-Illustration-1-dark.svg' | relative_url }}" alt="" role="presentation" loading="lazy" decoding="async" fetchpriority="low">
 </div>
 <span class="ct-node-content">
 <span class="ct-node-label">Battery lifespan and safety</span>
@@ -538,7 +538,7 @@ site_identity:
 <div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-solar-panels-and-home-batteries-fo-ab6768-installers-mcs-and-scams-a9ca4f" data-node-kind="branch" data-semantic-level="l1">
 <a class="ct-node-link home-vertical-primary-link" href="{{ 'choosing-an-installer/' | relative_url }}" title="Choosing a solar installer: MCS, warranties and scams | UK Solar &amp; Battery Guide 2026">
 <div class="ct-node-thumb">
-<img src="{{ 'assets/images/solar_panels_and_home_batteries_fo_ab6768_installers_mcs_and_scams_a9ca4f-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
+<img src="{{ 'assets/images/solar_panels_and_home_batteries_fo_ab6768_installers_mcs_and_scams_a9ca4f-Illustration-1-dark.svg' | relative_url }}" alt="" role="presentation" loading="lazy" decoding="async" fetchpriority="low">
 </div>
 <span class="ct-node-content">
 <span class="ct-node-label">Choosing an installer</span>
@@ -558,7 +558,7 @@ site_identity:
 <div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-solar-panels-and-home-batteries-fo-ab6768-ev-owners-and-time-of-use-tariffs-4838dd" data-node-kind="branch" data-semantic-level="l1">
 <a class="ct-node-link home-vertical-primary-link" href="{{ 'ev-owners-and-smart-tariffs/' | relative_url }}" title="EV owners, time of use tariffs and home batteries | UK Solar &amp; Battery Guide 2026">
 <div class="ct-node-thumb">
-<img src="{{ 'assets/images/solar_panels_and_home_batteries_fo_ab6768_ev_owners_and_time_of_use_tariffs_4838dd-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
+<img src="{{ 'assets/images/solar_panels_and_home_batteries_fo_ab6768_ev_owners_and_time_of_use_tariffs_4838dd-Illustration-1-dark.svg' | relative_url }}" alt="" role="presentation" loading="lazy" decoding="async" fetchpriority="low">
 </div>
 <span class="ct-node-content">
 <span class="ct-node-label">EV owners and smart tariffs</span>
@@ -578,7 +578,7 @@ site_identity:
 <div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-solar-panels-and-home-batteries-fo-ab6768-faq-e75bc0" data-node-kind="branch" data-semantic-level="l1">
 <a class="ct-node-link home-vertical-primary-link" href="{{ 'faq-and-myths/' | relative_url }}" title="Solar panels and home batteries: questions and myths | UK Solar &amp; Battery Guide 2026">
 <div class="ct-node-thumb">
-<img src="{{ 'assets/images/solar_panels_and_home_batteries_fo_ab6768_faq_e75bc0-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
+<img src="{{ 'assets/images/solar_panels_and_home_batteries_fo_ab6768_faq_e75bc0-Illustration-1-dark.svg' | relative_url }}" alt="" role="presentation" loading="lazy" decoding="async" fetchpriority="low">
 </div>
 <span class="ct-node-content">
 <span class="ct-node-label">FAQ and myths</span>
@@ -598,7 +598,7 @@ site_identity:
 <div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-solar-panels-and-home-batteries-fo-ab6768-flats-renters-and-leaseholders-99c8e7" data-node-kind="branch" data-semantic-level="l1">
 <a class="ct-node-link home-vertical-primary-link" href="{{ 'solar-and-batteries-for-flats-renters/' | relative_url }}" title="Solar and batteries for flats, renters, leaseholders | UK Solar &amp; Battery Guide 2026">
 <div class="ct-node-thumb">
-<img src="{{ 'assets/images/solar_panels_and_home_batteries_fo_ab6768_flats_renters_and_leaseholders_99c8e7-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
+<img src="{{ 'assets/images/solar_panels_and_home_batteries_fo_ab6768_flats_renters_and_leaseholders_99c8e7-Illustration-1-dark.svg' | relative_url }}" alt="" role="presentation" loading="lazy" decoding="async" fetchpriority="low">
 </div>
 <span class="ct-node-content">
 <span class="ct-node-label">Flats, renters and leaseholders</span>
@@ -618,7 +618,7 @@ site_identity:
 <div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-solar-panels-and-home-batteries-fo-ab6768-grants-vat-and-export-payments-480d3b" data-node-kind="branch" data-semantic-level="l1">
 <a class="ct-node-link home-vertical-primary-link" href="{{ 'grants-vat-relief-and-export-payments/' | relative_url }}" title="Grants, VAT relief and export payments for solar 2026 | UK Solar &amp; Battery Guide 2026">
 <div class="ct-node-thumb">
-<img src="{{ 'assets/images/solar_panels_and_home_batteries_fo_ab6768_grants_vat_and_export_payments_480d3b-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
+<img src="{{ 'assets/images/solar_panels_and_home_batteries_fo_ab6768_grants_vat_and_export_payments_480d3b-Illustration-1-dark.svg' | relative_url }}" alt="" role="presentation" loading="lazy" decoding="async" fetchpriority="low">
 </div>
 <span class="ct-node-content">
 <span class="ct-node-label">Grants, VAT and export payments</span>
@@ -638,7 +638,7 @@ site_identity:
 <div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-solar-panels-and-home-batteries-fo-ab6768-how-solar-and-batteries-work-43db30" data-node-kind="branch" data-semantic-level="l1">
 <a class="ct-node-link home-vertical-primary-link" href="{{ 'how-solar-panels-and-home-batteries-work/' | relative_url }}" title="How solar panels and home batteries work in a UK home | UK Solar &amp; Battery Guide 2026">
 <div class="ct-node-thumb">
-<img src="{{ 'assets/images/solar_panels_and_home_batteries_fo_ab6768_how_solar_and_batteries_work_43db30-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
+<img src="{{ 'assets/images/solar_panels_and_home_batteries_fo_ab6768_how_solar_and_batteries_work_43db30-Illustration-1-dark.svg' | relative_url }}" alt="" role="presentation" loading="lazy" decoding="async" fetchpriority="low">
 </div>
 <span class="ct-node-content">
 <span class="ct-node-label">How solar panels and home batteries work in a UK...</span>
@@ -658,7 +658,7 @@ site_identity:
 <div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-solar-panels-and-home-batteries-fo-ab6768-costs-and-payback-2026-38d3f4" data-node-kind="branch" data-semantic-level="l1">
 <a class="ct-node-link home-vertical-primary-link" href="{{ 'solar-and-battery-costs-payback/' | relative_url }}" title="Solar and battery costs, payback and savings in 2026 | UK Solar &amp; Battery Guide 2026">
 <div class="ct-node-thumb">
-<img src="{{ 'assets/images/solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
+<img src="{{ 'assets/images/solar_panels_and_home_batteries_fo_ab6768_costs_and_payback_2026_38d3f4-Illustration-1-dark.svg' | relative_url }}" alt="" role="presentation" loading="lazy" decoding="async" fetchpriority="low">
 </div>
 <span class="ct-node-content">
 <span class="ct-node-label">Solar and battery costs, payback and savings in 2026</span>
@@ -677,7 +677,7 @@ site_identity:
 <div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-solar-panels-and-home-batteries-fo-ab6768-glossary-407257" data-node-kind="branch" data-semantic-level="l1">
 <a class="ct-node-link home-vertical-primary-link" href="{{ 'solar-and-home-battery-glossary-key/' | relative_url }}" title="Solar and home battery glossary: key terms and units | UK Solar &amp; Battery Guide 2026">
 <div class="ct-node-thumb">
-<img src="{{ 'assets/images/solar_panels_and_home_batteries_fo_ab6768_glossary_407257-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
+<img src="{{ 'assets/images/solar_panels_and_home_batteries_fo_ab6768_glossary_407257-Illustration-1-dark.svg' | relative_url }}" alt="" role="presentation" loading="lazy" decoding="async" fetchpriority="low">
 </div>
 <span class="ct-node-content">
 <span class="ct-node-label">Solar and home battery glossary: key terms and units</span>
@@ -696,7 +696,7 @@ site_identity:
 <div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-solar-panels-and-home-batteries-fo-ab6768-solar-vs-battery-vs-both-04688d" data-node-kind="branch" data-semantic-level="l1">
 <a class="ct-node-link home-vertical-primary-link" href="{{ 'solar-only-vs-solar-plus-battery-vs/' | relative_url }}" title="Solar only vs solar plus battery vs battery only | UK Solar &amp; Battery Guide 2026">
 <div class="ct-node-thumb">
-<img src="{{ 'assets/images/solar_panels_and_home_batteries_fo_ab6768_solar_vs_battery_vs_both_04688d-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
+<img src="{{ 'assets/images/solar_panels_and_home_batteries_fo_ab6768_solar_vs_battery_vs_both_04688d-Illustration-1-dark.svg' | relative_url }}" alt="" role="presentation" loading="lazy" decoding="async" fetchpriority="low">
 </div>
 <span class="ct-node-content">
 <span class="ct-node-label">Solar only vs solar plus battery vs battery only</span>
@@ -715,7 +715,7 @@ site_identity:
 <div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-solar-panels-and-home-batteries-fo-ab6768-sources-bce16d" data-node-kind="branch" data-semantic-level="l1">
 <a class="ct-node-link home-vertical-primary-link" href="{{ 'sources-and-verification/' | relative_url }}" title="Sources, official data and how to verify claims | UK Solar &amp; Battery Guide 2026">
 <div class="ct-node-thumb">
-<img src="{{ 'assets/images/solar_panels_and_home_batteries_fo_ab6768_sources_bce16d-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
+<img src="{{ 'assets/images/solar_panels_and_home_batteries_fo_ab6768_sources_bce16d-Illustration-1-dark.svg' | relative_url }}" alt="" role="presentation" loading="lazy" decoding="async" fetchpriority="low">
 </div>
 <span class="ct-node-content">
 <span class="ct-node-label">Sources and verification</span>
@@ -735,7 +735,7 @@ site_identity:
 <div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-solar-panels-and-home-batteries-fo-ab6768-the-big-picture-how-solar-panels-a-342c25" data-node-kind="branch" data-semantic-level="l1">
 <a class="ct-node-link home-vertical-primary-link" href="{{ 'the-big-picture-how-solar-and-batteries/' | relative_url }}" title="The big picture: how solar and batteries fit together | UK Solar &amp; Battery Guide 2026">
 <div class="ct-node-thumb">
-<img src="{{ 'assets/images/solar_panels_and_home_batteries_fo_ab6768_the_big_picture_how_solar_panels_a_342c25-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
+<img src="{{ 'assets/images/solar_panels_and_home_batteries_fo_ab6768_the_big_picture_how_solar_panels_a_342c25-Illustration-1-dark.svg' | relative_url }}" alt="" role="presentation" loading="lazy" decoding="async" fetchpriority="low">
 </div>
 <span class="ct-node-content">
 <span class="ct-node-label">The big picture: how solar and batteries fit...</span>
@@ -755,7 +755,7 @@ site_identity:
 <div class="home-vertical-card home-vertical-bubble ct-node ct-node-xl" data-depth="2" data-level="2" data-node-id="node-solar-panels-and-home-batteries-fo-ab6768-which-household-are-you-54f29f" data-node-kind="branch" data-semantic-level="l1">
 <a class="ct-node-link home-vertical-primary-link" href="{{ 'which-solar-and-battery-setup-suits/' | relative_url }}" title="Which solar and battery setup suits your household? | UK Solar &amp; Battery Guide 2026">
 <div class="ct-node-thumb">
-<img src="{{ 'assets/images/solar_panels_and_home_batteries_fo_ab6768_which_household_are_you_54f29f-Illustration-1-dark.svg' | relative_url }}" alt="" loading="lazy" decoding="async" fetchpriority="low">
+<img src="{{ 'assets/images/solar_panels_and_home_batteries_fo_ab6768_which_household_are_you_54f29f-Illustration-1-dark.svg' | relative_url }}" alt="" role="presentation" loading="lazy" decoding="async" fetchpriority="low">
 </div>
 <span class="ct-node-content">
 <span class="ct-node-label">Which household are you?</span>

@@ -493,9 +493,9 @@ branch_preview_limit: 8
 parent_contents_permalink: /solar-panels-and-home-batteries-for-a-typical-uk-h/contents/
 up_link:
   basename: solar_panels_and_home_batteries_fo_ab6768
-  title: solar panels and home batteries for a typical UK h
+  title: Solar Panels and Home Batteries for UK Homes in 2026
   permalink: /solar-panels-and-home-batteries/
-  short_title: solar panels and home batteries for a typical UK h
+  short_title: Solar Panels and Home Batteries for UK Homes in 2026
   heading_title: Solar Panels and Home Batteries for UK Homes in 2026
 toc_items:
 - level: 2
@@ -544,10 +544,10 @@ archetype: consumer_research
 page_role: overview
 role_data:
   key_facts:
-  - Generation first, storage second. Solar reduces imported electricity directly; a battery changes when electricity is used. Testing a battery on its own incremental saving over solar-only is the only reliable way to decide.
-  - Specification beats headline price. Two quotes with the same panel count and a similar battery size can differ in how the system is designed for your home, how realistic the savings estimate is, and what warranties actually cover.
+  - Generation first, storage second. Solar reduces imported electricity directly; a battery changes when electricity is used.
+  - Specification beats headline price.
   - The tariff is half the battery case. A battery is charged from surplus solar or cheap off-peak mains electricity and discharged into a more expensive period; without that spread it has little to do.
-  - The 2026 market widened. Plug-in solar went on sale in the UK in August 2026, with Argos first and Amazon, Currys, B&Q and Screwfix expected to follow, at prices from roughly £400 to £500 depending on capacity. That matters most for flats and renters, and it is not a substitute for a rooftop array.
+  - The 2026 market widened. Plug-in solar went on sale in the UK in August 2026, with Argos first and Amazon, Currys, B&Q and Screwfix expected to follow, at prices from roughly £400 to £500 depending on capacity.
   - Self-sufficiency has limits. Rooftop solar and home batteries can displace a significant share of household demand, but not all of it, and not at all hours; the grid remains part of the system.
   summary: 'The guide that follows answers one question in many parts: does solar, a battery, or both make financial sense for a typical UK home in 2026? This page is the map. It sets out how the pieces fit together — generation, timing, tariffs, certification and support — then shows which page answers which part of the question and what the section concludes overall.'
   intro: 'The guide that follows answers one question in many parts: does solar, a battery, or both make financial sense for a typical UK home in 2026? This page is the map. It sets out how the pieces fit together — generation, timing, tariffs, certification and support — then shows which page answers which part of the question and what the section concludes overall.'
@@ -602,10 +602,10 @@ The guide that follows answers one question in many parts: does solar, a battery
 <h3>More in this guide</h3>
 <ul>
 <li><a href="{{ '/solar-and-battery-costs-payback/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar and battery costs, payback and savings in 2026</span></a></li>
+<li><a href="{{ '/solar-and-home-battery-glossary-key/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar and home battery glossary: key terms and units</span></a></li>
 <li><a href="{{ '/solar-only-vs-solar-plus-battery-vs/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar only vs solar plus battery vs battery only</span></a></li>
 <li><a href="{{ '/grants-vat-relief-and-export-payments/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Grants, VAT and export payments</span><span class="article-branch-link-heading">Grants, VAT relief and export payments for solar 2026</span></a></li>
-<li><a href="{{ '/faq-and-myths/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">FAQ and myths</span><span class="article-branch-link-heading">Solar panels and home batteries: questions and myths</span></a></li>
-<li><a href="{{ '/how-solar-panels-and-home-batteries-work/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How solar panels and home batteries work in a UK home</span></a></li>
+<li><a href="{{ '/solar-panels-and-home-batteries/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">solar panels and home batteries for a typical UK h</span><span class="article-branch-link-heading">Solar Panels and Home Batteries for UK Homes in 2026</span></a></li>
 </ul>
 </section>
 </div>
@@ -615,7 +615,6 @@ The guide that follows answers one question in many parts: does solar, a battery
 
 
 
-<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/solar_panels_and_home_batteries_fo_ab6768_the_big_picture_how_solar_panels_a_342c25-Illustration-1-dark.svg" | relative_url }}" alt="The big picture: how solar and batteries fit together illustration 1" data-theme-src-dark="{{ "/assets/images/solar_panels_and_home_batteries_fo_ab6768_the_big_picture_how_solar_panels_a_342c25-Illustration-1-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/solar_panels_and_home_batteries_fo_ab6768_the_big_picture_how_solar_panels_a_342c25-Illustration-1-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Explanatory illustration 1</span></figcaption></figure>
 
 ## The big picture {#the-big-picture}
 
@@ -633,6 +632,7 @@ Two contextual facts frame all of this. Battery costs have been falling, and hou
 
 
 
+<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/solar_panels_and_home_batteries_fo_ab6768_the_big_picture_how_solar_panels_a_342c25-Illustration-1-dark.svg" | relative_url }}" alt="The big picture: how solar and batteries fit together illustration 1" data-theme-src-dark="{{ "/assets/images/solar_panels_and_home_batteries_fo_ab6768_the_big_picture_how_solar_panels_a_342c25-Illustration-1-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/solar_panels_and_home_batteries_fo_ab6768_the_big_picture_how_solar_panels_a_342c25-Illustration-1-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Explanatory illustration 1</span></figcaption></figure>
 
 ## How the pages fit together {#how-the-pages-fit-together}
 
@@ -656,7 +656,6 @@ The section is built to be read as a decision path, though each page stands alon
 
 
 
-<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/solar_panels_and_home_batteries_fo_ab6768_the_big_picture_how_solar_panels_a_342c25-Illustration-2-dark.svg" | relative_url }}" alt="Solar vs Battery Logic" data-theme-src-dark="{{ "/assets/images/solar_panels_and_home_batteries_fo_ab6768_the_big_picture_how_solar_panels_a_342c25-Illustration-2-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/solar_panels_and_home_batteries_fo_ab6768_the_big_picture_how_solar_panels_a_342c25-Illustration-2-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 2</span><span class="article-media-caption-text">Solar vs Battery Logic</span></figcaption></figure>
 
 ## Key takeaways across the section {#key-takeaways-across-the-section}
 
@@ -670,9 +669,7 @@ Five conclusions recur across the pages and are worth reading as a set.
 
 
 
-
-
-
+<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/solar_panels_and_home_batteries_fo_ab6768_the_big_picture_how_solar_panels_a_342c25-Illustration-2-dark.svg" | relative_url }}" alt="Solar vs Battery Logic" data-theme-src-dark="{{ "/assets/images/solar_panels_and_home_batteries_fo_ab6768_the_big_picture_how_solar_panels_a_342c25-Illustration-2-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/solar_panels_and_home_batteries_fo_ab6768_the_big_picture_how_solar_panels_a_342c25-Illustration-2-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 2</span><span class="article-media-caption-text">Solar vs Battery Logic</span></figcaption></figure>
 
 ## Where to start {#where-to-start}
 

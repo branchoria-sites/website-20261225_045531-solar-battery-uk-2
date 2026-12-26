@@ -308,11 +308,6 @@
   },
   {
    "source": "/home-battery-lifespan-degradation/",
-   "target": "/choosing-an-installer/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/home-battery-lifespan-degradation/",
    "target": "/ev-owners-and-smart-tariffs/",
    "kind": "links_to"
   },
@@ -323,7 +318,7 @@
   },
   {
    "source": "/home-battery-lifespan-degradation/",
-   "target": "/how-solar-panels-and-home-batteries-work/",
+   "target": "/solar-and-batteries-for-flats-renters/",
    "kind": "links_to"
   },
   {
@@ -498,11 +493,6 @@
   },
   {
    "source": "/solar-and-battery-costs-payback/",
-   "target": "/faq-and-myths/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/solar-and-battery-costs-payback/",
    "target": "/grants-vat-relief-and-export-payments/",
    "kind": "links_to"
   },
@@ -524,6 +514,11 @@
   {
    "source": "/solar-and-battery-costs-payback/",
    "target": "/solar-only-vs-solar-plus-battery-vs/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/solar-and-battery-costs-payback/",
+   "target": "/solar-panels-and-home-batteries/",
    "kind": "links_to"
   },
   {
@@ -713,6 +708,16 @@
   },
   {
    "source": "/ev-owners-and-smart-tariffs/",
+   "target": "/choosing-an-installer/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/ev-owners-and-smart-tariffs/",
+   "target": "/faq-and-myths/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/ev-owners-and-smart-tariffs/",
    "target": "/grants-vat-relief-and-export-payments/",
    "kind": "links_to"
   },
@@ -739,16 +744,6 @@
   {
    "source": "/ev-owners-and-smart-tariffs/",
    "target": "/solar-only-vs-solar-plus-battery-vs/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/ev-owners-and-smart-tariffs/",
-   "target": "/solar-panels-and-home-batteries/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/ev-owners-and-smart-tariffs/",
-   "target": "/sources-and-verification/",
    "kind": "links_to"
   },
   {
@@ -1063,17 +1058,17 @@
   },
   {
    "source": "/solar-and-batteries-for-flats-renters/",
+   "target": "/solar-and-battery-costs-payback/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/solar-and-batteries-for-flats-renters/",
    "target": "/solar-and-home-battery-glossary-key/",
    "kind": "links_to"
   },
   {
    "source": "/solar-and-batteries-for-flats-renters/",
    "target": "/solar-only-vs-solar-plus-battery-vs/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/solar-and-batteries-for-flats-renters/",
-   "target": "/solar-panels-and-home-batteries/",
    "kind": "links_to"
   },
   {
@@ -1408,16 +1403,6 @@
   },
   {
    "source": "/grants-vat-relief-and-export-payments/",
-   "target": "/faq-and-myths/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/grants-vat-relief-and-export-payments/",
-   "target": "/how-solar-panels-and-home-batteries-work/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/grants-vat-relief-and-export-payments/",
    "target": "/solar-and-batteries-for-flats-renters/",
    "kind": "links_to"
   },
@@ -1434,6 +1419,11 @@
   {
    "source": "/grants-vat-relief-and-export-payments/",
    "target": "/solar-only-vs-solar-plus-battery-vs/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/grants-vat-relief-and-export-payments/",
+   "target": "/solar-panels-and-home-batteries/",
    "kind": "links_to"
   },
   {
@@ -1509,6 +1499,11 @@
   {
    "source": "/how-solar-panels-and-home-batteries-work/",
    "target": "/ev-owners-and-smart-tariffs/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/how-solar-panels-and-home-batteries-work/",
+   "target": "/faq-and-myths/",
    "kind": "links_to"
   },
   {
@@ -1675,6 +1670,11 @@
    "source": "/how-solar-panels-and-home-batteries-work/",
    "target": "https://ijrer.org/index.php/ijrer/article/view/11046",
    "kind": "cites"
+  },
+  {
+   "source": "/choosing-an-installer/",
+   "target": "/faq-and-myths/",
+   "kind": "links_to"
   },
   {
    "source": "/choosing-an-installer/",
@@ -1868,11 +1868,6 @@
   },
   {
    "source": "/solar-only-vs-solar-plus-battery-vs/",
-   "target": "/home-battery-lifespan-degradation/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/solar-only-vs-solar-plus-battery-vs/",
    "target": "/how-solar-panels-and-home-batteries-work/",
    "kind": "links_to"
   },
@@ -1884,6 +1879,11 @@
   {
    "source": "/solar-only-vs-solar-plus-battery-vs/",
    "target": "/solar-and-home-battery-glossary-key/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/solar-only-vs-solar-plus-battery-vs/",
+   "target": "/solar-panels-and-home-batteries/",
    "kind": "links_to"
   },
   {
@@ -1993,11 +1993,6 @@
   },
   {
    "source": "/sources-and-verification/",
-   "target": "/solar-panels-and-home-batteries/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/sources-and-verification/",
    "target": "/which-solar-and-battery-setup-suits/",
    "kind": "links_to"
   },
@@ -2103,11 +2098,6 @@
   },
   {
    "source": "/the-big-picture-how-solar-and-batteries/",
-   "target": "/faq-and-myths/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/the-big-picture-how-solar-and-batteries/",
    "target": "/grants-vat-relief-and-export-payments/",
    "kind": "links_to"
   },
@@ -2134,6 +2124,11 @@
   {
    "source": "/the-big-picture-how-solar-and-batteries/",
    "target": "/solar-only-vs-solar-plus-battery-vs/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/the-big-picture-how-solar-and-batteries/",
+   "target": "/solar-panels-and-home-batteries/",
    "kind": "links_to"
   },
   {
@@ -2234,6 +2229,11 @@
   {
    "source": "/which-solar-and-battery-setup-suits/",
    "target": "/how-solar-panels-and-home-batteries-work/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/which-solar-and-battery-setup-suits/",
+   "target": "/solar-and-batteries-for-flats-renters/",
    "kind": "links_to"
   },
   {

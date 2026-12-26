@@ -3,7 +3,7 @@ layout: default
 title: "About UK Solar & Battery Guide 2026"
 permalink: /about/
 description: "What UK Solar & Battery Guide 2026 covers and how its content is produced."
-last_modified_at: "2026-12-26 00:37:00"
+last_modified_at: "2026-12-26 01:51:27"
 structured_data_article: false
 toc_items:
   - level: 2
@@ -36,7 +36,7 @@ overview_data:
     - "Published by UK Solar & Battery Guide 2026."
     - "Pages are researched and drafted with AI assistance and reviewed by the site's editorial team before publication."
     - "No individual byline is used; the publisher named here is accountable for the site."
-    - "Research starts from primary and secondary sources, and each page cites its sources in endnotes so claims can be checked against the original material."
+    - "Topics are researched and pages are drafted with AI assistance, followed by automated and editorial review."
 ---
 UK Solar & Battery Guide 2026 is an independently published reference site.
 
