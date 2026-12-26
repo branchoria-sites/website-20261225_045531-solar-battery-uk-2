@@ -493,9 +493,9 @@ branch_preview_limit: 8
 parent_contents_permalink: /solar-panels-and-home-batteries-for-a-typical-uk-h/contents/
 up_link:
   basename: solar_panels_and_home_batteries_fo_ab6768
-  title: solar panels and home batteries for a typical UK h
+  title: Solar Panels and Home Batteries for UK Homes in 2026
   permalink: /solar-panels-and-home-batteries/
-  short_title: solar panels and home batteries for a typical UK h
+  short_title: Solar Panels and Home Batteries for UK Homes in 2026
   heading_title: Solar Panels and Home Batteries for UK Homes in 2026
 toc_items:
 - level: 2
@@ -618,11 +618,11 @@ Choosing an installer is the part of the solar decision most likely to go wrong,
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this guide</h3>
 <ul>
-<li><a href="{{ '/faq-and-myths/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">FAQ and myths</span><span class="article-branch-link-heading">Solar panels and home batteries: questions and myths</span></a></li>
+<li><a href="{{ '/solar-and-home-battery-glossary-key/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar and home battery glossary: key terms and units</span></a></li>
+<li><a href="{{ '/solar-panels-and-home-batteries/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">solar panels and home batteries for a typical UK h</span><span class="article-branch-link-heading">Solar Panels and Home Batteries for UK Homes in 2026</span></a></li>
 <li><a href="{{ '/solar-only-vs-solar-plus-battery-vs/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar only vs solar plus battery vs battery only</span></a></li>
 <li><a href="{{ '/which-solar-and-battery-setup-suits/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Which household are you?</span><span class="article-branch-link-heading">Which solar and battery setup suits your household?</span></a></li>
 <li><a href="{{ '/how-solar-panels-and-home-batteries-work/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How solar panels and home batteries work in a UK home</span></a></li>
-<li><a href="{{ '/solar-and-battery-costs-payback/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar and battery costs, payback and savings in 2026</span></a></li>
 </ul>
 </section>
 </div>
@@ -710,6 +710,7 @@ If something has gone wrong after signing, the sequence is: raise a written comp
 
 
 
+<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/solar_panels_and_home_batteries_fo_ab6768_installers_mcs_and_scams_a9ca4f-Illustration-3-dark.svg" | relative_url }}" alt="Red Flags in Solar Quotes" data-theme-src-dark="{{ "/assets/images/solar_panels_and_home_batteries_fo_ab6768_installers_mcs_and_scams_a9ca4f-Illustration-3-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/solar_panels_and_home_batteries_fo_ab6768_installers_mcs_and_scams_a9ca4f-Illustration-3-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 3</span><span class="article-media-caption-text">Red Flags in Solar Quotes</span></figcaption></figure>
 
 ## Before you sign: installer checklist {#before-you-sign-installer-checklist}
 
@@ -733,9 +734,6 @@ Work through this list before any deposit changes hands. Each item is there beca
 </section>
 
 
-
-
-
 ## What to do next {#what-to-do-next}
 
 Get at least three quotes. Compare them on specification, assumptions and warranty terms before comparing price, and pass over any installer that will not put everything in writing. Verify certification independently, keep copies of everything, and be willing to walk away from a high-pressure sale — the sector is competitive enough that a better offer will still be available next week.
@@ -744,7 +742,6 @@ For the surrounding decisions, see the UK Solar & Battery Guide 2026. For whethe
 
 
 
-<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/solar_panels_and_home_batteries_fo_ab6768_installers_mcs_and_scams_a9ca4f-Illustration-3-dark.svg" | relative_url }}" alt="Red Flags in Solar Quotes" data-theme-src-dark="{{ "/assets/images/solar_panels_and_home_batteries_fo_ab6768_installers_mcs_and_scams_a9ca4f-Illustration-3-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/solar_panels_and_home_batteries_fo_ab6768_installers_mcs_and_scams_a9ca4f-Illustration-3-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 3</span><span class="article-media-caption-text">Red Flags in Solar Quotes</span></figcaption></figure>
 
 ## Endnotes {#endnotes}
 

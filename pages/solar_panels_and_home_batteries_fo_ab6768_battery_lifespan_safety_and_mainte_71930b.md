@@ -607,10 +607,10 @@ Compare with: [Costs and payback 2026]({{ 'solar-and-battery-costs-payback/' | r
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this guide</h3>
 <ul>
+<li><a href="{{ '/which-solar-and-battery-setup-suits/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Which household are you?</span><span class="article-branch-link-heading">Which solar and battery setup suits your household?</span></a></li>
 <li><a href="{{ '/solar-and-batteries-for-flats-renters/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Flats, renters and leaseholders</span><span class="article-branch-link-heading">Solar and batteries for flats, renters, leaseholders</span></a></li>
 <li><a href="{{ '/sources-and-verification/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Sources and verification</span><span class="article-branch-link-heading">Sources, official data and how to verify claims</span></a></li>
 <li><a href="{{ '/solar-only-vs-solar-plus-battery-vs/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar only vs solar plus battery vs battery only</span></a></li>
-<li><a href="{{ '/which-solar-and-battery-setup-suits/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Which household are you?</span><span class="article-branch-link-heading">Which solar and battery setup suits your household?</span></a></li>
 <li><a href="{{ '/solar-and-battery-costs-payback/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar and battery costs, payback and savings in 2026</span></a></li>
 </ul>
 </section>

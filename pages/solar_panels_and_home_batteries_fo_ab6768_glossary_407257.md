@@ -587,9 +587,6 @@ For the wider context, see [Solar panels and home batteries: questions and myths
 
 Compare with: [Costs and payback 2026]({{ 'solar-and-battery-costs-payback/' | relative_url }}) and [How solar and batteries work]({{ 'how-solar-panels-and-home-batteries-work/' | relative_url }}).
 
-
-
-
 ## Introduction {#introduction}
 
 Solar quotes arrive full of abbreviations, and several of them look alike while meaning different things. The difference between a kilowatt and a kilowatt-hour, or between nameplate and usable battery capacity, decides whether a quote is describing the system you think you are buying. This glossary defines the terms a UK homeowner actually meets in 2026 — from kWp and kWh to MCS, SEG, round-trip efficiency and depth of discharge — in plain English, and flags the pairs that are most often confused. Use it alongside the rest of the UK Solar & Battery Guide 2026 when reading a quote.

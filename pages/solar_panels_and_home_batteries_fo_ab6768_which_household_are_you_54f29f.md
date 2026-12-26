@@ -491,9 +491,9 @@ branch_preview_limit: 8
 parent_contents_permalink: /solar-panels-and-home-batteries-for-a-typical-uk-h/contents/
 up_link:
   basename: solar_panels_and_home_batteries_fo_ab6768
-  title: Solar Panels and Home Batteries for UK Homes in 2026
+  title: solar panels and home batteries for a typical UK h
   permalink: /solar-panels-and-home-batteries/
-  short_title: Solar Panels and Home Batteries for UK Homes in 2026
+  short_title: solar panels and home batteries for a typical UK h
   heading_title: Solar Panels and Home Batteries for UK Homes in 2026
 toc_items:
 - level: 2
@@ -605,10 +605,10 @@ Most households in 2026 should start with [solar only]({{ 'solar-only-vs-solar-p
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this guide</h3>
 <ul>
+<li><a href="{{ '/sources-and-verification/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Sources and verification</span><span class="article-branch-link-heading">Sources, official data and how to verify claims</span></a></li>
+<li><a href="{{ '/how-solar-panels-and-home-batteries-work/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How solar panels and home batteries work in a UK home</span></a></li>
 <li><a href="{{ '/solar-and-battery-costs-payback/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar and battery costs, payback and savings in 2026</span></a></li>
 <li><a href="{{ '/solar-and-home-battery-glossary-key/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Solar and home battery glossary: key terms and units</span></a></li>
-<li><a href="{{ '/solar-panels-and-home-batteries/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">solar panels and home batteries for a typical UK h</span><span class="article-branch-link-heading">Solar Panels and Home Batteries for UK Homes in 2026</span></a></li>
-<li><a href="{{ '/how-solar-panels-and-home-batteries-work/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">How solar panels and home batteries work in a UK home</span></a></li>
 <li><a href="{{ '/solar-and-batteries-for-flats-renters/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Flats, renters and leaseholders</span><span class="article-branch-link-heading">Solar and batteries for flats, renters, leaseholders</span></a></li>
 </ul>
 </section>
@@ -640,10 +640,6 @@ Read the card for your household type, then check it against the weighted matrix
 Four cautions apply to every card. First, the £7,600 average is an average, not a quote<span class="citation-chip-wrap"><a class="citation-chip" href="https://energysavingtrust.org.uk/advice/solar-panels/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: Energy Saving Trust, “Solar panels: costs, savings and benefits explained”, https://energysavingtrust.org.uk/advice/solar-panels/. Published 2026. Accessed 23 December 2026">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Energy Saving Trust, “Solar panels: costs, savings and benefits explained”, https://energysavingtrust.org.uk/advice/solar-panels/. Published 2026. Accessed 23 December 2026</span><span class="citation-popover-snippet">See endnote 1.</span></span></span>. Second, a battery does not generate electricity; it shifts it<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.which.co.uk/reviews/solar-panels/article/solar-panels/solar-panel-battery-storage-a2AfJ0s5tCyT" target="_blank" rel="noopener noreferrer nofollow" aria-label="[6] View source: Which?, “Solar panel battery storage”, https://www.which.co.uk/reviews/solar-panels/article/solar-panels/solar-panel-battery-storage-a2AfJ0s5tCyT. Published 2026. Accessed 23 December 2026">[6]</a><span class="citation-popover" role="note"><span class="citation-popover-source">Which?, “Solar panel battery storage”, https://www.which.co.uk/reviews/solar-panels/article/solar-panels/solar-panel-battery-storage-a2AfJ0s5tCyT. Published 2026. Accessed 23 December 2026</span><span class="citation-popover-snippet">See endnote 6.</span></span></span>. Third, export rates are supplier contracts, not guarantees, so do not build a ten-year payback on today's rate. Fourth, grants are fragmented by nation, tenure and household — check them against official [sources]({{ 'sources-and-verification/' | relative_url }}) rather than an installer's assertion<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.find-government-grants.service.gov.uk/grants" target="_blank" rel="noopener noreferrer nofollow" aria-label="[13] View source: GOV.UK, “Find government grants”, https://www.find-government-grants.service.gov.uk/grants. Published 2026. Accessed 23 December 2026">[13]</a><span class="citation-popover" role="note"><span class="citation-popover-source">GOV.UK, “Find government grants”, https://www.find-government-grants.service.gov.uk/grants. Published 2026. Accessed 23 December 2026</span><span class="citation-popover-snippet">See endnote 13.</span></span></span>.
 
 The supporting pages go deeper where you need them. Use [solar vs battery vs both]({{ 'solar-only-vs-solar-plus-battery-vs/' | relative_url }}) for the option comparison, [costs and payback 2026]({{ 'solar-and-battery-costs-payback/' | relative_url }}) for the arithmetic, [EV owners and smart tariffs]({{ 'ev-owners-and-smart-tariffs/' | relative_url }}) for the EV case, and the [glossary]({{ 'solar-and-home-battery-glossary-key/' | relative_url }}) for units and standards.
-
-
-
-<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/solar_panels_and_home_batteries_fo_ab6768_which_household_are_you_54f29f-Illustration-3-dark.svg" | relative_url }}" alt="Household Solar Suitability Guide" data-theme-src-dark="{{ "/assets/images/solar_panels_and_home_batteries_fo_ab6768_which_household_are_you_54f29f-Illustration-3-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/solar_panels_and_home_batteries_fo_ab6768_which_household_are_you_54f29f-Illustration-3-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 3</span><span class="article-media-caption-text">Household Solar Suitability Guide</span></figcaption></figure>
 
 ## Recommended setups by household type {#recommended-setups-by-household-type}
 
@@ -867,6 +863,7 @@ A single caution runs through all of this. Growth in consumer interest does not 
 
 
 
+<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/solar_panels_and_home_batteries_fo_ab6768_which_household_are_you_54f29f-Illustration-3-dark.svg" | relative_url }}" alt="Household Solar Suitability Guide" data-theme-src-dark="{{ "/assets/images/solar_panels_and_home_batteries_fo_ab6768_which_household_are_you_54f29f-Illustration-3-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/solar_panels_and_home_batteries_fo_ab6768_which_household_are_you_54f29f-Illustration-3-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 3</span><span class="article-media-caption-text">Household Solar Suitability Guide</span></figcaption></figure>
 
 ## What to do next {#what-to-do-next}
 
